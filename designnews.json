@@ -1,0 +1,144 @@
+{
+ "version": 1,
+ "source": "designnews",
+ "title": "ข่าวงานออกแบบผลิตภัณฑ์ภาษาไทย",
+ "description": "สรุปข่าวงานออกแบบผลิตภัณฑ์และแกดเจ็ตจาก Yanko Design, Designboom และ Dezeen เป็นภาษาไทย",
+ "updated": "2026-12-06T23:56:34+07:00",
+ "groups": [
+  {
+   "id": "yanko",
+   "label": "Yanko Design"
+  },
+  {
+   "id": "designboom_tech",
+   "label": "Designboom"
+  },
+  {
+   "id": "designboom_design",
+   "label": "Designboom Design"
+  },
+  {
+   "id": "dezeen",
+   "label": "Dezeen"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.yankodesign.com/2026/12/06/logitechs-mx-master-4-creator-edition-has-a-secret-calendar-printed-on-it/?utm_source=rss&utm_medium=rss&utm_campaign=logitechs-mx-master-4-creator-edition-has-a-secret-calendar-printed-on-it",
+   "url": "https://www.yankodesign.com/2026/12/06/logitechs-mx-master-4-creator-edition-has-a-secret-calendar-printed-on-it/?utm_source=rss&utm_medium=rss&utm_campaign=logitechs-mx-master-4-creator-edition-has-a-secret-calendar-printed-on-it",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "เมาส์ Logitech MX Master 4 Creator Edition พิมพ์ลายลับเฉพาะ",
+   "summary": "Logitech เปิดตัวเมาส์รุ่นพิเศษ MX Master 4 Creator Edition ออกแบบมาสำหรับดีไซเนอร์และครีเอเตอร์โดยเฉพาะ ตัวบอดี้สีเทาอ่อนแต่งลายเส้นกราฟิกและไอคอนคุ้นตาจากโปรแกรมออกแบบ พร้อมซ่อนปฏิทินลับและรายละเอียดเชิงเทคนิคไว้บนตัวเครื่อง เป็นสินค้าจริงที่วางจำหน่ายแล้วในราคา 119.99 ดอลลาร์สหรัฐเท่ากับรุ่นมาตรฐาน พร้อมแถมอะโดบีครีเอทีฟคลาวด์โปรฟรีหนึ่งเดือน",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/auto-draft/mx_master_4_creator_edition_1.jpg",
+   "published": "2026-12-06T21:20:29+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/06/5-best-desk-gadgets-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-desk-gadgets-of-december-2026",
+   "url": "https://www.yankodesign.com/2026/12/06/5-best-desk-gadgets-of-december-2026/?utm_source=rss&utm_medium=rss&utm_campaign=5-best-desk-gadgets-of-december-2026",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "รวมแกดเจ็ตแต่งโต๊ะทำงานน่าสนใจประจำเดือนธันวาคม 2026",
+   "summary": "บทความนี้คัดเลือก 5 แกดเจ็ตแต่งโต๊ะทำงานที่น่าสนใจประจำเดือนธันวาคม 2026 ประกอบด้วยฮับ USB-C จาก Dockcase ที่มีหน้าจอสัมผัสและช่องใส่ SSD, นาฬิกาโลกแบบกลิ้งทรงเหลี่ยมจาก Masafumi Ishikawa, ราปลั๊กไฟหนีบขอบโต๊ะ Anker Nano, ลำโพงบลูทูธทรงเทปคาสเซ็ต Side A และคอนเซปต์พาวเวอร์แบงก์ Nothing Power (1) จากดีไซเนอร์อิสระ สินค้าเหล่านี้มีวางจำหน่ายจริงในราคาที่แตกต่างกันยกเว้นพาวเวอร์แบงก์ที่เป็นเพียงแนวคิด",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2025/03/draft-dockcase/dockcase_usbc_hub_1.jpg",
+   "published": "2026-12-06T19:40:09+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/05/co-prints-quadro-3d-printer-runs-all-four-toolheads-at-once/?utm_source=rss&utm_medium=rss&utm_campaign=co-prints-quadro-3d-printer-runs-all-four-toolheads-at-once",
+   "url": "https://www.yankodesign.com/2026/12/05/co-prints-quadro-3d-printer-runs-all-four-toolheads-at-once/?utm_source=rss&utm_medium=rss&utm_campaign=co-prints-quadro-3d-printer-runs-all-four-toolheads-at-once",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "เครื่องพิมพ์ 3D Co Print Quadro พิมพ์สี่หัวฉีดพร้อมกัน",
+   "summary": "Co Print เปิดตัวเครื่องพิมพ์ 3D รุ่น Quadro ที่โดดเด่นด้วยหัวฉีด 4 หัวบนรางแนวนอนเดียวกัน สามารถพิมพ์ชิ้นงานแยกกัน 4 ชิ้นพร้อมกันในโหมดฟาร์ม หรือสลับหัวฉีดเพื่อพิมพ์งานหลายสีและใช้วัสดุผสมกันได้ในชิ้นเดียว รองรับการพิมพ์ชิ้นงานขนาดสูงสุดเท่ากับลูกบาศก์ขนาด 11.8 นิ้ว เป็นสินค้าจริงที่ระดมทุนและวางจำหน่ายในราคาลดพิเศษ 649 ดอลลาร์สหรัฐ",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/11/co-prints-quadro-3d-printer-runs-all-four-toolheads-at-once/quadro-hero.jpg",
+   "published": "2026-12-06T11:55:27+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/05/shark-jet-hair-dryer-lets-you-switch-grips-for-tricky-angles/?utm_source=rss&utm_medium=rss&utm_campaign=shark-jet-hair-dryer-lets-you-switch-grips-for-tricky-angles",
+   "url": "https://www.yankodesign.com/2026/12/05/shark-jet-hair-dryer-lets-you-switch-grips-for-tricky-angles/?utm_source=rss&utm_medium=rss&utm_campaign=shark-jet-hair-dryer-lets-you-switch-grips-for-tricky-angles",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "ไดร์เป่าผม Shark Jet สลับมือจับเพื่อซอกซอนทุกมุม",
+   "summary": "Shark เปิดตัวไดร์เป่าผมรุ่น Shark Jet ที่ออกแบบด้ามจับมาให้เลือกใช้ได้สองแบบทั้งแบบด้ามจับตรงและด้ามจับโค้งด้านหน้า เพื่อช่วยให้ใช้งานสะดวกยิ่งขึ้นในจุดที่เข้าถึงยาก มาพร้อมระบบปรับแรงดันไฟฟ้าอัตโนมัติสำหรับพกพาและหัวต่อที่ปรับเปลี่ยนได้ตามประเภทเส้นผม เป็นสินค้าจริงที่วางจำหน่ายในสหรัฐอเมริกาในราคา 199.99 ดอลลาร์สหรัฐ",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/shark-jet-hair-dryer-lets-you-switch-grips-for-tricky-angles/shark-ninja-shark-jet-hair-dryer-07.jpg",
+   "published": "2026-12-06T03:15:22+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/05/justin-biebers-candy-colored-tech-refuses-to-blend-in/?utm_source=rss&utm_medium=rss&utm_campaign=justin-biebers-candy-colored-tech-refuses-to-blend-in",
+   "url": "https://www.yankodesign.com/2026/12/05/justin-biebers-candy-colored-tech-refuses-to-blend-in/?utm_source=rss&utm_medium=rss&utm_campaign=justin-biebers-candy-colored-tech-refuses-to-blend-in",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "อุปกรณ์เสริมและแกดเจ็ตสีสันสดใสจาก SKYLRK",
+   "summary": "SKYLRK เปิดตัวคอลเลกชันแกดเจ็ตสีสันสดใสร่วมกับศิลปินชื่อดัง ประกอบด้วยหูฟังสาย USB-C สีเขียวสะดุดตาพร้อมโลโก้เรืองแสง, ลำโพงบลูทูธ DOMO, และพาวเวอร์แบงก์แม่เหล็ก JUICE I ทรงแท่งสบู่ สินค้าทั้งหมดเป็นของจริงที่เตรียมวางจำหน่ายผ่านร้าน Target ในเดือนธันวาคม 2026 โดยหูฟังมีราคา 24.99 ดอลลาร์สหรัฐ ลำโพงเริ่มต้น 99.99 ดอลลาร์สหรัฐ และพาวเวอร์แบงก์ราคา 59.99 ดอลลาร์สหรัฐ",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/justin-biebers-candy-colored-tech-refuses-to-blend-in/skylrk-0.jpg",
+   "published": "2026-12-06T01:20:16+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/",
+   "url": "https://www.designboom.com/design/oscar-winning-production-designer-patrice-vermette-dune-part-three/",
+   "name": "Designboom Design",
+   "badge": "Designboom Design",
+   "group": "designboom_design",
+   "headline": "เบื้องหลังงานออกแบบยานพาหนะและฉากในภาพยนตร์ Dune: Part Three",
+   "summary": "Patrice Vermette ผู้ออกแบบงานสร้างดีกรีออสการ์จากภาพยนตร์เรื่อง Dune เปิดเผยถึงแรงบันดาลใจในการสร้างสรรค์ยานออร์นิธอปเตอร์รุ่นใหม่สำหรับภาพยนตร์ Dune: Part Three โดยได้รับอิทธิพลจากรถปอร์เช่ปี 1981 และรถดำน้ำของเจมส์ บอนด์ รวมถึงการนำสถาปัตยกรรมของ Carlo Scarpa มาใช้เป็นต้นแบบโครงสร้างเมือง ข้อมูลจากต้นทางมุ่งเน้นไปที่บทสัมภาษณ์เบื้องหลังงานสร้างภาพยนตร์และการจัดแสดงผลงานโดยไม่มีการระบุราคาจำหน่ายสินค้า",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/patrice-vermette-dune3-designboom-700-01-500x400-22b08q85r267.jpg",
+   "published": "2026-12-05T22:45:02+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/",
+   "url": "https://www.dezeen.com/2026/12/05/pantone-colour-of-the-year-aqua-this-week/",
+   "name": "Dezeen",
+   "badge": "Dezeen",
+   "group": "dezeen",
+   "headline": "Pantone ประกาศให้สีฟ้าอมเขียว Aqua Splash เป็นสีแห่งปี 2027",
+   "summary": "นิตยสาร Dezeen เผยแพร่ข่าวการประกาศสีแห่งปี 2027 จาก Pantone คือสีฟ้าอมเขียวในชื่อ Aqua Splash ซึ่งคัดเลือกมาเพื่อเป็นตัวช่วยเยียวยาสภาวะจิตใจจากเทคโนโลยี AI และหน้าจอ นอกจากนี้ยังมีการรายงานข่าวโครงการสถาปัตยกรรมและงานออกแบบอื่น ๆ เช่น โครงการศูนย์อวกาศสหรัฐฯ ในเท็กซัส และพิพิธภัณฑ์ศิลปะในเทนเนสซี ข้อมูลจากต้นทางเป็นข่าวสารประจำสัปดาห์โดยไม่มีการระบุราคาผลิตภัณฑ์",
+   "meta": "",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/b-aqua-splash-colour-of-the-year-pantone-2027-1643x2048-1-1024x1024.jpg",
+   "published": "2026-12-05T13:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/design/natalia-triantafylli-ceramic-3d-printing-miami-future-perfect-under-libra-sun/",
+   "url": "https://www.designboom.com/design/natalia-triantafylli-ceramic-3d-printing-miami-future-perfect-under-libra-sun/",
+   "name": "Designboom Design",
+   "badge": "Designboom Design",
+   "group": "designboom_design",
+   "headline": "นิทรรศการเซรามิกผสมเทคโนโลยีการพิมพ์ 3D ของ Natalia Triantafylli",
+   "summary": "Natalia Triantafylli ดีไซเนอร์ชาวกรีก จัดแสดงนิทรรศการเซรามิกเดี่ยวในชื่อ Under the Libra Sun ที่อาคารประวัติศาสตร์ Villa Paula ในเมืองไมอามี ผลงานเป็นการผสมผสานระหว่างงานปั้นดินเผาทำมือแบบดั้งเดิมเข้ากับเทคโนโลยีการพิมพ์ 3D ดิจิทัล สร้างสรรค์เป็นเฟอร์นิเจอร์ แจกัน และโคมแชนเดอเลียร์โมดูลาร์ที่ปรับขนาดได้ ผลงานชิ้นนี้จัดแสดงร่วมกับแกลเลอรี The Future Perfect โดยบทความไม่ได้ระบุราคาจำหน่ายของชิ้นงาน",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/natalia-triantafylli-under-libra-sun-future-perfect-miami-designboom-700-500x400-22b08q85r207.jpg",
+   "published": "2026-12-05T07:28:51+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dezeen.com/2026/12/04/objects-of-common-interest-miami-design-district-sculptures/",
+   "url": "https://www.dezeen.com/2026/12/04/objects-of-common-interest-miami-design-district-sculptures/",
+   "name": "Dezeen",
+   "badge": "Dezeen",
+   "group": "dezeen",
+   "headline": "ผลงานประติมากรรมเรซินและหินในย่าน Miami Design District",
+   "summary": "สตูดิโอนักออกแบบ Objects of Common Interest สร้างสรรค์ผลงานประติมากรรมสาธารณะจำนวน 6 ชิ้นในย่าน Miami Design District ภายใต้ชื่อ Out of This World – A Field of Conditions ผลงานประกอบด้วยเสาเรซินผสมหินอ่อน ประติมากรรมพ่นละอองน้ำคลายความร้อน และประติมากรรมรูปทรงเรขาคณิตสีสันสดใสที่ออกแบบมาเพื่อให้ผู้คนเข้ามามีปฏิสัมพันธ์ เป็นโครงการงานศิลปะจัดวางสาธารณะที่จัดแสดงถึงช่วงฤดูร้อนปี 2027 โดยไม่มีการระบุราคาจำหน่าย",
+   "meta": "",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/objects-of-common-interest-miami-design-district_dezeen_2364_sq-1024x1024.jpg",
+   "published": "2026-12-05T01:00:00+07:00",
+   "translated": true
+  }
+ ]
+}

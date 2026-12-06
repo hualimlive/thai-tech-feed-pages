@@ -1,0 +1,155 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>ข่าวเทค โอเพนซอร์ส และ AI ภาษาไทย</title>
+    <link>https://www.theregister.com/</link>
+    <description>สรุปข่าวเทค โค้ด และ AI จาก The Register, Lobsters, Simon Willison และ The Decoder เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sun, 06 Dec 2026 23:51:26 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/technews.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Lobsters] เทคนิคสุ่มตัวเลขบน GPU ให้เร็วขึ้นด้วยการเข้ารหัสตัวนับ</title>
+      <link>https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/</link>
+      <guid isPermaLink="false">https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/</guid>
+      <pubDate>Sun, 06 Dec 2026 22:03:52 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้นำเสนอแนวคิดการสร้างสุ่มตัวเลขบน GPU โดยเลี่ยงการใช้ RNG แบบมีสถานะที่ต้องอัปเดตและเขียนทับข้อมูลใน VRAM ตลอดเวลา ซึ่งทำให้เกิดคอขวดแบนด์วิดท์ แนวทางที่ดีกว่าคือการใช้ RNG แบบไร้สถานะผ่านการเข้ารหัสหรือแฮชตัวนับ เช่น อัลกอริทึม Philox และ Threefry ที่ปัจจุบันใช้งานใน ML frameworks ยอดนิยมอย่าง PyTorch และ JAX วิธีนี้ช่วยให้เธรดของ GPU คำนวณตัวเลขสุ่มได้เองโดยไม่ต้องอ่านหรือเขียน VRAM ส่งผลให้โค้ดทำงานเร็วขึ้นในกรณีที่ระบบถูกจำกัดด้วยแบนด์วิดท์หน่วยความจำ แม้ว่าในบางแพลตฟอร์มการคำนวณจะช้าลงเล็กน้อยก็ตาม&lt;/p&gt;&lt;p&gt;ที่มา: Lobsters&lt;/p&gt;</description>
+      <enclosure url="https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter.jpg" type="image/png" length="0" />
+      <media:content url="https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] ผู้ใช้ Claude หันพึ่งพา AI ช่วยตัดสินใจเลือกตั้งเพิ่มขึ้น</title>
+      <link>https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/</link>
+      <guid isPermaLink="false">https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance/</guid>
+      <pubDate>Sun, 06 Dec 2026 21:01:43 +0700</pubDate>
+      <description>&lt;p&gt;ในวันเลือกตั้งกลางเทอมสหรัฐฯ ปี 2026 บทสนทนาบน Claude.ai ราว 10 เปอร์เซ็นต์เกี่ยวข้องกับการเมือง และมีผู้ใช้งานที่ขอความช่วยเหลือเฉพาะเจาะจงเกี่ยวกับการตัดสินใจลงคะแนนเสียง Anthropic ระบุว่าผู้คนมักใช้ Claude เพื่อค้นหาข้อมูลทั่วไป เช่น วิธีการลงทะเบียนหรือจุดยืนของผู้สมัครในประเด็นต่างๆ สำหรับการแข่งขันในระดับท้องถิ่น มาตรการลงคะแนน และการเลือกตั้งตุลาการ ซึ่งได้รับความสนใจจากสื่อน้อยกว่า ผู้ใช้หันมาปรึกษา Claude สูงถึง 52 ถึง 73 เปอร์เซ็นต์ ทั้งนี้ Anthropic มีแนวทางปฏิบัติที่เข้มงวดเพื่อให้ข้อมูลมีความสมดุลและห้ามแสดงจุดยืนทางการเมืองของตนเอง พร้อมทั้งบล็อกบัญชีผู้ใช้หลายร้อยรายที่ละเมิดกฎความปลอดภัยด้วยการสร้างข่าวปลอมหรือสคริปต์โฆษณา&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/anthropic_midterms.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] สถาบันคณิตศาสตร์ Clay ตอกย้ำการพิสูจน์สมมติฐาน Riemann</title>
+      <link>https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/</link>
+      <guid isPermaLink="false">https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:00:23 +0700</pubDate>
+      <description>&lt;p&gt;สถาบันคณิตศาสตร์ Clay ระบุว่าการประกาศพิสูจน์สมมติฐาน Riemann เป็นเหตุการณ์ทางประวัติศาสตร์ครั้งสำคัญ แต่ยังไม่มอบเงินรางวัลหนึ่งล้านดอลลาร์จนกว่ามนุษย์จะทำความเข้าใจได้จริง แม้ว่าผลงานของ Levent Alpöge นักคณิตศาสตร์จาก Anthropic จะผ่านการตรวจสอบยืนยันอย่างเป็นทางการแล้วก็ตาม ทางสถาบันยืนยันหลักการเดิมที่กำหนดไว้ตั้งแต่ยุคที่คอมพิวเตอร์ยังไม่ทรงพลัง โดยต้องการให้ประชาคมนักคณิตศาสตร์ยอมรับและเข้าใจในวงกว้าง พร้อมทั้งตั้งตารอกระบวนการทบทวนอันเข้มงวดที่จะเกิดขึ้นต่อไป&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Lobsters] ผลทดสอบชี้ Intel Xe3 เร็วกว่า Apple M2 ในงาน bfloat16</title>
+      <link>https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/</link>
+      <guid isPermaLink="false">https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/</guid>
+      <pubDate>Sun, 06 Dec 2026 18:46:49 +0700</pubDate>
+      <description>&lt;p&gt;การเปรียบเทียบประสิทธิภาพการประมวลผล Deep Learning ระหว่างแล็ปท็อป Lenovo Yoga ที่ใช้ชิป Intel และ MacBook Air M2 เผยให้เห็นความต่างอย่างมากในการประมวลผลแบบ bfloat16 ผลทดสอบชี้ว่า Yoga ทำความเร็วในการคูณเมทริกซ์ bfloat16 ได้เร็วกว่า M2 ถึง 13.8 เท่า เนื่องจากสถาปัตยกรรมของ Intel มีเส้นทางรองรับ bfloat16 แบบเนטיฟโดยตรง ในขณะที่ชิปตระกูล M ของ Apple เหมาะกับฟอร์แมต float16 ดั้งเดิมมากกว่า ทำให้การใช้ bfloat16 บน M2 มีความเร็วลดลงอย่างเห็นได้ชัด&lt;/p&gt;&lt;p&gt;ที่มา: Lobsters&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[The Register] การฟื้นคืนชีพของ Lisp machines และระบบปฏิบัติการ Genera</title>
+      <link>https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</link>
+      <guid isPermaLink="false">https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377</guid>
+      <pubDate>Sun, 06 Dec 2026 18:45:00 +0700</pubDate>
+      <description>&lt;p&gt;วงการเทคโนโลยีตื่นตัวกับการกลับมาของ Lisp machines ผ่านโปรแกรมจำลองและการพัฒนาต่อยอดสภาพแวดล้อม Symbolics Genera โดย Symbolics Technologies ได้เปิดให้ใช้งาน Portable Genera ฟรีสำหรับงานที่ไม่ใช่เชิงพาณิชย์ พร้อมตั้งโปรแกรม Friends of Symbolics เพื่อดึงดูดนักพัฒนาและนักวิจัย การฟื้นคืนชีพครั้งนี้ยังรวมถึงการใช้ AI และ LLM เข้ามาช่วยสร้างโปรแกรมจำลองฮาร์ดแวร์ยุคเก่า เช่น ตัวจำลอง XL1200 ที่พัฒนาโดยนักพัฒนาอิสระ ซึ่งช่วยให้โค้ดโบราณและแนวคิด AI แบบ symbolic กลับมาโลดแล่นบนฮาร์ดแวร์สมัยใหม่ได้อีกครั้ง&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=5314393&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=5314393&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] ซีอีโอ Pangram เตือนผู้ใช้ไม่ควรเชื่อถือผลตรวจ AI เกินจริง</title>
+      <link>https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/</link>
+      <guid isPermaLink="false">https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/</guid>
+      <pubDate>Sun, 06 Dec 2026 18:44:43 +0700</pubDate>
+      <description>&lt;p&gt;Max Spero ซีอีโอของ Pangram ออกมาเตือนว่าผู้คนมักเข้าใจผิดว่าเครื่องมือตรวจจับ AI ของบริษัทมีความแม่นยำสมบูรณ์แบบ แม้ว่าระบบจะเก่งในการจำแนกข้อความที่เขียนโดยมนุษย์ล้วนหรือ AI ล้วน แต่กลับมีปัญหาในการตรวจสอบข้อความแบบผสมที่มนุษย์และ AI ร่วมมือกันเขียน โดยมีอัตราการจำแนกพลาดค่อนข้างสูง การออกมาเตือนนี้เกิดขึ้นหลังจากมีเสียงวิจารณ์จากนักวิทยาศาสตร์คอมพิวเตอร์ที่ถูกระบบปฏิเสธบทความเนื่องจากตรวจพบร่องรอยของ AI แม้ว่าเจ้าตัวจะยืนยันว่าเขียนขึ้นเองก็ตาม&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/07/pangram_logo.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/07/pangram_logo.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] นักวิจัย Stanford ถ่ายโอนสัญญาณภายในระหว่าง LLM สำเร็จ</title>
+      <link>https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/</link>
+      <guid isPermaLink="false">https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/</guid>
+      <pubDate>Sun, 06 Dec 2026 18:10:17 +0700</pubDate>
+      <description>&lt;p&gt;นักวิจัยจากมหาวิทยาลัย Stanford ประสบความสำเร็จในการถ่ายโอนรูปแบบการทำงานหรือแพตเทิร์นการกระตุ้นภายใน จากภาษาโมเดลหนึ่งไปยังอีกโมเดลหนึ่งโดยไม่ต้องทำการฝึกอบรมโมเดลใหม่ ความสำเร็จระดับงานวิจัยพื้นฐานนี้อาจช่วยปูทางให้โมเดล AI สามารถแบ่งปันความรู้และช่วยกันดึงข้อมูลข้อเท็จจริงระหว่างกันได้ง่ายขึ้นในอนาคต&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] OpenAI เผยแพร่ผลงานอ้างว่าแก้ปัญหาทางคณิตศาสตร์ระดับโลกได้</title>
+      <link>https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/</link>
+      <guid isPermaLink="false">https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:57:43 +0700</pubDate>
+      <description>&lt;p&gt;OpenAI ประกาศว่าโมเดล AI ของบริษัทสามารถหักล้างข้อสมมติฐาน smooth four-dimensional Poincaré conjecture ซึ่งเป็นปัญหาทางโทโพโลยีที่ค้างคามานานได้แล้ว โดยมีการเผยแพร่ต้นฉบับงานวิจัยรวมหกฉบับเมื่อวันที่ 4 ธันวาคม ผลงานชิ้นนี้อ้างอิงถึงข้อสมมติฐานดั้งเดิมจากปี 1904 ซึ่งเป็นหนึ่งในปัญหา Millennium Prize Problems แม้ว่านักคณิตศาสตร์บางส่วนจะตรวจสอบผ่านเครื่องมือช่วยพิสูจน์อย่าง Lean แล้ว แต่ตัวงานวิจัยดังกล่าวยังคงต้องรอการตรวจสอบและทบทวนอย่างละเอียดจากประชาคมนักคณิตศาสตร์อิสระต่อไป&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] สถาบัน Ai2 สร้างอินเทอร์เน็ตจำลองฝึก AI ค้นหาข้อมูลด้วยต้นทุนต่ำ</title>
+      <link>https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/</link>
+      <guid isPermaLink="false">https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:47:05 +0700</pubDate>
+      <description>&lt;p&gt;สถาบัน Ai2 พัฒนาเครื่องมือ DR-Anything เพื่อสร้างชุดข้อมูลจำลองและสภาพแวดล้อมการค้นหาด้วยต้นทุนเพียง 17.52 ดอลลาร์ ประหยัดกว่าการใช้ API ค้นหาเชิงพาณิชย์ที่มีค่าใช้จ่ายหลายพันดอลลาร์ต่อการฝึกหนึ่งรอบ เมื่อนำเอเจนต์ขนาด 4 พันล้านพารามิเตอร์ที่ชื่อ DR Tulu 2 ไปฝึกในระบบจำลองนี้ ผลปรากฏว่าสามารถเอาชนะเอเจนต์วิจัยโอเพนซอร์สขนาดใหญ่กว่าจากค่ายอื่นได้ในหลายการทดสอบ แสดงให้เห็นว่าการฝึก AI ในสภาพแวดล้อมจำลองช่วยลดเวลาและเพิ่มประสิทธิภาพในการค้นหาข้อมูลบนเว็บจริงได้อย่างยอดเยี่ยม&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/Ai2-Logo-Wall-GPT-Image-2.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Lobsters] แนวคิดเครือข่ายสแต็คแบบไร้สถานะ Trickles เพื่อเพิ่มความยืดหยุ่น</title>
+      <link>https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html</link>
+      <guid isPermaLink="false">https://www.usenix.org/legacy/publications/library/proceedings/nsdi05/tech/full_papers/shieh/shieh_html/index.html</guid>
+      <pubDate>Sun, 06 Dec 2026 15:32:31 +0700</pubDate>
+      <description>&lt;p&gt;บทความวิชาการปี 2005 นำเสนอ Trickles โปรโตคอลการขนส่งข้อมูลคล้าย TCP และอินเทอร์เฟซใหม่ที่มาแทนที่ sockets เพื่อแก้ปัญหาการเก็บสถานะฝั่งเซิร์ฟเวอร์ แนวทางนี้ช่วยให้เซิร์ฟเวอร์สามารถรองรับจำนวนไคลเอนต์ที่เพิ่มขึ้น ใช้ทรัพยากรน้อยลง และป้องกันการโจมตีแบบปฏิเสธการให้บริการได้ดีขึ้น การทดสอบบนระบบ Linux ยืนยันว่า Trickles มีประสิทธิภาพใกล้เคียงกับ TCP/IP และช่วยให้การทำระบบสำรองข้อมูลหรือการรีบูตเซิร์ฟเวอร์ทำได้อย่างโปร่งใสโดยไม่กระทบต่อผู้ใช้งาน&lt;/p&gt;&lt;p&gt;ที่มา: Lobsters&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Simon Willison] เปิดตัว Datasette Agent ผู้ช่วย AI วิเคราะห์ข้อมูลใน SQLite</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:57:34 +0700</pubDate>
+      <description>&lt;p&gt;Simon Willison ได้เผยแพร่ตัวอย่างการใช้งาน Datasette Agent ซึ่งเป็นผู้ช่วยปัญญาประดิษฐ์สำหรับวิเคราะห์และสำรวจชุดข้อมูลที่จัดเก็บอยู่ในฐานข้อมูล SQLite เครื่องมือนี้มีความสามารถในการผสานการทำงานร่วมกับ Datasette Charts เพื่อช่วยเพิ่มคำอธิบายประกอบลงในแผนภูมิข้อมูล ผู้สนใจสามารถทดลองใช้งานเวอร์ชันพรีวิวได้ผ่านเว็บไซต์ทางการที่มีระบบยืนยันตัวตนด้วย GitHub&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+      <enclosure url="https://static.simonwillison.net/static/2026/datasette-advent.webp" type="image/png" length="0" />
+      <media:content url="https://static.simonwillison.net/static/2026/datasette-advent.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Simon Willison] อัปเดต datasette-llm 0.2a0 เพิ่มคำสั่งจัดการ LLM</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:12:52 +0700</pubDate>
+      <description>&lt;p&gt;แพ็กเกจ datasette-llm เวอร์ชัน 0.2a0 ได้เพิ่มคำสั่งย่อย datasette llm เข้ามาในระบบ เพื่อให้ผู้ใช้งานเรียกใช้คำสั่งมาตรฐานของ LLM ได้สะดวกยิ่งขึ้นผ่านเครื่องมือ Datasette การอัปเดตนี้ช่วยแก้ปัญหาการตั้งค่า API key สำหรับผู้ใช้งานที่ติดตั้งผ่าน Homebrew หรือเครื่องมือจัดการแพ็กเกจอย่าง uv ซึ่งช่วยให้การเรียกใช้งานปลั๊กอิน LLM ทำได้อย่างราบรื่นและมีประสิทธิภาพมากขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Simon Willison] OpenAI และ Anthropic ออกแถลงการณ์ร่วมเรื่องจุดอ่อนคริปโต</title>
+      <link>https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:13:53 +0700</pubDate>
+      <description>&lt;p&gt;OpenAI และ Anthropic ออกแถลงการณ์ร่วมหลังจากนักวิจัยพบจุดอ่อนในระบบคริปโตเคอร์เรนซีที่ปกป้องอินเทอร์เน็ตอยู่ โดยจุดอ่อนดังกล่าวฝังอยู่ในหลักการทางคณิตศาสตร์พื้นฐานและมีมานานแล้ว นักวิจัยระบุว่าปัญหานี้ไม่ได้ส่งผลกระทบต่อมาตรฐานความปลอดภัยหลังยุคควอนตัมของ NIST และยังไม่เป็นภัยคุกคามเร่งด่วนต่อสาธารณชน ทั้งสองบริษัทจึงร่วมสนับสนุนให้รัฐบาลเร่งเปลี่ยนผ่านไปใช้มาตรฐานคริปโตเคอร์เรนซีแบบใหม่ ข้อมูลจากต้นทางมีจำกัดเพียงข้อความบางส่วนที่ถูกรวบรวมไว้เท่านั้น&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[The Register] Zhang Yunyi คว้าแชมป์โลก Microsoft Excel ประจำปี 2026</title>
+      <link>https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686</link>
+      <guid isPermaLink="false">https://www.theregister.com/offbeat/2026/12/05/excel-world-title-changes-hands-with-less-than-a-minute-on-the-clock/5314686</guid>
+      <pubDate>Sat, 05 Dec 2026 21:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Zhang Yunyi จากประเทศจีนคว้าตำแหน่งแชมป์โลก Microsoft Excel ประจำปี 2026 ในการแข่งขันอีสปอร์ตสเปรดชีตที่ลาสเวกัส หลังเฉือนชนะคู่แข่งในรอบชิงชนะเลิศที่มีเวลาแข่งขัน 40 นาทีและมีการคัดผู้เล่นออกทุกห้าสาที การแข่งขันรอบสุดท้ายเป็นไปอย่างดุเดือดก่อนที่ Zhang จะแซงขึ้นนำและคว้าชัยชนะไปได้ในนาทีสุดท้ายพร้อมเงินรางวัล 20,000 ดอลลาร์สหรัฐและเข็มขัดแชมป์ การแข่งขันนี้จัดขึ้นสำหรับผู้ใช้งานสเปรดชีตมืออาชีพเพื่อทดสอบความสามารถในการแก้ปัญหาที่ซับซ้อนผ่านซอฟต์แวร์ที่ใช้งานมานานกว่า 40 ปี&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=5314689&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=5314689&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Register] ระบบความบันเทิงบนเครื่องบินขัดข้องระหว่างบินไปโดฮา</title>
+      <link>https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332</link>
+      <guid isPermaLink="false">https://www.theregister.com/offbeat/2026/12/05/in-flight-entertainment-chickens-out-halfway-to-doha/5314332</guid>
+      <pubDate>Sat, 05 Dec 2026 19:33:00 +0700</pubDate>
+      <description>&lt;p&gt;ผู้โดยสารบนเที่ยวบินจากอิสตันบูลไปโดฮาพบข้อผิดพลาดบนจอภาพความบันเทิงหลังเบาะที่นั่ง เมื่อแอปพลิเคชันเกมที่มีชื่อว่า Chicken Jump เกิดอาการหยุดทำงานกะทันหันระหว่างอยู่บนความสูง 38,000 ฟุต เหตุการณ์ดังกล่าวสร้างความบันเทิงและรอยยิ้มให้กับผู้โดยสารผ่านข้อความแจ้งเตือนความผิดพลาดบนหน้าจอ ระบบความบันเทิงบนเครื่องบินนี้ถูกแยกการทำงานออกจากระบบควบคุมการบินหลักอย่างเด็ดขาดเพื่อให้มั่นใจในความปลอดภัย ผู้โดยสารสามารถกดปุ่มตกลงเพื่อกลับสู่หน้าจอแผนที่การเดินทางตามปกติ&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=5314336&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=5314336&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Register] สภาอังกฤษตรวจสอบแผนสร้างโครงสร้างพื้นฐาน AI และดาต้าเซ็นเตอร์</title>
+      <link>https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647</link>
+      <guid isPermaLink="false">https://www.theregister.com/on-prem/2026/12/05/mps-probe-the-price-of-britains-ai-infrastructure-ambitions/5314647</guid>
+      <pubDate>Sat, 05 Dec 2026 16:24:00 +0700</pubDate>
+      <description>&lt;p&gt;คณะกรรมการสภาผู้แทนราษฎรของสหราชอาณาจักรเริ่มกระบวนการสอบสวนแผนงานการสร้างดาต้าเซ็นเตอร์ขนาดใหญ่เพื่อรองรับการเติบโตของ AI ทางสภาต้องการตรวจสอบว่าประเทศมีความพร้อมด้านพลังงานไฟฟ้าและทรัพยากรน้ำมากเพียงใด รวมถึงผลกระทบต่อสิ่งแวดล้อมและชุมชนท้องถิ่น ประเด็นสำคัญคือเกณฑ์การกำหนดดาต้าเซ็นเตอร์ระดับชาติที่ 100 เมกะวัตต์และภาระที่จะเกิดขึ้นกับระบบกริดไฟฟ้า ข้อมูลจากต้นทางระบุว่าหน่วยงานที่เกี่ยวข้องกำลังเปิดรับฟังความคิดเห็นเพื่อประกอบการตัดสินใจนโยบายก่อนสิ้นปีนี้&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=222760&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=222760&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Simon Willison] บทความสะท้อนมุมมองการใช้ AI และการพึ่งพาผู้อื่นในสังคม</title>
+      <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/5/lawrence-lessig/</guid>
+      <pubDate>Sat, 05 Dec 2026 13:14:18 +0700</pubDate>
+      <description>&lt;p&gt;Lawrence Lessig นักวิชาการได้กล่าวถึงประเด็นการใช้ AI ในสังคมปัจจุบันโดยเปรียบเทียบกับการที่บุคคลสำคัญมักจ้างทีมงานมาช่วยเขียนหนังสือหรือเตรียมคำพูดให้ บุคคลทั่วไปจึงควรได้รับสิทธิ์ในการใช้งานเครื่องมือช่วยเขียนอย่าง AI เช่นกันโดยไม่ควรถูกตัดสินหรือประณามจากสังคม ข้อความดังกล่าวชี้ให้เห็นความย้อนแย้งหากสังคมจะเลือกตำหนิคนทั่วไปที่ใช้ AI แต่กลับมองข้ามการใช้ทรัพยากรบุคคลของคนที่มีอำนาจมากกว่า ข้อมูลจากต้นทางมีจำกัดเพียงข้อความแสดงความคิดเห็นที่ถูกรวบรวมไว้เท่านั้น&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

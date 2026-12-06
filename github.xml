@@ -1,0 +1,120 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>GitHub Trending ภาษาไทย</title>
+    <link>https://github.com/trending</link>
+    <description>สรุป repo ที่กำลังมาแรงบน GitHub วันนี้ เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sun, 06 Dec 2026 23:50:46 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/github.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[C++] Strata — Strata เอนจินรัน AI ขนาดใหญ่บนฮาร์ดแวร์ทั่วไป</title>
+      <link>https://github.com/Niko1221/Strata</link>
+      <guid isPermaLink="false">https://github.com/Niko1221/Strata#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:50:46 +0700</pubDate>
+      <description>&lt;p&gt;Strata คือเอนจินอนุมานโมเดล AI ที่ออกแบบมาให้ติดตั้งและใช้งานบนคอมพิวเตอร์ทั่วไปได้อย่างง่ายดาย ซอฟต์แวร์นี้ช่วยให้ผู้ใช้สามารถรันโมเดลขนาดใหญ่ในเครื่องตัวเองได้โดยไม่ต้องพึ่งพิงคลาวด์ จุดเด่นคือรองรับฮาร์ดแวร์หลากหลายค่ายทั้ง Nvidia, AMD, Intel และ Apple พร้อมทั้งมีแพ็กเกจโมเดลขนาดต่างๆ ให้เลือกตามสเปกเครื่อง เหมาะสำหรับผู้ใช้งานทั่วไปและนักพัฒนาที่ต้องการแชทหรือเขียนโค้ดกับ AI แบบออฟไลน์ ข้อควรรู้คือมีตัวติดตั้งแบบคลิกเดียวสำหรับทั้ง Windows, Linux และ Mac&lt;/p&gt;&lt;p&gt;ภาษา: C++ · ⭐ +1,171 วันนี้ · Niko1221/Strata&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/Niko1221-Strata-cfd05037ad.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/Niko1221-Strata-cfd05037ad.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[C++] bitcoin — Bitcoin Core ซอฟต์แวร์โหนดหลักสำหรับเครือข่ายบิตคอยน์</title>
+      <link>https://github.com/bitcoin/bitcoin</link>
+      <guid isPermaLink="false">https://github.com/bitcoin/bitcoin#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:49:46 +0700</pubDate>
+      <description>&lt;p&gt;Bitcoin Core คือซอฟต์แวร์โหนดดั้งเดิมที่เชื่อมต่อเข้ากับเพียร์ทูเพียร์เน็ตเวิร์กของบิตคอยน์เพื่อดาวน์โหลดและตรวจสอบความถูกต้องของบล็อกและธุรกรรม ซอฟต์แวร์นี้ทำหน้าที่เป็นรากฐานความปลอดภัยและกระจายศูนย์ให้กับเครือข่ายบิตคอยน์ ฟีเจอร์หลักประกอบด้วยระบบตรวจสอบบล็อก กระเปเงินดิจิทัล และส่วนติดต่อผู้ใช้งาน เหมาะสำหรับผู้ที่ต้องการรันโหนดบิตคอยน์ของตนเองและนักพัฒนาที่ต้องการมีส่วนร่วมกับโปรโตคอล ข้อควรรู้คือเป็นโปรเจกต์ที่มีความสำคัญด้านความปลอดภัยสูง การเปลี่ยนแปลงใดๆ จึงต้องผ่านกระบวนการตรวจสอบที่เข้มงวด&lt;/p&gt;&lt;p&gt;ภาษา: C++ · ⭐ +276 วันนี้ · bitcoin/bitcoin&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/bitcoin-bitcoin-d51d44596c.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/bitcoin-bitcoin-d51d44596c.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] openworker — OpenWorker: แอปเดสก์ท็อปผู้ช่วย AI สำหรับงานประจำวัน</title>
+      <link>https://github.com/andrewyng/openworker</link>
+      <guid isPermaLink="false">https://github.com/andrewyng/openworker#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:48:46 +0700</pubDate>
+      <description>&lt;p&gt;OpenWorker เป็นแอปพลิเคชันเดสก์ท็อปและ SDK สำหรับจัดการงานประจำวัน เช่น การค้นหาข้อมูล เขียนงาน รีวิวโค้ด และควบคุมการทำงานของ AI แพลตฟอร์มช่วยแก้ปัญหาการกระจัดกระจายของเครื่องมือโดยเชื่อมต่อกับแอปที่คุณใช้งานอยู่และทำงานได้โดยตรงบนเครื่องของคุณเอง จุดเด่นคือรองรับการใช้งานโมเดลทั้งแบบคลาวด์และรันโลคอลผ่าน Ollama พร้อมระบบกำหนดสิทธิ์และความปลอดภัยที่รัดกุม เหมาะสำหรับผู้ที่ต้องการเพิ่มประสิทธิภาพการทำงานด้วย AI ส่วนตัว ข้อควรรู้คือตัวแอปพลิเคชันบนเดสก์ท็อปยังอยู่ในช่วง open beta และเวอร์ชัน Windows บางตัวยังไม่ได้เซ็นโค้ดรับรอง&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +498 วันนี้ · andrewyng/openworker&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/andrewyng-openworker-b60c046beb.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/andrewyng-openworker-b60c046beb.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] omlx — oMLX เซิร์ฟเวอร์รัน LLM บน Apple Silicon ควบคุมจากเมนูบาร์</title>
+      <link>https://github.com/jundot/omlx</link>
+      <guid isPermaLink="false">https://github.com/jundot/omlx#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:47:46 +0700</pubDate>
+      <description>&lt;p&gt;oMLX คือเซิร์ฟเวอร์สำหรับรันโมเดลภาษาขนาดใหญ่ที่ปรับแต่งมาเพื่อชิป Apple Silicon โดยเฉพาะพร้อมระบบแคชอัจฉริยะ ซอฟต์แวร์นี้ช่วยให้ผู้ใช้งาน Mac สามารถรัน LLM ในเครื่องได้อย่างมีประสิทธิภาพและประหยัดทรัพยากร ฟีเจอร์สำคัญคือการจัดการแคชผ่านหน่วยความจำและ SSD เพื่อคงบริบทการสนทนาไว้ได้แม้จะเปลี่ยนโมเดล เหมาะสำหรับนักพัฒนาที่ต้องการใช้งาน LLM ท้องถิ่นร่วมกับเครื่องมือเขียนโค้ด ข้อควรรู้คือรองรับเฉพาะระบบ macOS 15 ขึ้นไปบนชิป Apple Silicon เท่านั้น&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +307 วันนี้ · jundot/omlx&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/jundot-omlx-63f63ebf08.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/jundot-omlx-63f63ebf08.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[TypeScript] infisical — Infisical แพลตฟอร์มโอเพนซอร์สสำหรับจัดการความปลอดภัยและซีเคร็ต</title>
+      <link>https://github.com/Infisical/infisical</link>
+      <guid isPermaLink="false">https://github.com/Infisical/infisical#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:46:46 +0700</pubDate>
+      <description>&lt;p&gt;Infisical คือแพลตฟอร์มโครงสร้างพื้นฐานด้านความปลอดภัยแบบโอเพนซอร์สที่ช่วยรวมศูนย์การจัดการซีเคร็ต ใบรับรองดิจิทัล สิทธิ์การเข้าถึง และ AI Agent ไว้ในที่เดียว ซอฟต์แวร์นี้ช่วยแก้ปัญหาการกระจัดกระจายของข้อมูลลับและความเสี่ยงจากการรั่วไหลในโปรเจกต์ ฟีเจอร์เด่นประกอบด้วยแดชบอร์ดจัดการซีเคร็ต ระบบซิงค์กับคลาวด์ต่างๆ การหมุนเวียนคีย์อัตโนมัติ และการสแกนโค้ดเพื่อหาซีเคร็ตที่หลุดรอด เหมาะสำหรับทีมพัฒนาซอฟต์แวร์และองค์กรที่ต้องการยกระดับความปลอดภัย ทั้งนี้สามารถใช้งานผ่านคลาวด์หรือเลือกติดตั้งบนเซิร์ฟเวอร์ตัวเองได้&lt;/p&gt;&lt;p&gt;ภาษา: TypeScript · ⭐ +702 วันนี้ · Infisical/infisical&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/Infisical-infisical-201f241042.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/Infisical-infisical-201f241042.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[TypeScript] chrome-devtools-mcp — Chrome DevTools MCP เครื่องมือควบคุมเบราว์เซอร์สำหรับ AI Agent</title>
+      <link>https://github.com/ChromeDevTools/chrome-devtools-mcp</link>
+      <guid isPermaLink="false">https://github.com/ChromeDevTools/chrome-devtools-mcp#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:45:46 +0700</pubDate>
+      <description>&lt;p&gt;Chrome DevTools MCP คือเครื่องมือที่ช่วยให้อุปกรณ์ AI Coding Agent สามารถควบคุมและตรวจสอบการทำงานของเบราว์เซอร์ Chrome ได้ผ่านโพรโทคอล MCP ซอฟต์แวร์นี้ช่วยแก้ปัญหาการทดสอบและดีบักแอปพลิเคชันเว็บแบบอัตโนมัติผ่านคำสั่งของ AI จุดเด่นคือสามารถดึงข้อมูลประสิทธิภาพ ตรวจสอบเครือข่าย ดูข้อความคอนโซล และบันทึกภาพหน้าจอได้ เหมาะสำหรับนักพัฒนาที่ต้องการให้ AI ช่วยทดสอบและแก้ไขข้อผิดพลาดบนเว็บแอปพลิเคชัน ข้อควรรู้คือเครื่องมือนี้เข้าถึงข้อมูลภายในเบราว์เซอร์ จึงควรระมัดระวังการเปิดเผยข้อมูลส่วนตัว&lt;/p&gt;&lt;p&gt;ภาษา: TypeScript · ⭐ +405 วันนี้ · ChromeDevTools/chrome-devtools-mcp&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/ChromeDevTools-chrome-devtools-mcp-28277edb65.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/ChromeDevTools-chrome-devtools-mcp-28277edb65.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] VoiceStudio — VoiceStudio: สตูดิโอเสียง AI แบบโลคอลทางเลือก ElevenLabs</title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <guid isPermaLink="false">https://github.com/debpalash/VoiceStudio#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:44:46 +0700</pubDate>
+      <description>&lt;p&gt;VoiceStudio เป็นซอฟต์แวร์โอเพนซอร์สสำหรับจัดการเสียงครบวงจรที่ทำงานบนอุปกรณ์ของคุณเองโดยไม่ต้องเชื่อมต่อคลาวด์ แก้ปัญหาการพึ่งพาบริการออนไลน์ราคาแพงด้วยความสามารถในการโคลนเสียง ออกแบบเสียง พากย์วิดีโอ แปลงเสียงพูดเป็นข้อความ และสร้างหนังสือเสียงรองรับถึง 646 ภาษา จุดเด่นคือทำงานแบบออฟไลน์ผ่านโมเดลหลากหลาย เลือกปรับแต่งได้ตามต้องการ และมีความเป็นส่วนตัวสูง เหมาะสำหรับครีเอเตอร์ นักพัฒนา และผู้ที่ต้องการใช้งานเสียง AI เชิงพาณิชย์ ข้อควรรู้คือตัวซอฟต์แวร์หลักใช้งานฟรีภายใต้สัญญาอนุญาต AGPL-3.0 แต่โมเดลเริ่มต้นบางตัวอาจมีเงื่อนไขการใช้งานที่ไม่ใช่เชิงพาณิชย์&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +736 วันนี้ · debpalash/VoiceStudio&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/debpalash-VoiceStudio-9c05f1c3dd.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/debpalash-VoiceStudio-9c05f1c3dd.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] icm-architect — ICM Architect: สกิล AI สำหรับออกแบบโครงสร้างโฟลเดอร์</title>
+      <link>https://github.com/RinDig/icm-architect</link>
+      <guid isPermaLink="false">https://github.com/RinDig/icm-architect#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:43:46 +0700</pubDate>
+      <description>&lt;p&gt;ICM Architect เป็นสกิลสำหรับ AI ที่ช่วยแปลงกระบวนการ ไอเดีย หรือปัญหา ให้กลายเป็นเวิร์กสเปซในรูปแบบโฟลเดอร์ตามหลักการ Interpretable Context Methodology แก้ปัญหาความซับซ้อนของโค้ดจัดระเบียบด้วยการใช้โครงสร้างโฟลเดอร์และไฟล์ Markdown แทนระบบหลายเอเจนต์แบบเดิม จุดเด่นคือรองรับการทำงานร่วมกับ AI หลากหลายตัวผ่านรูปแบบมาตรฐาน Agent Skills และช่วยให้มนุษย์สามารถตรวจสอบสถานะระบบได้ง่าย เหมาะสำหรับนักพัฒนาที่ต้องการจัดการโปรเจกต์และสร้างเวิร์กโฟลว์ให้เอเจนต์ทำงานได้อย่างเป็นระบบ ข้อควรรู้คือตัวเครื่องมือนี้ทำงานผ่านการติดตั้งโฟลเดอร์สกิลลงในแพลตฟอร์ม AI ที่รองรับมาตรฐานดังกล่าว&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +2,810 วันนี้ · RinDig/icm-architect&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/RinDig-icm-architect-34fdae76b8.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/RinDig-icm-architect-34fdae76b8.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] unsloth — Unsloth แอปเดสก์ท็อปสำหรับรันและเทรน LLM ในเครื่อง</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <guid isPermaLink="false">https://github.com/unslothai/unsloth#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:42:46 +0700</pubDate>
+      <description>&lt;p&gt;Unsloth คือแอปพลิเคชันสำหรับรันและฝึกฝนโมเดลภาษาและโมเดลโดเมนอื่นๆ โดยตรงบนคอมพิวเตอร์ส่วนตัว ซอฟต์แวร์นี้แก้ปัญหาความซับซ้อนในการตั้งค่าและช่วยให้การเทรนโมเดลทำได้เร็วขึ้นโดยใช้แรมการ์ดจอน้อยลง จุดเด่นรองรับการทำงานร่วมกับ AI Agent ยอดนิยม การสร้างชุดข้อมูลจากไฟล์เอกสาร และมีระบบจำกัดสิทธิ์ความปลอดภัย เหมาะสำหรับนักพัฒนาที่ต้องการใช้งานและปรับแต่งโมเดล AI แบบออฟไลน์ ข้อควรรู้คือรองรับระบบปฏิบัติการหลากหลายทั้ง Windows, macOS และ Linux&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +476 วันนี้ · unslothai/unsloth&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/unslothai-unsloth-c9836a001c.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/unslothai-unsloth-c9836a001c.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[TypeScript] openui — OpenUI มาตรฐานกลางสำหรับการสร้าง UI ด้วย Generative AI</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="false">https://github.com/thesysdev/openui#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:41:46 +0700</pubDate>
+      <description>&lt;p&gt;OpenUI คือเฟรมเวิร์ก Generative UI แบบฟูลสแตกระดับโอเพนสแตนดาร์ดที่สร้างขึ้นรอบภาษาเฉพาะสำหรับการสตรีมข้อมูล ซอฟต์แวร์นี้ช่วยแก้ปัญหาการแสดงผลส่วนติดต่อผู้ใช้ที่สร้างจาก AI ให้มีความรวดเร็วและเป็นโครงสร้างมากขึ้น จุดเด่นคือภาษา OpenUI Lang ใช้โทเค็นน้อยกว่า JSON ทั่วไป และรองรับการเรนเดอร์ข้ามเฟรมเวิร์กทั้ง React, Vue, Svelte และ Angular เหมาะสำหรับนักพัฒนาที่สร้างแอปพลิเคชันแชทบอตหรือระบบผู้ช่วยอัจฉริยะ ข้อควรรู้คือโปรเจกต์นี้ไม่มีส่วนเกี่ยวข้องกับสกุลเงินดิจิทัลใดๆ ทั้งสิ้น&lt;/p&gt;&lt;p&gt;ภาษา: TypeScript · ⭐ +1,055 วันนี้ · thesysdev/openui&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/thesysdev-openui-2dd221b064.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/thesysdev-openui-2dd221b064.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[TypeScript] wacrm — WACRM ระบบ CRM สำหรับ WhatsApp แบบโอเพนซอร์ส</title>
+      <link>https://github.com/ArnasDon/wacrm</link>
+      <guid isPermaLink="false">https://github.com/ArnasDon/wacrm#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:40:46 +0700</pubDate>
+      <description>&lt;p&gt;WACRM คือเทมเพลตซอฟต์แวร์ CRM สำหรับ WhatsApp ที่สามารถนำไปติดตั้งบนเซิร์ฟเวอร์ตัวเองได้ฟรีโดยใช้สัญญาอนุญาต MIT เครื่องมือนี้ช่วยจัดการกล่องข้อความร่วมกัน รายชื่อติดต่อ และระบบติดตามการขายผ่าน API ทางการของ WhatsApp Business จุดเด่นคือมีระบบอัตโนมัติแบบไม่ต้องเขียนโค้ด ระบบตอบกลับอัตโนมัติด้วย AI และแดชบอร์ดแสดงผลแบบเรียลไทม์ เหมาะสำหรับธุรกิจที่ต้องการระบบจัดการลูกค้าสัมพันธ์ผ่านแชทโดยควบคุมข้อมูลทั้งหมดเอง ข้อควรรู้คือต้องใช้งานร่วมกับโปรเจกต์ Supabase ของผู้ใช้เอง&lt;/p&gt;&lt;p&gt;ภาษา: TypeScript · ⭐ +357 วันนี้ · ArnasDon/wacrm&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/ArnasDon-wacrm-aaeb25681a.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/ArnasDon-wacrm-aaeb25681a.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] Decepticon — Decepticon เอเจนต์แฮกเกอร์อัตโนมัติสำหรับ Red Team</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="false">https://github.com/BitterSecurity/Decepticon#2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 23:39:46 +0700</pubDate>
+      <description>&lt;p&gt;Decepticon เป็นระบบ Autonomous Hacking Agent สำหรับงาน Red Team ที่ช่วยตรวจสอบช่องโหว่ความปลอดภัยด้วย AI เครื่องมือนี้ช่วยลดภาระในการสแกนระบบและเขียนรายงานการทดสอบเจาะระบบ ฟีเจอร์เด่นคือทำงานผ่าน CLI และ TUI มีระบบจัดการผ่าน Docker Compose และกำลังพัฒนาแอปพลิเคชันเดสก์ท็อป เหมาะสำหรับผู้เชี่ยวชาญด้านความปลอดภัยไซเบอร์และนักพัฒนาที่ต้องการทดสอบระบบของตนเอง ปัจจุบันโครงการกำลังถูกพอร์ตไปยังภาษา Rust และมีชุดเครื่องมือเสริมสำหรับใช้งานร่วมกับ AI โค้ดดิ้งเอเจนต์อื่นๆ&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +73 วันนี้ · BitterSecurity/Decepticon&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/BitterSecurity-Decepticon-9e7c877216.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/BitterSecurity-Decepticon-9e7c877216.png" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

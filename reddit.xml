@@ -1,0 +1,215 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Reddit เทคภาษาไทย</title>
+    <link>https://www.reddit.com/r/technology/</link>
+    <description>สรุปโพสต์ยอดนิยมประจำวันจาก r/technology, r/gadgets, r/LocalLLaMA และ r/Android เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sun, 06 Dec 2026 23:54:15 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/reddit.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[r/technology] ซีอีโอ Nvidia เผยทรัมป์เคยขอส่วนแบ่งยอดขายชิปในจีน 50%</title>
+      <link>https://www.reddit.com/r/technology/comments/1ydp488/president_initially_demanded_50_of_nvidias_china/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1ydp488/president_initially_demanded_50_of_nvidias_china/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:50:04 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้พูดถึงคำสัมภาษณ์ของ Jensen Huang ซีอีโอ Nvidia ที่เปิดเผยว่าโดนัลด์ ทรัมป์ เคยเรียกร้องขอส่วนแบ่ง 50% จากยอดขายชิป H200 ในประเทศจีน ประเด็นหลักคือการเจรจาต่อรองโควต้าชิป AI แลกกับการยอมให้ Nvidia ส่งออกสินค้าไปจีนได้ โดยสุดท้ายจบลงที่ตัวเลข 25% ข้อมูลนี้มาจากเอกสารการไต่สวนของสภาผู้แทนราษฎร สมาชิกในกระทู้แสดงความกังวลและวิจารณ์เหตุการณ์นี้อย่างรุนแรงว่าอาจกลายเป็นเรื่องอื้อฉาวครั้งใหญ่&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 40038 · 💬 2535&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/jCnM4L1NrnHrS7T-OVJsQp_GxgN9zzXejMzlKAGKZdk.jpeg?auto=webp&amp;s=dc50e9caf6d7b94f60b1ef7b6b4b76299b93bb01" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/jCnM4L1NrnHrS7T-OVJsQp_GxgN9zzXejMzlKAGKZdk.jpeg?auto=webp&amp;s=dc50e9caf6d7b94f60b1ef7b6b4b76299b93bb01" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] ลูกค้าร้องเรียน Best Buy ขโมย SSD ขนาด 4TB ระหว่างซ่อม</title>
+      <link>https://www.reddit.com/r/technology/comments/1ydxcii/best_buy_accused_of_taking_4tb_samsung_ssd_during/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1ydxcii/best_buy_accused_of_taking_4tb_samsung_ssd_during/</guid>
+      <pubDate>Sun, 06 Dec 2026 08:10:17 +0700</pubDate>
+      <description>&lt;p&gt;ผู้ใช้ Reddit รายหนึ่งนำโน้ตบุ๊ก Asus ไปซ่อมประกันที่ร้าน Best Buy แต่เมื่อรับเครื่องคืนกลับพบว่า SSD ขนาด 4TB ที่อัปเกรดเพิ่มเองหายไป และถูกเปลี่ยนเป็นรุ่น 1TB ของเดิมแทน ลูกค้าจึงรีบแจ้งความกับตำรวจทันทีหลังจากพบความผิดปกติ ประเด็นนี้ทำให้เกิดเสียงวิจารณ์หนาหูในชุมชนออนไลน์ว่าไม่ควรนำคอมพิวเตอร์ไปซ่อมกับร้านค้าหรือช่างกลุ่มนี้ หลายคนแชร์ประสบการณ์ตรงในทำนองเดียวกันว่ามักพบปัญหาการให้บริการที่ไม่น่าไว้วางใจ&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 12810 · 💬 528&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/qye4Efx1WYcSCKxkZfQbhO_35Uo_1kNuUvGh8Otw65Q.jpeg?auto=webp&amp;s=0130f5797d3acea76817566736dca936bbaa0ed3" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/qye4Efx1WYcSCKxkZfQbhO_35Uo_1kNuUvGh8Otw65Q.jpeg?auto=webp&amp;s=0130f5797d3acea76817566736dca936bbaa0ed3" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] ทนายทำเนียบขาวให้คำแนะนำทีมงาน Jensen Huang ก่อนเข้าสภา</title>
+      <link>https://www.reddit.com/r/technology/comments/1ydvqrh/white_house_lawyers_provided_guidance_to_huangs/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1ydvqrh/white_house_lawyers_provided_guidance_to_huangs/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:53:15 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้พูดถึงความช่วยเหลือจากทนายความของทำเนียบขาวที่ให้กับทีมของซีอีโอ Nvidia ก่อนไปปรากฏตัวต่อรัฐสภา ประเด็นหลักคือข้อสงสัยเรื่องความโปร่งใสและการประสานงานกันระหว่างรัฐบาลกับภาคเอกชน ข้อมูลในโพสต์มีจำกัดและเน้นไปที่ข่าวการเมือง คนในกระทู้แสดงความไม่พอใจและมองว่าเจ้าหน้าที่รัฐช่วยเหลือกันเองโดยไม่มีบทลงโทษที่แท้จริง&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 7013 · 💬 166&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/KXfbjGcwZSNUXY0-6iNlHvicxn7hFVg1z_TNoeZ3doI.jpeg?auto=webp&amp;s=f306e49d678cd0dabf02ab46d4310113f0dcc245" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/KXfbjGcwZSNUXY0-6iNlHvicxn7hFVg1z_TNoeZ3doI.jpeg?auto=webp&amp;s=f306e49d678cd0dabf02ab46d4310113f0dcc245" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] ซีไอเอคอนเฟิร์มชัด Alice Huang เอี่ยวหน่วยสืบราชการลับจีน</title>
+      <link>https://www.reddit.com/r/technology/comments/1ye2qjm/cia_chief_broadly_confirms_alice_huangs_ties_to/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1ye2qjm/cia_chief_broadly_confirms_alice_huangs_ties_to/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:01:54 +0700</pubDate>
+      <description>&lt;p&gt;หัวหน้าหน่วย C.I.A. ออกมายืนยันอย่างเป็นทางการว่า Alice Huang มีความเชื่อมโยงกับหน่วยงานข่าวกรองของประเทศจีน ข้อมูลนี้จุดประเด็นความสงสัยในหมู่ผู้ใช้งานอินเทอร์เน็ตว่าเหตุใดหน่วยงานรัฐจึงเพิ่งเปิดเผยเรื่องดังกล่าว ทั้งที่น่าจะมีข้อมูลมานานแล้ว ความเห็นส่วนใหญ่ในกระทู้แสดงความประหลาดใจและเหน็บแนมถึงความล่าช้าในการจัดการ พร้อมทั้งตั้งคำถามถึงบทลงโทษที่รุนแรงต่อกรณีการกระทำผิดในลักษณะนี้&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 3558 · 💬 287&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/mIUENC4mCyVd3vfme2e3OW4T3Q3FXJbF8c4bHLFxy_A.jpeg?auto=webp&amp;s=6f8d151a81ed6a01b5f21ba871035ef52bad6424" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/mIUENC4mCyVd3vfme2e3OW4T3Q3FXJbF8c4bHLFxy_A.jpeg?auto=webp&amp;s=6f8d151a81ed6a01b5f21ba871035ef52bad6424" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] OpenAI และ Anthropic เผยพบช่องโหว่การเข้ารหัสอินเทอร์เน็ต</title>
+      <link>https://www.reddit.com/r/technology/comments/1ydofdh/joint_statement_from_openai_and_anthropic/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1ydofdh/joint_statement_from_openai_and_anthropic/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:20:12 +0700</pubDate>
+      <description>&lt;p&gt;นักวิจัยจาก OpenAI และ Anthropic ค้นพบช่องโหว่ทางคณิตศาสตร์ในระบบเข้ารหัสข้อมูลที่ปกป้องอินเทอร์เน็ตโดยบังเอิญในระหว่างทดสอบโมเดลรุ่นใหม่ บริษัททั้งสองได้แจ้งรัฐบาลสหรัฐฯ ทันทีและยืนยันว่ายังไม่1ภัยคุกคามเร่งด่วนต่อประชาชน พร้อมทั้งเร่งย้ายระบบของตัวเองไปใช้การเข้ารหัสต้านทานควอนตัมให้เร็วยิ่งขึ้น ความเห็นในกระทู้มองว่าการเปิดเผยนี้เป็นความรับผิดชอบที่ดี แต่อีกมุมก็มองว่าสะท้อนปัญหาความเร่งรีบในการพัฒนา AI และความกังวลเรื่องกฎระเบียบ&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 2415 · 💬 1125&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/PX8ZcKloDgIypj3yZQmqB6Hw73KL0nsjejXIj97YtkQ.png?auto=webp&amp;s=fc6794f3aa995f94b7f0cb6b88ebde6c00e5ab06" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/PX8ZcKloDgIypj3yZQmqB6Hw73KL0nsjejXIj97YtkQ.png?auto=webp&amp;s=fc6794f3aa995f94b7f0cb6b88ebde6c00e5ab06" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] เจนเซ่น หวง เผยความสัมพันธ์กับผู้ต้องสงสัยเป็นสายลับจีน</title>
+      <link>https://www.reddit.com/r/technology/comments/1ye4bak/huang_continued_affair_with_suspected_chinese_spy/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1ye4bak/huang_continued_affair_with_suspected_chinese_spy/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:36:06 +0700</pubDate>
+      <description>&lt;p&gt;เจนเซ่น หวง ซีอีโอ Nvidia ยอมรับต่อหน้าสมาชิกสภาสหรัฐฯ ว่าเขามีความสัมพันธ์ชู้สาวกับ อลิซ หวง ผู้ต้องสงสัยว่าเป็นสายลับจีน เป็นเวลาประมาณหกเดือนหลังจากบริษัทของเธอถูกขึ้นบัญชีดำ ความสัมพันธ์นี้ดำเนินต่อไปแม้จะมีการสอบสวนเรื่องการลักลอบส่งออกชิปไปจีนแล้วก็ตาม หวงระบุว่าเขาปรึกษาทนายและได้รับคำแนะนำว่าไม่ต้องเปิดเผยเรื่องนี้ตอนขอใบรับรองความปลอดภัย ความเห็นในกระทู้ส่วนใหญ่มองว่าเรื่องนี้อาจเป็นเกมธุรกิจและตั้งข้อสงสัยถึงผลกระทบที่แท้จริงต่อตัวผู้นำ&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 2278 · 💬 129&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/7wdbGNe0hhc1v6mG7v8evp0ZHeizR1-v-R3dIo37iVw.jpeg?auto=webp&amp;s=fd59fb3df18f424c460ecdf9305a8315113a9ffe" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/7wdbGNe0hhc1v6mG7v8evp0ZHeizR1-v-R3dIo37iVw.jpeg?auto=webp&amp;s=fd59fb3df18f424c460ecdf9305a8315113a9ffe" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] สื่อวิจารณ์คำให้การของ เจนเซ่น หวง ต่อสภาสหรัฐฯ</title>
+      <link>https://www.reddit.com/r/technology/comments/1ydmfg8/jensen_huangs_testimony_was_an_embarrassment/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1ydmfg8/jensen_huangs_testimony_was_an_embarrassment/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:55:04 +0700</pubDate>
+      <description>&lt;p&gt;บทความวิเคราะห์ระบุว่าการเข้าชี้แจงต่อสภาสหรัฐฯ ของ เจนเซ่น หวง แสดงให้เห็นถึงความล้มเหลวในการควบคุมความรับผิดชอบต่อปัญหาภูมิรัฐศาสตร์ หวงพยายามปฏิเสธความรับผิดชอบและเลี่ยงประเด็นการมีความสัมพันธ์กับผู้ต้องสงสัยสายลับจีน ซึ่งอาจละเมิดกฎของบริษัทและกฎหมายควบคุมการส่งออก เหตุการณ์นี้เกิดขึ้นหลังจากเขาลาออกจากตำแหน่งซีอีโอ Nvidia ความเห็นในกระทู้มองว่าเขาค่อนข้างลอยตัวและคงไม่มีบทลงโทษรุนแรงอะไรเกิดขึ้นเนื่องจากเป็นมหาเศรษฐีผู้ทรงอิทธิพล&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 2170 · 💬 248&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/HY0m3HwXmau4BdElomCI4_p2e34drdMPJyhEOZMT-1A.jpeg?auto=webp&amp;s=21ec375d2338a39c087d18fec6219aa84ba717b0" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/HY0m3HwXmau4BdElomCI4_p2e34drdMPJyhEOZMT-1A.jpeg?auto=webp&amp;s=21ec375d2338a39c087d18fec6219aa84ba717b0" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] ผู้ขายบน Etsy ปิดร้านประท้วงนโยบาย AI ใหม่ช่วงคริสต์มาส</title>
+      <link>https://www.reddit.com/r/technology/comments/1ye5s4j/stab_in_the_back_sellers_close_shops_on_etsy_in/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1ye5s4j/stab_in_the_back_sellers_close_shops_on_etsy_in/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:08:13 +0700</pubDate>
+      <description>&lt;p&gt;ข้อมูลจากต้นทางมีจำกัดและไม่มีเนื้อหาในลิงก์ มีเพียงหัวข้อข่าวและคอมเมนต์จากผู้ใช้งานกระทู้ ความเห็นในกระทู้ระบุว่า Etsy กำลังสูญเสียจุดยืนของแพลตฟอร์มดั้งเดิมและพยายามเลียนแบบเว็บไซต์อื่นจนทำให้ผู้ขายไม่พอใจ อดีตพนักงานรายหนึ่งในคอมเมนต์เผยว่าบริษัทเคยให้ความสำคัญกับกำไรมากกว่าความเชื่อใจของผู้ขาย จนทำให้เกิดกระแสต่อต้านและผู้ขายพากันย้ายไปใช้แพลตฟอร์มทางเลือกอื่นแทน&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 1619 · 💬 178&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/0rJAOsSAnZoCm63Cb1M672_Ev0f7MoRRyQiaG9Ry9f8.jpeg?auto=webp&amp;s=4f0da4603f4d802109c72045cb5b1f334a84a082" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/0rJAOsSAnZoCm63Cb1M672_Ev0f7MoRRyQiaG9Ry9f8.jpeg?auto=webp&amp;s=4f0da4603f4d802109c72045cb5b1f334a84a082" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/gadgets] โปรแกรมจำลอง PS2 ใช้งานบน Apple TV 4K ได้แล้วแม้เป็นรุ่นเก่า</title>
+      <link>https://www.reddit.com/r/gadgets/comments/1ydmfos/ps2_emulation_comes_to_apple_tv_4k_even_on_the/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/gadgets/comments/1ydmfos/ps2_emulation_comes_to_apple_tv_4k_even_on_the/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:55:22 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้พูดถึงการอัปเดตแอปพลิเคชัน Consoles เวอร์ชันเบต้าที่รองรับการเล่นเกม PS2, PSP และ Dreamcast บนอุปกรณ์ Apple TV 4K ประเด็นหลักคือนักพัฒนาสามารถทำให้โปรแกรมจำลองทำงานได้ดีโดยไม่ต้องพึ่งพาคอมไพิลเลอร์ JIT ที่แอปเปิลไม่อนุญาต รายละเอียดทดสอบแสดงให้เห็นว่าแม้แต่รุ่นเก่าอย่าง A12 หรือ A15 ก็ยังสามารถรันเกมได้ในระดับที่น่าพอใจ คนในกระทู้ตื่นเต้นและมองว่านี่คือทิศทางใหม่ของการจำลองเกมบนแพลตฟอร์ม Apple&lt;/p&gt;&lt;p&gt;r/gadgets · ⬆ 674 · 💬 37&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/Y64soECdyV--DmZsVXAi2VRW4N5yzjdiuUUbDQeSiQ4.jpeg?auto=webp&amp;s=d7b21f8fe115ea027f02414fad9b158d4b74d0d6" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/Y64soECdyV--DmZsVXAi2VRW4N5yzjdiuUUbDQeSiQ4.jpeg?auto=webp&amp;s=d7b21f8fe115ea027f02414fad9b158d4b74d0d6" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/gadgets] รีวิวแว่น AR ของ Snap เด่นที่ความล้ำแต่ยังมีปัญหาเรื่องบั๊ก</title>
+      <link>https://www.reddit.com/r/gadgets/comments/1ydyblf/snap_specs_review_standalone_ar_glasses_are_neat/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/gadgets/comments/1ydyblf/snap_specs_review_standalone_ar_glasses_are_neat/</guid>
+      <pubDate>Sun, 06 Dec 2026 09:01:21 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้พูดถึงรีวิวแว่นตาความเป็นจริงเสริมหรือ AR รุ่น Specs ของบริษัท Snap ที่มีราคาสูงกว่า 2,000 ดอลลาร์ ประเด็นหลักคือความสามารถในการใช้งานแบบสแตนด์อโลนที่ดีแต่ยังมีข้อจำกัดด้านฮาร์ดแวร์ รายละเอียดระบุว่าตัวแว่นค่อนข้างหนาและหนัก ขาแว่นใหญ่โต และระบบตรวจจับมือยังทำงานผิดพลาดบ่อยครั้ง ข้อมูลจากต้นทางมีจำกัดเพราะเป็นรีวิวช่วงเริ่มต้น&lt;/p&gt;&lt;p&gt;r/gadgets · ⬆ 9 · 💬 0&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/pO4XdMufl0yQshe84yATozGuOkSwi6kKiLOBMF8n1OY.jpeg?auto=webp&amp;s=6385a20712497fe08c72da0c2fb62a845362eac5" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/pO4XdMufl0yQshe84yATozGuOkSwi6kKiLOBMF8n1OY.jpeg?auto=webp&amp;s=6385a20712497fe08c72da0c2fb62a845362eac5" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/gadgets] Sony เปิดพรีออเดอร์ PS5 Slim เครื่องรีเฟิร์บช่วงเทศกาล</title>
+      <link>https://www.reddit.com/r/gadgets/comments/1ye7b3k/sony_has_preorders_for_refurbished_ps5_slim/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/gadgets/comments/1ye7b3k/sony_has_preorders_for_refurbished_ps5_slim/</guid>
+      <pubDate>Sun, 06 Dec 2026 17:46:21 +0700</pubDate>
+      <description>&lt;p&gt;Sony แก้ปัญหาของขาดตลาดด้วยการเปิดให้จอง PS5 Slim เครื่องรีเฟิร์บโดยตรง ราคาเริ่มต้นสูงกว่าราคาเปิดตัวเดิมเล็กน้อยพร้อมการรับประกัน 12 เดือนเต็ม สาเหตุหลักที่ทำให้เครื่องใหม่หายากคาดว่ามาจากการรอเล่นเกม GTA 6 รวมถึงปัญหาชิ้นส่วนฮาร์ดแวร์ขาดแคลนในช่วงนี้ ในขณะที่ฝั่ง Microsoft เองก็ประสบปัญหาเครื่อง Xbox ขาดตลาดและราคาพุ่งสูงเช่นกัน ทำให้ผู้บริโภคที่ต้องการหาเครื่องเล่นเกมมารองรับช่วงเทศกาลต้องเผชิญกับความยากลำบากและราคาสูง&lt;/p&gt;&lt;p&gt;r/gadgets · ⬆ 0 · 💬 3&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/dO1XZb6uK48t-viVDebhlXY9Zbk4zju6yOb8_dSqlOk.jpeg?auto=webp&amp;s=15336a6ce544f0cebea4a127f02b29c39af2726d" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/dO1XZb6uK48t-viVDebhlXY9Zbk4zju6yOb8_dSqlOk.jpeg?auto=webp&amp;s=15336a6ce544f0cebea4a127f02b29c39af2726d" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] ปล่อยตัวโมเดล Qwen4 35B A3B พร้อมไฟล์ควอนไทเซชันใหม่</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1ye58hn/release_qwen4_35b_a3b_gsqrco/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1ye58hn/release_qwen4_35b_a3b_gsqrco/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:33:24 +0700</pubDate>
+      <description>&lt;p&gt;มีการปล่อยโมเดล Qwen4-35B-A3B ออกมาให้ดาวน์โหลดในรูปแบบ GSQ และ RCO ที่ขนาดความละเอียด 2.75 ถึง 3.50 บิตต่อเวท โมเดลนี้เป็นสถาปัตยกรรมแบบ sparse mixture-of-experts ที่มีบริบทสูงถึง 1 ล้านโทเค็นและมีไฟล์ GGUF ให้เลือกใช้งานหลากหลายขนาด ผู้ใช้งานในกระทู้ต่างตื่นเต้นและดีใจกับการปล่อยโมเดลตัวนี้ พร้อมทั้งแลกเปลี่ยนมุมมองว่าผลลัพธ์จากการใช้งานจริงมักจะเชื่อถือได้ดีกว่าคะแนนจากเบนช์มาร์กทั่วไป&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 574 · 💬 134&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/xc485c3jhw5i1.png?width=140&amp;height=105&amp;auto=webp&amp;s=d9db2f7a175a2aa8514aa6f9c9153dfbb97f9fd6" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/xc485c3jhw5i1.png?width=140&amp;height=105&amp;auto=webp&amp;s=d9db2f7a175a2aa8514aa6f9c9153dfbb97f9fd6" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] เตรียมพบกับ Qwen4-35B-A3B Unbound โมเดลไร้การเซ็นเซอร์ที่ปรับปรุงรอบด้าน</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1ydtpva/qwen435ba3b_unbound_training_is_almost_complete/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1ydtpva/qwen435ba3b_unbound_training_is_almost_complete/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:14:52 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้ประกาศความคืบหน้าการฝึกฝนโมเดล Qwen4-35B-A3B ในเวอร์ชัน Unbound ซึ่งถูกปรับแต่งให้เป็นโมเดลไร้การเซ็นเซอร์ที่เหนือกว่ารุ่นดั้งเดิมในทุกๆ ด้าน ทีมงานระบุว่าได้แก้ไขปัญหาเรื่องภาษาและปรับปรุงระบบการคิด รวมถึงยกระดับความสามารถในการสวมบทบาท (Roleplay) ให้ดียิ่งขึ้น ผู้พัฒนาเตรียมปล่อยน้ำหนักแบบเปิดภายใต้ไลเซนส์ Apache 2.0 พร้อมรองรับ GGUF ทันที ความเห็นในกระทู้ตื่นเต้นกับข่าวนี้แต่ก็ตั้งตารอดูหลักฐานยืนยันผลการทดสอบจริงตามคำกล่าวอ้าง&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 406 · 💬 181&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] ทดลองใช้ Qwen 4 35B-A3B สร้างเกม 3D บนเบราว์เซอร์ได้สำเร็จบนการ์ดจอเก่า</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1ydp78j/qwen_4_35ba3b_is_awesome/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1ydp78j/qwen_4_35ba3b_is_awesome/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:53:32 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้แชร์ประสบการณ์การใช้โมเดล Qwen 4 35B-A3B รันบนฮาร์ดแวร์ประหยัดต้นทุนอย่างการ์ดจอ RTX 2070 แล็ปท็อปที่มี VRAM 8GB เจ้าของโพสต์สามารถสั่งงานผ่านพรอมต์จนได้เกม 3D บนเบราว์เซอร์ที่มีระบบขับรถ ตำรวจไล่ล่า และควบคุมผ่านมือถือได้ภายในเวลาไม่กี่ชั่วโมง ความเร็วในการประมวลผลเฉลี่ยอยู่ที่ 35 โทเค็นต่อวินาที ซึ่งโมเดลตัวอื่นที่นำมาทดลองไม่สามารถทำได้ถึงระดับนี้ ความเห็นในกระทู้ต่างทึ่งกับความสามารถของโมเดลขนาดนี้บนแรมการ์ดจอที่จำกัด และกังวลว่าการ์ดจอ VRAM น้อยอาจจะหายากขึ้นในอนาคต&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 336 · 💬 87&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/bmMxMWZ5dTlmczVpMYQuwyt0b5SZ08kFNCOQ5CS_eXPEBnn_6vDUWuXBmLgF.png?auto=webp&amp;s=a6d37a49bf98da9abdc2fc1cb7794223592d817f" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/bmMxMWZ5dTlmczVpMYQuwyt0b5SZ08kFNCOQ5CS_eXPEBnn_6vDUWuXBmLgF.png?auto=webp&amp;s=a6d37a49bf98da9abdc2fc1cb7794223592d817f" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] เสียงชื่นชมถล่มทลายกับประสิทธิภาพของ Qwen 4 35b</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1ydu5el/qwen_4_35b_is_amazing/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1ydu5el/qwen_4_35b_is_amazing/</guid>
+      <pubDate>Sun, 06 Dec 2026 05:35:06 +0700</pubDate>
+      <description>&lt;p&gt;ผู้ใช้งานบนกระทู้พากันพูดถึงโมเดล Qwen 4 35b ในแง่บวกอย่างมากว่าเป็นรุ่นที่ใช้งานได้ดีจริงและช่วยทำงานได้จริงเทียบชั้นกับบริการออนไลน์ชื่อดัง หลายคนบอกว่านี่คือโมเดลขนาดพกพาที่ตอบโจทย์งานประจำวันได้ถึงเกือบสมบูรณ์แบบโดยไม่ต้องใช้ทรัพยากรฮาร์ดแวร์ราคาแพง ความเห็นในกลุ่มมองว่าโมเดลนี้ถือเป็นจุดเปลี่ยนครั้งใหญ่ที่ยกระดับความฉลาดและความเร็วขึ้นจากเวอร์ชันก่อนหน้าอย่างเห็นได้ชัด&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 304 · 💬 144&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] แนะเครื่องมือ Oathburn สำหรับถอดการเซ็นเซอร์โมเดล AI บนฮาร์ดแวร์ตัวเอง</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1ydvqin/with_the_drop_of_qwen4_want_to_remind_you_all_you/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1ydvqin/with_the_drop_of_qwen4_want_to_remind_you_all_you/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:52:54 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้นำเสนอโปรเจกต์ Oathburn ซึ่งเป็นเครื่องมือโอเพนซอร์สสำหรับถอดรหัสความปฏิเสธและการเซ็นเซอร์ (Abliteration) ของ LLM โดยรันบนฮาร์ดแวร์ของผู้ใช้เอง ทีมผู้พัฒนาได้ฟอร์กมาจากโปรเจกต์ Heretic ที่ถูกปิดตัวไป พร้อมรวมคำขอแก้ไขต่างๆ เข้าไว้ด้วยกันเพื่อให้ใช้งานได้ต่อเนื่อง เครื่องมือนี้จะค้นหาพารามิเตอร์ที่สั่งปฏิเสธแล้วพลิกกลับโดยไม่ต้องฝึกโมเดลใหม่ตั้งแต่ต้น เพื่อความปลอดภัยและหลีกเลี่ยงมัลแวร์จากแหล่งภายนอก ความเห็นในกระทู้มีการถกกันเรื่องลิงก์ repository ที่ถูกต้องและการสนับสนุนการทำงานร่วมกับฟีเจอร์อื่นๆ&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 304 · 💬 46&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/HKsId6p3wJQqp1GUXU18HSNWy6BepUAYoTShgdWM-sc.png?auto=webp&amp;s=db6aaeba7161090e7c36e2e427b9c7547c234376" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/HKsId6p3wJQqp1GUXU18HSNWy6BepUAYoTShgdWM-sc.png?auto=webp&amp;s=db6aaeba7161090e7c36e2e427b9c7547c234376" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] กระแส AI ทำราคาการ์ดจอ RTX 5090 ในยุโรปพุ่งสูงลิ่ว</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1ye6quk/ai_boom_is_pricing_us_out_of_local_ai_the/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1ye6quk/ai_boom_is_pricing_us_out_of_local_ai_the/</guid>
+      <pubDate>Sun, 06 Dec 2026 17:10:30 +0700</pubDate>
+      <description>&lt;p&gt;ผู้ใช้ Reddit รายหนึ่งเก็บข้อมูลราคาการ์ดจอในยุโรปพบว่า RTX 5090 มีราคาเพิ่มขึ้นอย่างมากจากเดิมราว 3,283 ยูโรพุ่งไปถึง 7,500 ยูโรหรือมากกว่านั้นเนื่องจากความต้องการใช้ชิปสำหรับ AI สะท้อนปัญหาความต้องการแรม GDDR7 ที่ถูกดึงไปใช้ฝั่งศูนย์ข้อมูลจนส่งผลกระทบต่อตลาดพีซี ความเห็นในกระทู้วิจารณ์ว่า RTX 5090 ไม่ใช่การ์ดจอ AI แท้ๆ แต่เหมาะกับการประมวลผลมากกว่า พร้อมทั้งตำหนิ Nvidia ที่ตัดช่องเชื่อมต่อ SLI ออกไป&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 290 · 💬 165&lt;/p&gt;</description>
+      <enclosure url="https://cf.preview.redd.it/6th6ndqkyw5i1.png?auto=webp&amp;s=3baf7ef6177cf027662571cad06bffcd3fb56287" type="image/png" length="0" />
+      <media:content url="https://cf.preview.redd.it/6th6ndqkyw5i1.png?auto=webp&amp;s=3baf7ef6177cf027662571cad06bffcd3fb56287" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] อัปเดตผลงาน Qwen 4 35b บนกระดานผู้นำ Harness</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1ydstpg/harness_leaderboard_qwen_4_35b_update/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1ydstpg/harness_leaderboard_qwen_4_35b_update/</guid>
+      <pubDate>Sun, 06 Dec 2026 04:33:30 +0700</pubDate>
+      <description>&lt;p&gt;มีการโพสต์อัปเดตอันดับคะแนนของโมเดล Qwen 4 35b บนลีดเดอร์บอร์ด Harness ให้ผู้สนใจได้ติดตามกัน ความเห็นในกระทู้ส่วนใหญ่แสดงความสงสัยต่อความน่าเชื่อถือของผลลัพธ์ โดยระบุว่าตัวเลขคะแนนอาจไม่สะท้อนการใช้งานจริง เนื่องจากประสิทธิภาพขึ้นอยู่กับตัว LLM และ system prompt ที่นำมาใช้งานร่วมกัน นอกจากนี้ยังมีผู้แสดงความเสียดายต่อสถานะของค่าย Mistral ที่ปัจจุบันตกลงมาอยู่ท้ายตาราง&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 224 · 💬 111&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/umst7r5w7t5i1.png?auto=webp&amp;s=48b67f29ce467ce295faec49ac660c51968e523e" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/umst7r5w7t5i1.png?auto=webp&amp;s=48b67f29ce467ce295faec49ac660c51968e523e" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] Qwen4 โมเดล 35B รันบน Mac แรม 16GB ได้ความเร็วดี</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1yeaakd/qwen4_is_really_the_turning_point_for_local_llms/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1yeaakd/qwen4_is_really_the_turning_point_for_local_llms/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:38:07 +0700</pubDate>
+      <description>&lt;p&gt;ผู้ใช้งานทดสอบรันโมเดลภาษาขนาดใหญ่ Qwen4 ขนาด 35B แบบ MoE บน Mac ชิป M4 แรม 16GB และทำความเร็วเฉลี่ยได้ประมาณ 10 โทเค็นต่อวินาทีโดยสตรีมผู้เชี่ยวชาญมาจาก SSD ถือเป็นจุดเปลี่ยนสำคัญที่ทำให้คนทั่วไปสามารถใช้งานโมเดลท้องถิ่นประสิทธิภาพสูงได้โดยไม่ต้องมีศูนย์ข้อมูลที่บ้าน ความเห็นในกระทู้ระบุว่านี่คือความก้าวหน้าครั้งใหญ่สำหรับฝั่งผู้ใช้งานทั่วไป แต่อาจยังมีข้อจำกัดเรื่องการใช้เหตุผลเมื่อเทียบกับโมเดลตัวอื่น&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 181 · 💬 51&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/bfDsuQsOZ_oexqbYJiIbHZw0JTbto3HKygOAjNamBfA.png?auto=webp&amp;s=ceeb25ca5f2b2b5730ec40ab2050dba65c2d24c1" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/bfDsuQsOZ_oexqbYJiIbHZw0JTbto3HKygOAjNamBfA.png?auto=webp&amp;s=ceeb25ca5f2b2b5730ec40ab2050dba65c2d24c1" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/Android] รีวิว Vivo X500 Pro Max สมาร์ทโฟนกล้อง Zeiss และแบตเตอรี่อึดระดับท็อป</title>
+      <link>https://www.reddit.com/r/Android/comments/1ydr7mj/a_toptier_smartphone_with_a_bestinclass_zeiss/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/Android/comments/1ydr7mj/a_toptier_smartphone_with_a_bestinclass_zeiss/</guid>
+      <pubDate>Sun, 06 Dec 2026 03:19:50 +0700</pubDate>
+      <description>&lt;p&gt;บทความรีวิวสมาร์ทโฟนระดับเรือธง Vivo X500 Pro Max ที่โดดเด่นเรื่องกล้องถ่ายภาพจาก Zeiss ประสิทธิภาพการทำงาน และแบตเตอรี่ที่ใช้งานได้ยาวนาน ตัวเครื่องมีขอบจอบางเฉียบและใช้วัสดุกระจกกันรอยคุณภาพสูง อย่างไรก็ตาม จุดสังเกตคือระบบระบายความร้อนอาจมีข้อจำกัดเมื่อใช้งานหนักต่อเนื่อง ตัวเครื่องค่อนข้างหนัก และหากซื้อเครื่องนำเข้าจากจีนจะได้สเปกแรมที่สูงกว่ารุ่นขายในยุโรปในราคาที่คุ้มค่ากว่า ความเห็นในกระทู้สรุปจุดเด่นว่าแบตเตอรี่อึด จอภาพสว่างและชิปเซ็ตเร็ว แต่ติเรื่องความร้อนและน้ำหนักที่ค่อนข้างมาก&lt;/p&gt;&lt;p&gt;r/Android · ⬆ 71 · 💬 19&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/vykWRjzjTQKDr6puypmyQVQRe1fE_357wcvLAbzrw3s.jpeg?auto=webp&amp;s=1cf45446f3a51364520260b75c0d3838c03b71a4" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/vykWRjzjTQKDr6puypmyQVQRe1fE_357wcvLAbzrw3s.jpeg?auto=webp&amp;s=1cf45446f3a51364520260b75c0d3838c03b71a4" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/Android] Cheip OS ระบบปฏิบัติการภาษา Rust สำหรับมือถือรุ่นเก่า</title>
+      <link>https://www.reddit.com/r/Android/comments/1ye9q38/cheip_os_an_os_in_rust_on_mainline_linux_and/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/Android/comments/1ye9q38/cheip_os_an_os_in_rust_on_mainline_linux_and/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:09:15 +0700</pubDate>
+      <description>&lt;p&gt;Cheip OS เป็นระบบปฏิบัติการใหม่ที่เขียนด้วยภาษา Rust บนเคอร์เนล Linux และ postmarketOS ออกแบบมาเพื่อคืนชีพให้กับโทรศัพท์มือถือและแท็บเล็ตเก่าที่ไม่ได้รับอัปเดตแล้ว ผู้ใช้สามารถติดตั้งผ่านเบราว์เซอร์ได้หากปลดล็อก bootloader แล้ว โดยมีหน้าจอติดตั้งที่รองรับหลายรุ่นและมีแผนอัปเดตต่อเนื่อง ความเห็นในกระทู้ตั้งคำถามว่าระบบนี้ใช้วิธีพัฒนาอย่างไร และมีการทำตลาดขายโทรศัพท์รุ่นเก่าที่ติดตั้งระบบนี้พร้อมสัญญาอัปเดตยาวนานด้วย&lt;/p&gt;&lt;p&gt;r/Android · ⬆ 34 · 💬 7&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/pUPjI0bBR5C_mi2Hn9YJeBw-2uQmEwW0Tb3HCHHhUiA.png?auto=webp&amp;s=991c1972e2e05da48b82b4de5fd80149e86b925d" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/pUPjI0bBR5C_mi2Hn9YJeBw-2uQmEwW0Tb3HCHHhUiA.png?auto=webp&amp;s=991c1972e2e05da48b82b4de5fd80149e86b925d" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/Android] แอปพลิเคชัน Dextop โหมดเดสก์ท็อปบน Google Play Store</title>
+      <link>https://www.reddit.com/r/Android/comments/1yds27x/dextop_desktop_mode_apps_on_google_play/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/Android/comments/1yds27x/dextop_desktop_mode_apps_on_google_play/</guid>
+      <pubDate>Sun, 06 Dec 2026 03:58:24 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นการแนะนำแอปพลิเคชัน Dextop บน Google Play Store ซึ่งเป็นเครื่องมือที่ช่วยให้ผู้ใช้งานสามารถเปิดใช้งานโหมดเดสก์ท็อปบนอุปกรณ์แอนดรอยด์ได้ ข้อมูลจากต้นทางมีจำกัดเนื่องจากเป็นเพียงการแชร์ลิงก์หน้าดาวน์โหลดแอปโดยไม่มีรายละเอียดเชิงลึกหรือความเห็นเพิ่มเติมจากผู้ใช้งานในกระทู้&lt;/p&gt;&lt;p&gt;r/Android · ⬆ 0 · 💬 1&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/mE42Dk3ZK3NyDiMuKC7AtDfMEf9o_y6hEvwYnqAwmE8.png?auto=webp&amp;s=66233d30f0cf6551696a968b7eb386557a72d215" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/mE42Dk3ZK3NyDiMuKC7AtDfMEf9o_y6hEvwYnqAwmE8.png?auto=webp&amp;s=66233d30f0cf6551696a968b7eb386557a72d215" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/Android] แอปพลิเคชัน Macro Spotlight Private Finder บน Google Play Store</title>
+      <link>https://www.reddit.com/r/Android/comments/1ydrvr2/macro_spotlight_private_finder/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/Android/comments/1ydrvr2/macro_spotlight_private_finder/</guid>
+      <pubDate>Sun, 06 Dec 2026 03:50:14 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นการแชร์ลิงก์ของแอปพลิเคชัน Macro Spotlight Private Finder บน Google Play Store ข้อมูลจากแหล่งต้นทางมีจำกัดมากและไม่มีเนื้อหาบรรยายสรรพคุณหรือความเห็นจากผู้ใช้งานในกระทู้ ทำให้ไม่สามารถสรุปรายละเอียดเชิงลึกของฟังก์ชันการทำงานได้&lt;/p&gt;&lt;p&gt;r/Android · ⬆ 0 · 💬 1&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/rEeRiZMDSNRm7gm_iLR6ZH-hTESK_siYH3tziFTXcug.png?auto=webp&amp;s=e67a2e423c6f6c5709e13f36f54a82c97fd23d25" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/rEeRiZMDSNRm7gm_iLR6ZH-hTESK_siYH3tziFTXcug.png?auto=webp&amp;s=e67a2e423c6f6c5709e13f36f54a82c97fd23d25" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

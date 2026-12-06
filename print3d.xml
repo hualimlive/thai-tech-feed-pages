@@ -1,0 +1,237 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>ข่าววงการ 3D Printing และการปั้นโมเดล 3 มิติ ภาษาไทย</title>
+    <link>https://3dprintingindustry.com/</link>
+    <description>สรุปข่าวเครื่องพิมพ์ 3 มิติ วัสดุ เทคนิค และโปรแกรมปั้น/สร้างโมเดล (Blender, ZBrush ฯลฯ) จากสำนักข่าวต่างประเทศ เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sun, 06 Dec 2026 23:55:11 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/print3d.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlenderNation] CG General ปลั๊กอิน Blender ตรวจสอบความผิดพลาดก่อนเรนเดอร์</title>
+      <link>https://www.blendernation.com/2026/12/06/cg-general-a-diagnostic-add-on-that-finds-whats-wrong-with-your-scene-before-you-render-it/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/06/cg-general-a-diagnostic-add-on-that-finds-whats-wrong-with-your-scene-before-you-render-it/</guid>
+      <pubDate>Sun, 06 Dec 2026 21:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Muhammad Haris Saleem เปิดตัว CG General ซึ่งเป็น add-on สำหรับโปรแกรม Blender ที่ช่วยตรวจสอบความผิดพลาดใน scene ก่อนทำการเรนเดอร์ โดยมีเครื่องมือ Triage ตรวจสอบจุดบกพร่องกว่า 98 รายการทั้งเรื่องประสิทธิภาพ เรขาคณิต วัสดุ และแสง พร้อมให้คำแนะนำแบบละเอียดแต่ไม่มีการแก้ไขให้อัตโนมัติ นอกจากนี้ยังมีเครื่องมือ Lighting Doctor ที่ใช้ AI วิเคราะห์และแนะนำการจัดแสงใน scene ช่วยให้ผู้ใช้งานสามารถแก้ไขปัญหาต่างๆ ได้ตรงจุดและรวดเร็วยิ่งขึ้นก่อนส่งงานเรนเดอร์จริง&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/08/CG-General-Render2-800x450.png.webp" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/08/CG-General-Render2-800x450.png.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] COBRA Golf เปิดตัวไดรเวอร์ใหม่หน้าไม้ไทเทเนียมพิมพ์ 3 มิติ</title>
+      <link>https://3dprint.com/338070/cobra-golf-releases-driver-with-a-3d-printed-titanium-face/</link>
+      <guid isPermaLink="false">https://3dprint.com/338070/cobra-golf-releases-driver-with-a-3d-printed-titanium-face/</guid>
+      <pubDate>Sun, 06 Dec 2026 20:00:14 +0700</pubDate>
+      <description>&lt;p&gt;COBRA Golf เปิดตัวไม้กอล์ฟรุ่นใหม่ SVT Driver ที่มาพร้อมหน้าไม้ไทเทเนียมผลิตด้วยเทคโนโลยีการพิมพ์ 3 มิติ ซึ่งผ่านการรับรองจาก USGA และเตรียมวางจำหน่ายในเดือนมกราคมนี้ โดยบริษัทได้พัฒนาไม้กอล์ฟที่ใช้เทคโนโลยี AM มาแล้วถึง 26 รุ่นเพื่อช่วยเพิ่มความแม่นยำและการชดเชยความผิดพลาดในการตี การใช้วิธีการพิมพ์ 3 มิติช่วยให้สามารถออกแบบโครงสร้างภายในที่ซับซ้อนและปรับแต่งประสิทธิภาพให้เหมาะกับนักกอล์ฟแต่ละกลุ่มได้ดีขึ้น ถือเป็นอีกหนึ่งก้าวสำคัญของการนำเทคโนโลยีการผลิตแบบเพิ่มเนื้อวัสดุมาใช้ในอุตสาหกรรมอุปกรณ์กีฬา&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/cobra.webp" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/cobra.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Hackaday] เบื้องหลังการใช้ 3D printing ทำหนัง Stop Motion</title>
+      <link>https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/</link>
+      <guid isPermaLink="false">https://hackaday.com/2026/12/06/stop-motion-and-modern-3d-printing/</guid>
+      <pubDate>Sun, 06 Dec 2026 19:00:00 +0700</pubDate>
+      <description>&lt;p&gt;สตูดิโอ LAIKA นำเทคโนโลยี 3D printing แบบ polyjet มาใช้สร้างโมเดลตัวละครสำหรับภาพยนตร์แอนิเมชัน Stop Motion เทคโนโลยีนี้ช่วยพิมพ์งานออกมาได้หลายสีในตัวเดียว ทำให้ไม่ต้องเสียเวลาลงสีด้วยมือทีละเฟรมสำหรับใบหน้า เส้นผม และเสื้อผ้า นอกจากนี้ยังใช้การพิมพ์แบบใสกับส่วนดวงตาเพื่อความสมจริง และผสมผสานวัสดุหลากหลายเพื่อให้ขยับท่าทางได้โดยไม่คืนรูปเดิม สำหรับผู้ที่สนใจงานพิมพ์ FDM ข่าวนี้ยังแนะนำให้ลองหาระบบ multi-material แบบเปิดซอร์สมาใช้งานร่วมกันได้ แม้เครื่องพิมพ์ระดับอุตสาหกรรมเหล่านี้จะมีราคาสูงเท่ากับบ้านหนึ่งหลัง แต่ก็เป็นแนวทางศึกษาที่ดีสำหรับคนทำโมเดล 3 มิติ&lt;/p&gt;&lt;p&gt;ที่มา: Hackaday&lt;/p&gt;</description>
+      <enclosure url="https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png" type="image/png" length="0" />
+      <media:content url="https://hackaday.com/wp-content/uploads/2026/12/Inside-LAIKA-Studios-3D-Printing-Factory-4-16-screenshot.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] สอนปั้นตัวละคร 3 มิติ ตัวแรกใน Blender แบบเข้าใจง่าย</title>
+      <link>https://www.blendernation.com/2026/12/06/how-to-make-your-first-3d-character-in-blender/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/06/how-to-make-your-first-3d-character-in-blender/</guid>
+      <pubDate>Sun, 06 Dec 2026 19:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Keelan Jon เผยแพร่บทเรียนการปั้นตัวละคร 3 มิติรูปอัศวินอวกาศแบบ low poly ภายในเวลา 10 นาทีโดยใช้ Blender เหมาะสำหรับผู้เริ่มต้น เทคนิคที่ใช้ประกอบด้วยการใช้ Mirror modifier การ extrude เพื่อขึ้นรูปตัวร่าง และการใช้ add-on ฟรีอย่าง Atlas Hero ช่วยจัดการ UV แบบรวดเร็วโดยไม่ต้องทำ UV painting รวมถึงการใส่โครงกระดูก armature แบบอัตโนมัติเพื่อให้ตัวละครขยับได้ วิธีการเหล่านี้ช่วยให้มือใหม่สามารถสร้างโมเดลตัวละครของตัวเองได้โดยไม่ต้องผ่านขั้นตอนที่ซับซ้อน&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/12/frame-10m10-final-render-800x450.jpg.webp" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/12/frame-10m10-final-render-800x450.jpg.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] lodsmith ปลั๊กอิน Blender สร้างโมเดลโลว์โพลี</title>
+      <link>https://www.blendernation.com/2026/12/06/lodsmith-local-low-poly-game-props-from-json-recipes/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/06/lodsmith-local-low-poly-game-props-from-json-recipes/</guid>
+      <pubDate>Sun, 06 Dec 2026 15:00:00 +0700</pubDate>
+      <description>&lt;p&gt;lodsmith เป็น add-on ฟรีและเป็นโอเพนซอร์ส Apache-2.0 สำหรับโปรแกรม Blender เพื่อช่วยสร้างพร็อพเกมอินดี้แบบ low-poly ในเครื่องแบบ local ผู้ใช้เพียงแค่ติดตั้งเลือก recipe เช่น ลังไม้ แล้วกด Build ก็จะได้ชิ้นส่วน mesh ที่กำหนดจำนวน triangle ไว้เรียบร้อย ตัวโปรแกรมมาพร้อม recipe ถึง 136 แบบใน 18 หมวดหมู่ และรองรับการ export เป็นไฟล์ GLB ทันที ระบบนี้ทำงานในเครื่องโดยไม่ต้องเรียกใช้ cloud mesh API และไม่รันโค้ด bpy อันตรายในฉาก ผู้พัฒนาสามารถเพิ่มเนื้อหาใหม่ได้ง่าย ๆ เพียงแค่เขียนไฟล์ JSON โดยไม่ต้องแก้ไขโค้ด Python เหมาะมากสำหรับคนทำเกมที่ต้องการสร้างพร็อพฉากจำนวนมากอย่างรวดเร็ว&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/09/blendernation-hero-800x450.png.webp" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/09/blendernation-hero-800x450.png.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] วิธีแก้ข้อต่อตัวละครพับแล้วยุบด้วย corrective bones</title>
+      <link>https://www.blendernation.com/2026/12/05/fixing-ugly-deformations-with-corrective-bones-in-blender-and-rigify/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/05/fixing-ugly-deformations-with-corrective-bones-in-blender-and-rigify/</guid>
+      <pubDate>Sun, 06 Dec 2026 03:00:00 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้สอนวิธีใช้ corrective bones ในโปรแกรม Blender เพื่อแก้ปัญหาข้อนิ้ว ศอก และเข่าแฟบหรือยุบตัวผิดรูปเวลาดัดโมเดลตัวละคร ศิลปิน Pierrick Picaut แนะนำให้สร้างกระดูกเสริมและตั้งค่า constraint เพื่อรักษารักษาวอลลุ่มของข้อต่อแทนการใช้ shape keys ที่ใช้ซ้ำไม่ได้ วิธีนี้นำไปฝังรวมกับ Rigify meta rig เพื่อให้ใช้กับตัวละครอื่นๆ ได้ทันทีโดยไม่ต้องตั้งค่าใหม่ทั้งหมด แนวทางนี้เหมาะสำหรับผู้ที่ต้องการทำอนิเมชั่นตัวละครให้ดูเป็นธรรมชาติและใช้ซ้ำได้ง่าย ข้อมูลจากต้นทางระบุว่าโมเดลตัวอย่างบางส่วนดาวน์โหลดได้ฟรี ส่วนวิธีทำแบบละเอียดมาจากคอร์สเรียนเสียเงิน&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/12/featured-hand-1600-800x450.jpg.webp" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/12/featured-hand-1600-800x450.jpg.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Creative Bloq] Bambu Lab จัดโปรโมชั่นคริสต์มาส ลดราคาเครื่องพิมพ์ 3 มิติสูงสุด $100</title>
+      <link>https://www.creativebloq.com/deals/bambu-labs-christmas-bundle-deals-slash-up-to-usd100-off-3d-printers-for-beginners-and-pros</link>
+      <guid isPermaLink="false">https://www.creativebloq.com/deals/bambu-labs-christmas-bundle-deals-slash-up-to-usd100-off-3d-printers-for-beginners-and-pros</guid>
+      <pubDate>Sat, 05 Dec 2026 23:00:27 +0700</pubDate>
+      <description>&lt;p&gt;Bambu Lab จัดแคมเปญลดราคาช่วงคริสต์มาสสำหรับเครื่องพิมพ์ 3 มิติหลายรุ่น ทั้งสำหรับผู้เริ่มต้นและมืออาชีพ โดยรุ่น A1 Combo ลดลง $40 ส่วนรุ่น P2S Combo และ H2D Combo ลดราคาลงรุ่นละ $100 นอกจากนี้ยังมีส่วนลดฟิลาเมนต์สูงสุดถึง 35 เปอร์เซ็นต์ รุ่น A1 เป็นเครื่องพิมพ์ FDM แบบเปิดที่มีพื้นที่พิมพ์ 256x256x256 มิลลิเมตร พร้อมระบบปรับเทียบอัตโนมัติ เหมาะสำหรับผู้เริ่มต้น ส่วน P2S และ H2D เป็นรุ่นเรือธงที่รองรับงานวัสดุวิศวกรรมและงานหลากสี ช่วยให้ผู้ใช้งานที่บ้านและธุรกิจขนาดเล็กทำงานได้สะดวกและรวดเร็วยิ่งขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Creative Bloq&lt;/p&gt;</description>
+      <enclosure url="https://cdn.mos.cms.futurecdn.net/VYf6x7YSfzYbVsYgMYk7jZ-1920-80.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.mos.cms.futurecdn.net/VYf6x7YSfzYbVsYgMYk7jZ-1920-80.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] เทคนิคการจัดแสงใน Blender เพื่อสร้างอารมณ์ให้ผลงาน 3 มิติ</title>
+      <link>https://www.blendernation.com/2026/12/05/there-is-more-to-lighting/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/05/there-is-more-to-lighting/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:00:00 +0700</pubDate>
+      <description>&lt;p&gt;บทความจาก Jed Bradford แนะนำวิธีจัดแสงใน Blender เพื่อยกระดับงานเรนเดอร์ให้สื่ออารมณ์และเรื่องราวได้ดีขึ้น โดยขนาดของแสงมีผลต่อความคมชัดของเงา และการใช้โทนสีช่วยกำหนดความรู้สึกของผู้ชมได้อย่างรวดเร็ว ผู้ใช้สามารถใช้โหนด Blackbody ควบคุมอุณหภูมิแสงด้วยค่า Kelvin เพื่อความสมจริง รวมถึงอ้างอิงค่าความสว่างจากหลอดไฟจริงในโลกภายนอก เทคนิคเหล่านี้ช่วยแก้ปัญหางานเรนเดอร์ที่ดูแบนราบและช่วยให้ภาพรวมของฉากมีความสมจริงมากยิ่งขึ้นสำหรับศิลปิน 3 มิติ&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/08/fianl_photo_comp-1-800x450.png.webp" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/08/fianl_photo_comp-1-800x450.png.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] ข่าวเด่น 3D Printing: รองเท้า AI, หุ่นยนต์เดินได้ และเครื่องสร้างลิโธเฟน</title>
+      <link>https://3dprint.com/338007/3d-printing-news-briefs-12-5-2026/</link>
+      <guid isPermaLink="false">https://3dprint.com/338007/3d-printing-news-briefs-12-5-2026/</guid>
+      <pubDate>Sat, 05 Dec 2026 20:30:31 +0700</pubDate>
+      <description>&lt;p&gt;สรุปข่าวสารวงการ 3D printing ล่าสุด เริ่มจากรองเท้า recovery รุ่น Stride 2.0 Custom จาก FITASY ที่พิมพ์ด้วย AI และโครงสร้าง lattice เพื่อความสบาย Snapmaker เปิดตัว Color Lithophane Generator สำหรับแปลงรูปภาพเป็นงานพิมพ์ลิโธเฟนสีผ่าน MakerWorld และมหาวิทยาลัยแคลิฟอร์เนีย ซานดิเอโก พัฒนาหุ่นยนต์นิ่มหกขาที่ขับเคลื่อนด้วยลม พิมพ์ขึ้นรูปชิ้นเดียวโดยไม่ต้องใช้ชิ้นส่วนอิเล็กทรอนิกส์ เหมาะสำหรับผู้ที่สนใจเทคโนโลยีวัสดุและการประยุกต์ใช้งานพิมพ์สามมิติที่หลากหลาย&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/FITASY_ISPO_Kevin_Justin-scaled.avif" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/FITASY_ISPO_Kevin_Justin-scaled.avif" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Tom's Hardware] มหกรรมลดราคาเครื่องพิมพ์ 3 มิติช่วงหน้าหนาวจากแบรนด์ดัง เริ่มต้น 199 ดอลลาร์</title>
+      <link>https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale</link>
+      <guid isPermaLink="false">https://www.tomshardware.com/3d-printing/score-a-3d-printer-for-as-low-as-usd199-before-the-holidays-thanks-to-these-huge-winter-sale-discounts-bargain-deals-on-bambu-lab-elegoo-and-creality-printers-with-filament-and-resin-models-and-consumables-on-sale</guid>
+      <pubDate>Sat, 05 Dec 2026 20:00:00 +0700</pubDate>
+      <description>&lt;p&gt;แบรนด์ผู้ผลิตเครื่องพิมพ์ 3 มิติชั้นนำอย่าง Bambu Lab, Elegoo และ Creality จัดแคมเปญลดราคาช่วงเทศกาลส่งท้ายปี โดยมีรุ่นเริ่มต้นอย่าง Bambu Lab A1 Mini ราคา 199 ดอลลาร์ และเครื่องพิมพ์เรซิ่นความละเอียดสูง Mars 5 Ultra รวมถึงวัสดุสิ้นเปลืองประเภท filament และเรซิ่นในราคาพิเศษ ช่วยให้ผู้ใช้งานที่ต้องการหาซื้อเครื่องพิมพ์ใหม่หรืออุปกรณ์เสริมในช่วงก่อนปีใหม่ได้รับความคุ้มค่าสูงสุด ข้อมูลจากต้นทางมีจำกัดเกี่ยวกับระยะเวลาจัดโปรโมชั่นที่อาจเปลี่ยนแปลงได้&lt;/p&gt;&lt;p&gt;ที่มา: Tom&amp;#x27;s Hardware&lt;/p&gt;</description>
+      <enclosure url="https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png" type="image/png" length="0" />
+      <media:content url="https://cdn.mos.cms.futurecdn.net/Nqw3BgmuezCFYdF7YhbasE-1920-80.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] Mesh Saver ปลั๊กอินฟรีบน Blender สำหรับส่งออกไฟล์เกมในคลิกเดียว</title>
+      <link>https://www.blendernation.com/2026/12/05/mesh-saver-export-assets-directly-to-your-game-engine/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/05/mesh-saver-export-assets-directly-to-your-game-engine/</guid>
+      <pubDate>Sat, 05 Dec 2026 19:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Mesh Saver เป็น add-on ฟรีสำหรับ Blender เวอร์ชัน 4.2 ขึ้นไป ที่ช่วยให้ผู้พัฒนาเกมสามารถส่งออก mesh ทุกชิ้นแยกเป็นไฟล์เดี่ยวได้พร้อมกันในคลิกเดียว โดยไม่ต้องเสียเวลาเลือกและย้ายตำแหน่งทีละชิ้นแบบเดิม โปรแกรมเสริมนี้รองรับการส่งออกไฟล์สกุล GLB, glTF, FBX, OBJ, USD และ STL รวมถึงสามารถสร้างฉาก Godot พร้อมตัวจัดการการชนได้ทันที ถือเป็นเครื่องมือที่มีประโยชน์มากสำหรับผู้ที่ต้องการประหยัดเวลาในการเตรียมโมเดลเพื่อนำไปใช้ใน game engine ต่อไป&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/11/mesh_saver-800x450.png.webp" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/11/mesh_saver-800x450.png.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Blender.org] ผลสำรวจผู้ใช้งาน Blender ประจำปี 2026 เผยความพึงพอใจสูงถึง NPS +84</title>
+      <link>https://www.blender.org/news/blender-survey-2026-results/</link>
+      <guid isPermaLink="false">https://www.blender.org/news/blender-survey-2026-results/</guid>
+      <pubDate>Fri, 04 Dec 2026 22:32:43 +0700</pubDate>
+      <description>&lt;p&gt;มูลนิธิ Blender เผยแพร่ผลสำรวจความเห็นผู้ใช้งานประจำปี 2026 โดยมีผู้เข้าร่วมกว่า 6,400 คนทั่วโลก ซึ่งได้คะแนนความพึงพอใจ Net Promoter Score สูงถึง +84 ผลสำรวจระบุว่าผู้ใช้ส่วนใหญ่ยังคงสนับสนุนทิศทางซอฟต์แวร์แบบโอเพนซอร์ส ขณะที่ประเด็นเรื่อง AI ยังคงมีความเห็นแบ่งเป็นสองฝ่ายชัดเจน ด้านทีมพัฒนาเตรียมนำฟีเจอร์ที่ผู้ใช้เรียกร้อง เช่น การเรนเดอร์ด้วยฮาร์ดแวร์ใน VSE บรรจุลงในแผนงานของเวอร์ชันถัดไป เพื่อตอบสนองความต้องการของชุมชนศิลปิน 3 มิติ&lt;/p&gt;&lt;p&gt;ที่มา: Blender.org&lt;/p&gt;</description>
+      <enclosure url="https://www.blender.org/wp-content/uploads/2026/10/blender_survey_no_bg.png" type="image/png" length="0" />
+      <media:content url="https://www.blender.org/wp-content/uploads/2026/10/blender_survey_no_bg.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[80 Level] Solidia โปรแกรมเสริม CAD บน Blender สำหรับงานออกแบบฮาร์ดเซอร์เฟส</title>
+      <link>https://80.lv/articles/making-solidia-a-solid-modeling-blender-add-on-for-hard-surface-design/</link>
+      <guid isPermaLink="false">https://80.lv/articles/making-solidia-a-solid-modeling-blender-add-on-for-hard-surface-design/</guid>
+      <pubDate>Fri, 04 Dec 2026 20:51:00 +0700</pubDate>
+      <description>&lt;p&gt;Eduardo Bartali เปิดตัว NKZ Solidia ซึ่งเป็น add-on สำหรับ Blender ที่แปลงร่างโปรแกรมให้กลายเป็นพื้นที่ทำงานแบบ solid modeling สำหรับงานออกแบบเชิงอุตสาหกรรมโดยเฉพาะ โปรแกรมเสริมนี้ช่วยให้ผู้ใช้งานสามารถวาดเส้น สเกตช์แบบ 2 มิติ และสร้างรูปทรงเรขาคณิตที่แม่นยำด้วยค่าพิกัดจริงได้ภายในหน้าจอ Blender โดยไม่ต้องสลับซอฟต์แวร์อื่น โมเดลทุกชิ้นจะถูกสร้างเป็นชิ้นงานที่สามารถแก้ไขขนาด ฟิลเล็ท และแปลงเป็น quad mesh เพื่อนำไปเรนเดอร์หรือพิมพ์ 3 มิติได้อย่างสะดวก&lt;/p&gt;&lt;p&gt;ที่มา: 80 Level&lt;/p&gt;</description>
+      <enclosure url="https://cdn.80.lv/api/upload/post/42488/images/6b128291c2169/cover_800x800.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.80.lv/api/upload/post/42488/images/6b128291c2169/cover_800x800.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] เจาะลึกเซนเซอร์วัดระยะกับการปรับระดับฐานพิมพ์อัตโนมัติในเครื่อง 3D Printer</title>
+      <link>https://3dprint.com/337910/how-proximity-sensors-enable-automated-build-plate-calibration/</link>
+      <guid isPermaLink="false">https://3dprint.com/337910/how-proximity-sensors-enable-automated-build-plate-calibration/</guid>
+      <pubDate>Fri, 04 Dec 2026 20:30:50 +0700</pubDate>
+      <description>&lt;p&gt;บทความวิเคราะห์การทำงานของพร็อกซิมิตีเซนเซอร์ที่ช่วยให้เครื่องพิมพ์ 3 มิติปรับระดับฐานพิมพ์อัตโนมัติได้อย่างแม่นยำ ไม่ว่าจะเป็นเซนเซอร์แบบเหนี่ยวนำสำหรับผิวโลหะหรือแบบคาปาซิทีฟสำหรับพื้นผิวทั่วไป ช่วยประหยัดเวลาและลดปัญหาชั้นแรกของชิ้นงานพิมพ์หลุดลอกในโรงงานพิมพ์ขนาดใหญ่ นอกจากนี้ยังเน้นย้ำถึงความสำคัญของการตั้งค่า Z offset ให้ถูกต้องหลังเปลี่ยนหัวฉีด เพื่อให้ได้งานพิมพ์ที่มีคุณภาพสม่ำเสมอในทุกชิ้นงาน&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/2-print-farm-rows-printers.webp" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/2-print-farm-rows-printers.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] 3D Systems คว้าออร์เดอร์เครื่องพิมพ์ SLA มูลค่า 9 ล้านดอลลาร์สำหรับงานหล่อโลหะ</title>
+      <link>https://3dprint.com/338051/3d-systems-gets-9-million-order-for-sla-systems/</link>
+      <guid isPermaLink="false">https://3dprint.com/338051/3d-systems-gets-9-million-order-for-sla-systems/</guid>
+      <pubDate>Fri, 04 Dec 2026 20:00:43 +0700</pubDate>
+      <description>&lt;p&gt;3D Systems ได้รับคำสั่งซื้อเครื่องพิมพ์ระบบ SLA รุ่น SLA 825 Dual มูลค่า 9 ล้านดอลลาร์จากลูกค้าระดับอุตสาหกรรมด้านอวกาศและป้องกันประเทศ เพื่อผลิตชิ้นงานโพลิเมอร์ความแม่นยำสูงสำหรับกระบวนการหล่อโลหะแบบ investment casting เครื่องพิมพ์รุ่นนี้มาพร้อมเลเซอร์คู่ 4W และขนาดพื้นที่พิมพ์ 830 x 830 x 550 มม. ช่วยเพิ่มความเร็วและความยืดหยุ่นในการออกแบบชิ้นส่วนโลหะที่มีความซับซ้อนสูง&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/3dsystems2.webp" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/3dsystems2.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] Bambu Lab จัดลดราคาเครื่องพิมพ์ 3 มิติส่งท้ายปีเริ่ม 199 ดอลลาร์</title>
+      <link>https://3dprintingindustry.com/news/bambu-lab-launches-year-end-sale-with-3d-printers-starting-at-199-257708/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=bambu-lab-launches-year-end-sale-with-3d-printers-starting-at-199</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/bambu-lab-launches-year-end-sale-with-3d-printers-starting-at-199-257708/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=bambu-lab-launches-year-end-sale-with-3d-printers-starting-at-199</guid>
+      <pubDate>Fri, 04 Dec 2026 18:31:08 +0700</pubDate>
+      <description>&lt;p&gt;Bambu Lab ประกาศแคมเปญลดราคาส่งท้ายปีสำหรับเครื่องพิมพ์ 3 มิติแบบ desktop เริ่มต้นที่ 199 ดอลลาร์ในสหรัฐอเมริกา พร้อมส่วนลดสำหรับชุด bundle เส้น filament และอุปกรณ์เสริมต่างๆ แคมเปญนี้จัดขึ้นระหว่างวันที่ 1 ธันวาคม 2026 ถึง 5 มกราคม 2027 ครอบคลุมหลายภูมิภาคทั่วโลก นอกจากนี้ยังมีชุดของขวัญคริสต์มาสและส่วนลดพิเศษสำหรับเส้น filament เมื่อซื้อตามเงื่อนไขที่กำหนด ผู้ใช้งานยังสามารถเข้าไปดาวน์โหลดโมเดลฟรีนับล้านแบบบนแพลตฟอร์ม MakerWorld สำหรับนำไปพิมพ์เป็นของตกแต่งหรือของขวัญในช่วงเทศกาลได้ทันที&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/wp-content/uploads/2026/12/BambuLab-150x100.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/wp-content/uploads/2026/12/BambuLab-150x100.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] นักวิจัยสร้างวัสดุคอมโพสิตพิมพ์ 3 มิติจากไมโครสาหร่าย</title>
+      <link>https://3dprintingindustry.com/news/caltech-and-harvard-researchers-turn-microalgae-into-3d-printable-composites-257705/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=caltech-and-harvard-researchers-turn-microalgae-into-3d-printable-composites</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/caltech-and-harvard-researchers-turn-microalgae-into-3d-printable-composites-257705/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=caltech-and-harvard-researchers-turn-microalgae-into-3d-printable-composites</guid>
+      <pubDate>Fri, 04 Dec 2026 18:24:13 +0700</pubDate>
+      <description>&lt;p&gt;นักวิจัยจาก Caltech และ Harvard พัฒนาวัสดุชีวภาพคอมโพสิตที่สามารถพิมพ์ 3 มิติได้โดยใช้ไมโครสาหร่ายน้ำจืด Chlorella vulgaris ผสมกับ hydroxyethyl cellulose (HEC) ผลลัพธ์ที่ได้คือวัสดุน้ำหนักเบาที่มีคุณสมบัติทางกลและความยืดหยุ่นที่เหมาะสม เหมาะสำหรับการนำไปประยุกต์ใช้ในงานบรรจุภัณฑ์ งานก่อสร้าง และฉนวนกันความร้อน กระบวนการพิมพ์ใช้เทคนิค direct ink writing (DIW) ที่อุณหภูมิห้องโดยไม่ต้องใช้สารเติมแต่งจากปิโตรเลียม ถือเป็นอีกหนึ่งทางเลือกใหม่ในการใช้วัสดุธรรมชาติสำหรับเทคโนโลยีการพิมพ์ 3 มิติ&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/wp-content/uploads/2026/12/Chlorella3Dprinting-150x100.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/wp-content/uploads/2026/12/Chlorella3Dprinting-150x100.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] LaserBond วิจัยวัสดุทนทานทางเลือกรับมือวิกฤตทังสเตน</title>
+      <link>https://3dprintingindustry.com/news/laserbond-explores-carbide-alternatives-amid-tungsten-supply-chain-risks-257615/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=laserbond-explores-carbide-alternatives-amid-tungsten-supply-chain-risks</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/laserbond-explores-carbide-alternatives-amid-tungsten-supply-chain-risks-257615/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=laserbond-explores-carbide-alternatives-amid-tungsten-supply-chain-risks</guid>
+      <pubDate>Fri, 04 Dec 2026 18:17:33 +0700</pubDate>
+      <description>&lt;p&gt;LaserBond บริษัทวิศวกรรมพื้นผิวจากออสเตรเลีย ร่วมมือกับมหาวิทยาลัยในท้องถิ่นพัฒนาสารเคลือบป้องกันการสึกหรอทางเลือกด้วยเทคโนโลยี laser cladding เพื่อแก้ปัญหาต้นทุนและอุปทานของแร่ทังสเตนที่ตึงตัวขึ้น โครงการนี้มุ่งเน้นการศึกษา titanium carbide (TiC) และคอมโพสิตทังสเตนคาร์ไบด์แบบ agglomerated เพื่อใช้ทดแทน fused tungsten carbide แบบเดิม ช่วยให้ภาคอุตสาหกรรมและการทำเหมืองแร่มีความมั่นคงทางวัตถุดิบมากขึ้น พร้อมทั้งยังคงประสิทธิภาพในการทนทานต่อการใช้งานในสภาพแวดล้อมที่หนักหน่วงได้เป็นอย่างดี&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/wp-content/uploads/2026/11/Laser_in_action_small-150x100.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/wp-content/uploads/2026/11/Laser_in_action_small-150x100.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] Futurewave พิมพ์ 3 มิติสายรัดฟิตเนสแทรกเกอร์ไร้หน้าจอ</title>
+      <link>https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=futurewave-prints-a-screenless-fitness-tracker-band</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/futurewave-prints-a-screenless-fitness-tracker-band-257695/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=futurewave-prints-a-screenless-fitness-tracker-band</guid>
+      <pubDate>Fri, 04 Dec 2026 17:48:22 +0700</pubDate>
+      <description>&lt;p&gt;Futurewave สตูดิโอออกแบบผลิตภัณฑ์จากเบลเยียมเปิดตัว Lattice สายรัดข้อมือติดตามสุขภาพแบบไร้หน้าจอที่ผลิตชิ้นเดียวด้วยเทคโนโลยี selective laser sintering (SLS) ใช้พลาสติก TPU ตัวสายถูกออกแบบเป็นโครงสร้างตาข่ายที่โปร่ง ระบายอากาศได้ดี และใช้วัสดุน้อยลง ทำให้มีน้ำหนักเบาและสวมใส่สบาย การผลิตด้วยวิธีนี้ช่วยให้สามารถปรับขนาดให้เข้ากับผู้ใช้แต่ละคนได้โดยไม่ต้องใช้แม่พิมพ์ใหม่ และยังเอื้อต่อการนำไปรีไซเคิลได้ง่ายเมื่อหมดอายุการใช้งาน แม้จะเป็นชิ้นงานต้นแบบที่ยังไม่มีแผนวางจำหน่ายในขณะนี้&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/wp-content/uploads/2026/12/885e12cf-b046-4709-a0b1-4c340fd4414d_1600x800-150x100.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/wp-content/uploads/2026/12/885e12cf-b046-4709-a0b1-4c340fd4414d_1600x800-150x100.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] 3D Systems คว้าออร์เดอร์เครื่องพิมพ์ SLA 825 Dual มูลค่า 9 ล้านดอลลาร์</title>
+      <link>https://3dprintingindustry.com/news/3d-systems-lands-9-million-sla-825-dual-order-from-aerospace-and-defense-customer-257685/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=3d-systems-lands-9-million-sla-825-dual-order-from-aerospace-and-defense-customer</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/3d-systems-lands-9-million-sla-825-dual-order-from-aerospace-and-defense-customer-257685/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=3d-systems-lands-9-million-sla-825-dual-order-from-aerospace-and-defense-customer</guid>
+      <pubDate>Fri, 04 Dec 2026 17:23:01 +0700</pubDate>
+      <description>&lt;p&gt;3D Systems ได้รับคำสั่งซื้อเครื่องพิมพ์ระบบ stereolithography รุ่น SLA 825 Dual-Laser จำนวนหลายเครื่องมูลค่ารวมประมาณ 9 ล้านดอลลาร์จากบริษัทด้านอากาศยานและกลาโหมชั้นนำ เครื่องพิมพ์รุ่นนี้ใช้เลเซอร์คู่ช่วยให้สามารถพิมพ์งานขนาดใหญ่ที่มีความแม่นยำสูงได้อย่างรวดเร็ว เหมาะสำหรับนำไปผลิตชิ้นงานต้นแบบเพื่อใช้ทำ investment casting ในอุตสาหกรรมโลหะ การลงทุนครั้งนี้ช่วยให้ผู้ผลิตสามารถขึ้นรูปชิ้นงานที่มีความซับซ้อนสูงได้อย่างรวดเร็ว ลดขั้นตอนการทำแม่พิมพ์ และเพิ่มความยืดหยุ่นในการออกแบบชิ้นส่วนโลหะสำหรับการใช้งานจริง&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/wp-content/uploads/2026/12/1796067606204-150x100.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/wp-content/uploads/2026/12/1796067606204-150x100.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] บริษัท AMT ผู้พัฒนาเทคโนโลยีแต่งผิวชิ้นงาน 3D ปิดกิจการแล้ว</title>
+      <link>https://3dprint.com/338123/the-end-of-amt-and-what-comes-next/</link>
+      <guid isPermaLink="false">https://3dprint.com/338123/the-end-of-amt-and-what-comes-next/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:05 +0700</pubDate>
+      <description>&lt;p&gt;บริษัท Additive Manufacturing Technologies หรือ AMT ผู้ผลิตระบบตกแต่งผิวชิ้นงานโพลิเมอร์ด้วยไอสารเคมีชื่อดังจากอังกฤษ ได้ประกาศปิดกิจการและเข้าสู่กระบวนการล้มละลายอย่างกะทันหัน แม้จะมีเครื่องพิมพ์ติดตั้งอยู่ทั่วโลกกว่า 900 ระบบ บริษัทประสบปัญหาขาดทุนต่อเนื่องและยอดขายไม่เติบโตตามเป้าหมาย ส่งผลให้ไม่สามารถแบกรับภาระหนี้สินได้ ล่าสุดบริษัทคู่แข่งอย่าง DyeMansion ได้เข้าซื้อสิทธิบัตร ทรัพย์สินทางปัญญา และเทคโนโลยี vapor smoothing ของ AMT เรียบร้อยแล้ว พร้อมทั้งเข้ามาดูแลเรื่องซัพพลายสารละลาย อะไหล่ และบริการบำรุงรักษาให้กับลูกค้าเดิมของ AMT เพื่อไม่ให้กระทบต่อสายการผลิต สำหรับผู้ใช้งานเครื่องพิมพ์ 3D เหตุการณ์นี้สะท้อนถึงความเสี่ยงในการพึ่งพาซัพพลายเออร์เฉพาะทางที่อาจปิดตัวลง ข้อมูลจากต้นทางระบุรายละเอียดการควบรวมกิจการและการช่วยเหลือลูกค้าเดิมไว้อย่างครบถ้วน&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/DyeMansion-acquires-green-vapor-smoothing-tech-from-AMT_light-scaled-1.png" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/DyeMansion-acquires-green-vapor-smoothing-tech-from-AMT_light-scaled-1.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Bambu Lab Blog] คุณแม่ใช้เครื่องพิมพ์ 3 มิติทำเก้าอี้ช่วยเดินให้ลูกน้อยและส่งต่อให้สังคม</title>
+      <link>https://blog.bambulab.com/from-one-chair-to-nine-stormi-makegood/</link>
+      <guid isPermaLink="false">https://blog.bambulab.com/from-one-chair-to-nine-stormi-makegood/</guid>
+      <pubDate>Fri, 04 Dec 2026 14:13:39 +0700</pubDate>
+      <description>&lt;p&gt;Brittany Neal คุณแม่ที่ไม่มีพื้นด้านการพิมพ์ 3 มิติมาก่อน ตัดสินใจซื้อเครื่องพิมพ์ Bambu Lab เพื่อทำเก้าอี้ช่วยเดิน Toddler Mobility Trainer (TMT) ตามแบบโอเพนซอร์สของโครงการ MakeGood ให้กับลูกสาวที่ป่วยด้วยโรคหายาก หลังจากเห็นลูกสามารถเคลื่อนไหวและเข้าสังคมได้ด้วยตัวเอง เธอจึงตัดสินใจเป็นอาสาสมัครพิมพ์เก้าอี้ช่วยเดินแจกจ่ายให้กับครอบครัวอื่นๆ ที่ต้องการ โดยใช้เครื่องพิมพ์รุ่น P1S และ A1 ในการผลิตชิ้นส่วนต่างๆ เรื่องราวนี้แสดงให้เห็นว่าเทคโนโลยีการพิมพ์ 3 มิติระดับครัวเรือนสามารถสร้างประโยชน์และเปลี่ยนแปลงชีวิตผู้ป่วยเด็กได้อย่างแท้จริง&lt;/p&gt;&lt;p&gt;ที่มา: Bambu Lab Blog&lt;/p&gt;</description>
+      <enclosure url="https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/MakeGood.png" type="image/png" length="0" />
+      <media:content url="https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/MakeGood.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] สรุปข่าวอุตสาหกรรม 3D Printing ภูมิภาคเอเชีย-แปซิฟิก: เงินลงทุนและนวัตกรรมใหม่</title>
+      <link>https://3dprint.com/338048/ampulse-asia-from-investment-to-ignition/</link>
+      <guid isPermaLink="false">https://3dprint.com/338048/ampulse-asia-from-investment-to-ignition/</guid>
+      <pubDate>Fri, 04 Dec 2026 14:00:58 +0700</pubDate>
+      <description>&lt;p&gt;รายงานความเคลื่อนไหวอุตสาหกรรม 3D printing ในเอเชีย-แปซิฟิกช่วงปลายเดือนพฤศจิกายน 2026 พบการลงทุนมูลค่าสูง เช่น บริษัทจีน PollyPolymer ระดมทุนกว่า 500 ล้านหยวน ด้าน Farsoon และ Stark Future ร่วมมือตั้งสายการผลิตโลหะ ขณะที่ Mimaki เปิดตัวเครื่องพิมพ์ยูวีอิงค์เจ็ทหลากสีรุ่นใหม่ และสตาร์ทอัพอินเดีย Astrobase ระดมทุน 75 ล้านดอลลาร์เพื่อพัฒนาเครื่องยนต์จรวดพิมพ์สามมิติ ข้อมูลจากต้นทางระบุความคืบหน้าของเทคโนโลยีการผลิตระดับอุตสาหกรรมในหลากหลายประเทศ&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/11/printer-trio.png" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/11/printer-trio.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3Dnatives] นักวิจัย MIT พิมพ์ 3 มิติอุปกรณ์ฝังรากเทียมควบคุมผ่านบลูทูธเพื่อรักษาเนื้องอก</title>
+      <link>https://www.3dnatives.com/en/mit-3d-printed-brain-implant-04122026/</link>
+      <guid isPermaLink="false">https://www.3dnatives.com/en/mit-3d-printed-brain-implant-04122026/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:01:02 +0700</pubDate>
+      <description>&lt;p&gt;งานประชุม Formnext ปีนี้มีการจัดแสดงเทคโนโลยีการพิมพ์ 3 มิติระดับไมโครที่หลากหลาย ซึ่งหนึ่งในความคืบหน้าที่สำคัญคือผลงานของนักวิจัยจาก MIT ในการพิมพ์ 3 มิติอุปกรณ์รากฟันเทียมหรือชิ้นส่วนทางการแพทย์ที่ควบคุมด้วยสัญญาณบลูทูธสำหรับใช้ต่อสู้กับเนื้องอกในสมอง แม้ชิ้นงานจะมีขนาดเล็กมากแต่นับเป็นนวัตกรรมที่มีศักยภาพสูงในการประยุกต์ใช้ทางการแพทย์ยุคใหม่&lt;/p&gt;&lt;p&gt;ที่มา: 3Dnatives&lt;/p&gt;</description>
+      <enclosure url="https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/11/MIT_Brain-Ultrasound-01-press_0-cover-version.jpg" type="image/png" length="0" />
+      <media:content url="https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/11/MIT_Brain-Ultrasound-01-press_0-cover-version.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Creative Bloq] Elegoo จัดเซลส์เทศกาลคริสต์มาส ลดราคาเครื่องพิมพ์ 3 มิติสูงสุด $250</title>
+      <link>https://www.creativebloq.com/deals/up-to-usd250-off-3d-printers-makes-the-elegoo-christmas-sale-even-better-than-black-friday</link>
+      <guid isPermaLink="false">https://www.creativebloq.com/deals/up-to-usd250-off-3d-printers-makes-the-elegoo-christmas-sale-even-better-than-black-friday</guid>
+      <pubDate>Fri, 04 Dec 2026 01:58:29 +0700</pubDate>
+      <description>&lt;p&gt;Elegoo จัดโปรโมชั่นลดราคาเครื่องพิมพ์ 3 มิติทั้งระบบ FDM และเรซินต้อนรับเทศกาลคริสต์มาส โดยรุ่น Centauri Carbon 2 Combo ลดราคาเหลือ $375 เหมาะสำหรับผู้เริ่มต้นและมืออาชีพที่ต้องการเครื่องพิมพ์ระบบปิด รองรับการพิมพ์หลายสีและวัสดุความร้อนสูง ส่วนรุ่น Neptune 4 Max เหมาะกับงานพิมพ์ขนาดใหญ่พิเศษ ขณะที่ตระกูลเรซินอย่าง Saturn 4 Ultra และ Mars 5 Ultra มอบส่วนลดพิเศษสำหรับผู้ชื่นชอบงานโมเดลจิ๋วและงานรายละเอียดสูง พร้อมระบบปรับระดับอัตโนมัติที่ช่วยให้ใช้งานง่ายยิ่งขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Creative Bloq&lt;/p&gt;</description>
+      <enclosure url="https://cdn.mos.cms.futurecdn.net/c6vS5AsxCkcA6xmbTMb2US-1920-80.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.mos.cms.futurecdn.net/c6vS5AsxCkcA6xmbTMb2US-1920-80.jpg" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

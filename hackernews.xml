@@ -1,0 +1,178 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Hacker News ภาษาไทย</title>
+    <link>https://news.ycombinator.com/</link>
+    <description>สรุปกระทู้ยอดนิยมบน Hacker News พร้อมความเห็นเด่น เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sun, 06 Dec 2026 23:50:55 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/hackernews.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN] Tencent ใช้โมเดลแก้โจทย์คณิตศาสตร์ยากสำเร็จ 65 ข้อ</title>
+      <link>https://hy.tencent.ai/research/hymath?langVersion=en</link>
+      <guid isPermaLink="false">https://hy.tencent.ai/research/hymath?langVersion=en</guid>
+      <pubDate>Sun, 06 Dec 2026 23:04:41 +0700</pubDate>
+      <description>&lt;p&gt;Tencent นำโมเดลเปิดเผยน้ำหนักและระบบเอเจนต์ช่วยพิสูจน์ทฤษฎีบทมาใช้แก้ปัญหาคณิตศาสตร์ที่ยังไม่เคยมีใครแก้ได้ ประเด็นสำคัญคือระบบสามารถจัดการปัญหาท้าทายได้หลายข้อ รวมถึงปัญหาอายุ 65 ปีในสาขาเรขาคณิตโทโมกราฟี ผู้คนในกระทู้ถกเถียงกันเรื่องตัวเลข 65 ว่าหมายถึงจำนวนปัญหาที่แก้ได้หรืออายุของปัญหา และชื่นชมประสิทธิภาพของโมเดลที่มีขนาดไม่ใหญ่สู้กับโมเดลยักษ์ใหญ่ได้&lt;/p&gt;&lt;p&gt;▲ 153 · 💬 22 · hy.tencent.ai · กระทู้: https://news.ycombinator.com/item?id=50784883&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] งานวิจัยถกเถียงอุณหภูมิความร้อนภายในไมโตคอนเดรีย</title>
+      <link>https://matthewleighton.substack.com/p/how-hot-are-mitochondria</link>
+      <guid isPermaLink="false">https://matthewleighton.substack.com/p/how-hot-are-mitochondria</guid>
+      <pubDate>Tue, 01 Dec 2026 22:58:51 +0700</pubDate>
+      <description>&lt;p&gt;บทความวิเคราะห์ประเด็นความร้อนที่เกิดขึ้นภายในไมโตคอนเดรียของเซลล์สิ่งมีชีวิต ประเด็นหลักเป็นการตั้งคำถามว่าอุณหภูมิที่วัดได้สูงจริงหรือไม่ หรือเป็นผลมาจากกระบวนการวัดและพลังงานที่ถูกเปลี่ยนรูป รายละเอียดกล่าวถึงวิธีการวัดผ่านฟลูออเรสเซนต์และความกังวลเรื่องการคำนวณค่าเฉลี่ย ผู้ในกระทู้มีความเห็นหลากหลาย ทั้งคนที่มองว่าพลังงานอาจถูกปลดปล่อยออกมาเป็นแสงทำให้ดูเหมือนร้อน และผู้ที่มีอาการป่วยซึ่งส่งผลกระทบต่ออุณหภูมิร่างกายจริง&lt;/p&gt;&lt;p&gt;▲ 179 · 💬 48 · matthewleighton.substack.com · กระทู้: https://news.ycombinator.com/item?id=50716565&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] ทำไมตอนนี้ LLM แบบรันบนเครื่องตัวเองถึงดีพอใช้งานแล้ว</title>
+      <link>https://www.potluria.com/blog/local-models-are-good-enough-now</link>
+      <guid isPermaLink="false">https://www.potluria.com/blog/local-models-are-good-enough-now</guid>
+      <pubDate>Sun, 06 Dec 2026 19:32:50 +0700</pubDate>
+      <description>&lt;p&gt;บทความบอกเล่าประสบการณ์การเลิกใช้บริการคลาวด์ราคาแพง แล้วหันมาใช้โมเดลโอเพนซอร์สขนาดเล็กที่รันบนเครื่องคอมพิวเตอร์ส่วนตัว ประเด็นสำคัญคือโมเดลอย่าง Qwen ขนาด 27B หรือรุ่นอื่น ๆ ในปัจจุบันมีความฉลาดเพียงพอที่จะแก้โจทย์ส่วนใหญ่ได้แล้ว รายละเอียดระบุว่าโมเดลที่ควอนไทซ์แล้วสามารถรันบนการ์ดจอขนาด 24GB และยังคงรักษาความสามารถไว้ได้ดี คนในกระทู้เสียงแตก โดยมีทั้งคนที่เห็นด้วยว่าประหยัดและได้ความเป็นส่วนตัว กับคนมองว่าฮาร์ดแวร์ยังราคาแพงเกินไปและประสิทธิภาพยังเทียบเท่าโมเดลบนคลาวด์ตัวท็อปไม่ได้&lt;/p&gt;&lt;p&gt;▲ 285 · 💬 220 · potluria.com · กระทู้: https://news.ycombinator.com/item?id=50783316&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] OpenSSH เพิ่มรองรับมาตรฐานการเข้ารหัสต้านควอนตัม</title>
+      <link>https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</link>
+      <guid isPermaLink="false">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</guid>
+      <pubDate>Sun, 06 Dec 2026 12:37:18 +0700</pubDate>
+      <description>&lt;p&gt;OpenSSH เพิ่มการรองรับมาตรฐานการเข้ารหัสแบบผสมผสาน ML-DSA 87 และ ECDSA p384 เพื่อเตรียมพร้อมรับมือกับความปลอดภัยในยุคควอนตัม การอัปเดตครั้งนี้สอดคล้องกับการพัฒนาโปรแกรมเบต้าของ Yubikey ที่เพิ่มการรองรับ ML-DSA เช่นกัน ผู้ใช้ในชุมชนมองว่าเป็นทิศทางที่ดีในการป้องกันการโจมตีในระยะยาว แม้บางส่วนจะกังวลเรื่องความผิดพลาดที่อาจเกิดขึ้นจากการเปลี่ยนแปลงครั้งใหญ่พร้อมกันหลายโครงการก็ตาม&lt;/p&gt;&lt;p&gt;▲ 330 · 💬 103 · github.com · กระทู้: https://news.ycombinator.com/item?id=50781297&lt;/p&gt;</description>
+      <enclosure url="https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" type="image/png" length="0" />
+      <media:content url="https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] วิธีสังเกตและหลีกเลี่ยงดีไซน์ส่วนติดต่อผู้ใช้ที่ไร้สาระจาก AI</title>
+      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
+      <pubDate>Sun, 06 Dec 2026 20:36:11 +0700</pubDate>
+      <description>&lt;p&gt;บทความวิจารณ์ซอฟต์แวร์ยุคใหม่ที่สร้างโดย AI ซึ่งมักใส่ลูกเล่นหน้าตา UI ที่ไม่มีเหตุผลมารองรับ เช่น แอนิเมชันเลื่อนหน้าจอรก ๆ ทรงกลมเรืองแสง หรือฟิลเตอร์เบลอ ประเด็นหลักคือดีไซน์ควรมีไว้เพื่อสื่อสารสถานะและลดความยุ่งยากให้ผู้ใช้ ไม่ใช่ทำเพื่ออวดความสามารถ รายละเอียดแนะนำให้ตรวจสอบหน้าจอและตัดองค์ประกอบที่ไม่จำเป็นทิ้งออกทั้งหมด คนในกระทู้แสดงความเห็นว่าปัญหานี้ไม่ได้เกิดจาก AI อย่างเดียว แต่นักออกแบบมนุษย์ก็ทำเช่นกัน พร้อมแนะนำให้ย้อนกลับไปเน้นความเรียบง่ายแบบเว็บไซต์ยุค 90&lt;/p&gt;&lt;p&gt;▲ 233 · 💬 111 · gist.github.com · กระทู้: https://news.ycombinator.com/item?id=50783703&lt;/p&gt;</description>
+      <enclosure url="https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png" type="image/png" length="0" />
+      <media:content url="https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] งานวิจัยเผยงูตัวเล็กสามารถกลิ้งตัวหนีอันตรายได้รวดเร็ว</title>
+      <link>https://www.sciencefocus.com/news/snakes-cartwheel-footage</link>
+      <guid isPermaLink="false">https://www.sciencefocus.com/news/snakes-cartwheel-footage</guid>
+      <pubDate>Wed, 02 Dec 2026 05:32:34 +0700</pubDate>
+      <description>&lt;p&gt;ทีมนักชีววิทยาจากมหาวิทยาลัยโตโฮ ประเทศญี่ปุ่น ค้นพบว่าดวอร์ฟรีดสเนก ซึ่งเป็นงูขนาดเล็กในเอเชียตะวันออกเฉียงใต้ สามารถม้วนตัวกลิ้งเป็นวงล้อเพื่อหนีภัยอันตรายได้ การศึกษาด้วยภาพสโลโมชันเผยให้เห็นว่า งูจะสลับด้านลำตัวกระแทกพื้นขณะที่รักษาศีรษะให้อยิ่งนิ่งและไปข้างหน้าเสมอเพื่อป้องกันอวัยวะรับความรู้สึกกระทบกระเทือน วิธีนี้ช่วยให้มันเคลื่อนที่ได้เร็วกว่าการเลื้อยปกติถึงสี่เท่า ความเห็นในชุมชนรู้สึกทึ่งกับพฤติกรรมดังกล่าว และบางส่วนนำไปเปรียบเทียบกับเรื่องเล่าตลกเกี่ยวกับงูกลิ้งในออสเตรเลีย&lt;/p&gt;&lt;p&gt;▲ 329 · 💬 60 · sciencefocus.com · กระทู้: https://news.ycombinator.com/item?id=50722008&lt;/p&gt;</description>
+      <enclosure url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2abcb7ab-4346-4597-9373-59f3696847d3/thumbnails/169d1593-00c0-41fa-8312-39ce77ae6a0a.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200" type="image/png" length="0" />
+      <media:content url="https://d2rj6cu2ik1biv.cloudfront.net/193c804a-a673-47bd-b09b-11baf4822a17/4ab85c25-23c4-4bd2-8e5a-c22d7d167efc/2abcb7ab-4346-4597-9373-59f3696847d3/thumbnails/169d1593-00c0-41fa-8312-39ce77ae6a0a.jpg?appId=6ab86ca8-b028-4715-93c8-27c92ae62f2a&amp;platform=WEB&amp;w=1200" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] CFO ของ OpenAI เผยตัวเลขรายได้โฆษณาคำนวณจากวันเดียว</title>
+      <link>https://twitter.com/ns123abc/status/2128911006709457268</link>
+      <guid isPermaLink="false">https://twitter.com/ns123abc/status/2128911006709457268</guid>
+      <pubDate>Sun, 06 Dec 2026 21:46:23 +0700</pubDate>
+      <description>&lt;p&gt;มีรายงานระบุว่าประธานเจ้าหน้าที่ฝ่ายการเงินของ OpenAI ยอมรับว่าตัวเลขคาดการณ์รายได้โฆษณา 3 พันล้านดอลลาร์ ถูกคำนวณแบบ annualized มาจากข้อมูลยอดขายเพียงแค่วันเดียวเท่านั้น ประเด็นสำคัญคือความกังวลเรื่องความน่าเชื่อถือของตัวเลขทางธุรกิจที่นำมาเผยแพร่ต่อสาธารณะ รายละเอียดสะท้อนถึงกลยุทธ์การขยายช่องทางสร้างรายได้จากโฆษณาใน ChatGPT คนในกระทู้ประหลาดใจที่ผู้บริหารระดับสูงสามารถเปิดเผยข้อมูลลักษณะนี้ออกมาได้โดยดูเหมือนจะไม่มีผลทางกฎหมายตามมาทันที&lt;/p&gt;&lt;p&gt;▲ 107 · 💬 44 · twitter.com · กระทู้: https://news.ycombinator.com/item?id=50784182&lt;/p&gt;</description>
+      <enclosure url="https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&amp;name=large" type="image/png" length="0" />
+      <media:content url="https://pbs.twimg.com/amplify_video_thumb/2128910994390867968/img/FxAZ5ZrcjVVfrwJu?format=webp&amp;name=large" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] MAI Transcribe 2.5 โมเดลแปลงเสียงเป็นข้อความรุ่นใหม่</title>
+      <link>https://microsoft.ai/news/mai-transcribe-2-5/</link>
+      <guid isPermaLink="false">https://microsoft.ai/news/mai-transcribe-2-5/</guid>
+      <pubDate>Sun, 06 Dec 2026 11:03:56 +0700</pubDate>
+      <description>&lt;p&gt;การเปิดตัว MAI Transcribe 2.5 ซึ่งเป็นโมเดลสำหรับการแปลงเสียงพูดเป็นข้อความรุ่นล่าสุดที่เน้นความแม่นยำสูงและความรวดเร็ว การทดสอบเบื้องต้นพบว่าทำคะแนนความถูกต้องในการถอดเสียงได้ดีกว่ารุ่นก่อนหน้าในหลายชุดทดสอบ ความเห็นในชุมชนมีมุมมองที่หลากหลาย โดยบางส่วนยังคงยึดติดกับการรันโมเดลแบบ on-premise เช่น Whisper เพื่อความเป็นส่วนตัว ขณะที่บางรายประทับใจกับความเร็วและราคาในการใช้งานจริง&lt;/p&gt;&lt;p&gt;▲ 343 · 💬 107 · microsoft.ai · กระทู้: https://news.ycombinator.com/item?id=50780836&lt;/p&gt;</description>
+      <enclosure url="https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg" type="image/png" length="0" />
+      <media:content url="https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] Intel ยืนยันพบช่องโหว่ Hyper-Threading ในซีพียูหลายรุ่น</title>
+      <link>https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</link>
+      <guid isPermaLink="false">https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m</guid>
+      <pubDate>Sun, 06 Dec 2026 14:53:47 +0700</pubDate>
+      <description>&lt;p&gt;Intel ออกมายืนยันอย่างเป็นทางการว่าพบข้อบกพร่องในระบบ Hyper-Threading ของซีพียูตระกูล Core หลายรุ่น เช่น Alder Lake, Raptor Lake และ Meteor Lake ปัญหานี้ทำให้เธรดหนึ่งหน่วงการทำงานของอีกเธรดที่ใช้คอร์เดียวกันภายใต้เงื่อนไขเฉพาะตัว ปัจจุบันไม่มีการแก้ไขระดับฮาร์ดแวร์ แต่ผู้ใช้อาจได้รับการบรรเทาปัญหาผ่านการอัปเดตเฟิร์มแวร์เมนบอร์ด ความเห็นในชุมชนแสดงความผิดหวังต่อปัญหาที่เกิดขึ้นซ้ำซากของ Intel และตั้งคำถามถึงผลกระทบต่อประสิทธิภาพการใช้งานจริง&lt;/p&gt;&lt;p&gt;▲ 224 · 💬 107 · tldrdailynews.com · กระทู้: https://news.ycombinator.com/item?id=50781892&lt;/p&gt;</description>
+      <enclosure url="https://tldrdailynews.com/og/6fbTyuuPmzy4uwogD.png" type="image/png" length="0" />
+      <media:content url="https://tldrdailynews.com/og/6fbTyuuPmzy4uwogD.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] Minisign 2 เครื่องมือเซ็นชื่อไฟล์และซอฟต์แวร์เวอร์ชันใหม่</title>
+      <link>https://00f.net/2026/12/04/minisign2/</link>
+      <guid isPermaLink="false">https://00f.net/2026/12/04/minisign2/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:49:14 +0700</pubDate>
+      <description>&lt;p&gt;การเปิดตัว Minisign 2 เครื่องมือสำหรับเซ็นชื่อไฟล์และซอฟต์แวร์ที่ออกแบบมาให้ใช้งานง่ายและมีความ Minimal ต่างจากระบบ PGP แบบเดิม เครื่องมือนี้ใช้กระบวนการเข้ารหัส Ed25519 และรองรับฟีเจอร์ trusted comments เพื่อป้องกันการโจมตีแบบ downgrade attacks ผู้พัฒนาสร้างขึ้นมาเพื่อแก้ปัญหาความยุ่งยากในการใช้ PGP และปัจจุบันถูกนำไปใช้จริงกับโปรเจกต์ใหญ่หลายตัว คนในชุมชนชื่นชมความเรียบง่าย แต่อยากให้ระบบ Git หรือแพลตฟอร์มโค้ดโฮสติ้งรองรับการใช้งานแบบเนทีฟมากกว่านี้&lt;/p&gt;&lt;p&gt;▲ 154 · 💬 20 · 00f.net · กระทู้: https://news.ycombinator.com/item?id=50781605&lt;/p&gt;</description>
+      <enclosure url="https://00f.net/favicon.ico" type="image/png" length="0" />
+      <media:content url="https://00f.net/favicon.ico" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] Gaia เปิดตัวแผนทดลองแผนที่ดาวสองพันล้านดวงในกาแล็กซี</title>
+      <link>https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</link>
+      <guid isPermaLink="false">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</guid>
+      <pubDate>Sun, 06 Dec 2026 09:14:12 +0700</pubDate>
+      <description>&lt;p&gt;โครงการ Gaia เผยแพร่แผนที่ดาราศาสตร์ใหม่ที่รวบรวมตำแหน่งของดวงดาวมากกว่าสองพันล้านดวงทั้งภายในกาแล็กซีของเราและนอกเหนือจากนั้น การปล่อยข้อมูลชุดนี้ยังรวมถึงการค้นพบหลุมดำที่อยู่ใกล้โลกมากที่สุดแห่งหนึ่งด้วย ผู้ใช้งานในชุมชนตื่นเต้นและเตรียมนำข้อมูลชุดนี้ไปพัฒนาโปรเจกต์แผนที่ดาวสามมิติแบบเรียลไทม์ของตนเอง พร้อมทั้งมีข้อถกเถียงและคำถามเชิงเทคนิคเกี่ยวกับการบันทึกภาพถ่ายดาราศาสตร์ในมุมมองระดับกาแล็กซี&lt;/p&gt;&lt;p&gt;▲ 271 · 💬 102 · esa.int · กระทู้: https://news.ycombinator.com/item?id=50780204&lt;/p&gt;</description>
+      <enclosure url="https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg" type="image/png" length="0" />
+      <media:content url="https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] เบาะแสใหม่หลุมศพพระเจ้าใหญ่อเลกซานเดอร์ในอเล็กซานเดรีย</title>
+      <link>https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens</link>
+      <guid isPermaLink="false">https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens</guid>
+      <pubDate>Wed, 02 Dec 2026 20:18:58 +0700</pubDate>
+      <description>&lt;p&gt;มีการนำเสนอหลักฐานทางโบราณคดีชิ้นใหม่ที่เชื่อว่าอาจเป็นตำแหน่งที่ตั้งของสุสานพระเจ้าอเลกซานเดอร์มหาราช บริเวณสวน Shallalat ในเมืองอเล็กซานเดรีย ประเด็นหลักคือการสำรวจโครงสร้างใต้น้ำที่สอดคล้องกับบันทึกประวัติศาสตร์ รายละเอียดระบุถึงความยากในการพิสูจน์แน่ชัดเนื่องจากโครงสร้างไม่หลงเหลือสภาพสมบูรณ์ คนในกระทู้ตื่นเต้นและมองว่าหากค้นพบและพิสูจน์ได้จริง นี่จะเป็นการค้นพบทางโบราณคดีที่ยิ่งใหญ่ที่สุดครั้งหนึ่งในประวัติศาสตร์มนุษยชาติ&lt;/p&gt;&lt;p&gt;▲ 108 · 💬 13 · academia.edu · กระทู้: https://news.ycombinator.com/item?id=50728683&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] ระบบหน่วยความจำ AI: ปล่อยให้ค้นหาเหตุการณ์ตรงๆ ดีกว่าบีบอัด</title>
+      <link>https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</link>
+      <guid isPermaLink="false">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</guid>
+      <pubDate>Sun, 06 Dec 2026 07:06:28 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้พูดถึงวิธีจัดการหน่วยความจำสำหรับ AI agent โดยชี้ว่าการให้ AI ค้นหาข้อมูลจากบันทึกเหตุการณ์หรือ event logs โดยตรง ให้ผลลัพธ์ที่ดีกว่าการใช้ระบบหน่วยความจำพิเศษที่ผ่านการบีบอัดข้อมูล ประเด็นหลักคือหน่วยความจำมักสูญเสียข้อมูลสำคัญระหว่างการบีบอัด การให้ agent ทำ SQL queries ค้นหาจาก log เดิมจึงรักษาบริบทและปรับขนาดตามความฉลาดได้ดีกว่า รายละเอียดชี้ว่าแนวคิดนี้สอดคล้องกับหลักการ bitter lesson ที่วิธีแก้ปัญหาแบบทั่วไปมักชนะความรู้เฉพาะทางที่มนุษย์ใส่ให้ คนในกระทู้มีความเห็นหลากหลาย บางคนชอบแนวทางนี้เพราะช่วยให้ LLM ดึงข้อมูลที่จำเป็นได้ดี ขณะที่บางคนไม่ชอบระบบ memory แบบอัตโนมัติเพราะทำให้บริบทบวมและสิ้นเปลืองพื้นที่โดยไม่จำเป็น&lt;/p&gt;&lt;p&gt;▲ 455 · 💬 143 · hatchery.build · กระทู้: https://news.ycombinator.com/item?id=50779419&lt;/p&gt;</description>
+      <enclosure url="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image" type="image/png" length="0" />
+      <media:content url="https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] เสียงสะท้อนจากคนทำเทค: ทำไมเราถึงต้องการระบบปฏิบัติการมือถือที่สาม</title>
+      <link>https://blog.ovalerio.net/archives/3359</link>
+      <guid isPermaLink="false">https://blog.ovalerio.net/archives/3359</guid>
+      <pubDate>Sun, 06 Dec 2026 02:30:07 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้สะท้อนมุมมองของผู้ใช้งานที่หันมาทดลองใช้ Ubuntu Touch บนมือถือ พร้อมชี้ว่าโลกเทคกำลังขาดแคลนทางเลือกที่แท้จริงนอกเหนือจาก Android และ iOS ประเด็นหลักคือปัจจุบันผู้ใช้และนักพัฒนาเริ่มสูญเสียการควบคุมอุปกรณ์ของตนเองมากขึ้นเรื่อยๆ ฝั่ง iOS ปิดกั้นมานาน ขณะที่ Android ซึ่งเคยเปิดกว้างก็เริ่มจำกัดสิทธิและทำให้การลงแอปนอกสโตร์เป็นเรื่องยาก รายละเอียดเปรียบเทียบกับคอมพิวเตอร์เดสก์ท็อปที่ผู้ใช้มีอิสระในการเปลี่ยนระบบปฏิบัติการได้ตามใจชอบ คนในกระทู้อภิปรายกันว่าอุปสรรคใหญ่ที่สุดของมือถือทางเลือกคือเรื่องไดรเวอร์ฮาร์ดแวร์และการสนับสนุนจากผู้ผลิต ไม่ใช่แค่ตัวซอฟต์แวร์&lt;/p&gt;&lt;p&gt;▲ 379 · 💬 320 · blog.ovalerio.net · กระทู้: https://news.ycombinator.com/item?id=50776982&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] OpenBridge มาตรฐานดีไซน์ใหม่สำหรับ UI งานอุตสาหกรรมและเดินเรือ</title>
+      <link>https://www.openbridge.no</link>
+      <guid isPermaLink="false">https://www.openbridge.no</guid>
+      <pubDate>Sun, 06 Dec 2026 04:31:51 +0700</pubDate>
+      <description>&lt;p&gt;เนื้อหานำเสนอ OpenBridge ซึ่งเป็นโอเพนซอร์สดีไซน์ระบบและแนวทางปฏิบัติสำหรับการสร้างอินเทอร์เฟซในงานอุตสาหกรรมและเดินเรือ ประเด็นสำคัญคือต้องการช่วยลดความผิดพลาดของมนุษย์ เพิ่มประสิทธิภาพ และลดต้นทุนการพัฒนาด้วยชุดเครื่องมือและไอคอนมาตรฐาน ข่าวระบุว่าโครงการนี้พัฒนาต่อเนื่องตั้งแต่ปี 2017 ผ่านทุนวิจัยจากนอร์เวย์และ EU เพื่อให้ปรับใช้งานได้กับหน้าจอหลากหลายขนาดและเทคโนโลยีใหม่ๆ คนในกระทู้มองว่าเว็บไซต์ตัวอย่างใช้งานบนมือถือค่อนข้างแย่และดูยังไม่โตเต็มที่นัก แต่มีบางคนชื่นชมว่าโครงสร้างเบื้องหลังสร้างด้วย Lit ซึ่งเป็นเทคโนโลยีเดียวกับที่ใช้ในระบบควบคุมของยานอวกาศ&lt;/p&gt;&lt;p&gt;▲ 414 · 💬 97 · openbridge.no · กระทู้: https://news.ycombinator.com/item?id=50778049&lt;/p&gt;</description>
+      <enclosure url="http://static1.squarespace.com/static/6849ac014efe446e56d1407f/t/6887660ae232ea3d9350a3bb/1753703946170/openbridge-1.jpg?format=1500w" type="image/png" length="0" />
+      <media:content url="http://static1.squarespace.com/static/6849ac014efe446e56d1407f/t/6887660ae232ea3d9350a3bb/1753703946170/openbridge-1.jpg?format=1500w" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] ดร. Don Knuth บรรยายเรื่อง Claude และการเขียนโปรแกรม</title>
+      <link>https://www.youtube.com/watch?v=-1AajkwngqM</link>
+      <guid isPermaLink="false">https://www.youtube.com/watch?v=-1AajkwngqM</guid>
+      <pubDate>Fri, 04 Dec 2026 08:36:36 +0700</pubDate>
+      <description>&lt;p&gt;การบรรยายพิเศษที่มหาวิทยาลัยสแตนฟอร์ดโดย ดร. Don Knuth ปรมาจารย์ด้านวิทยาการคอมพิวเตอร์ ในหัวข้อเกี่ยวกับ AI อย่าง Claude และวงการเขียนโปรแกรม ภายในงานมีการแบ่งปันเรื่องราวและอีเมลส่วนตัว พร้อมทั้งสะท้อนมุมมองการใช้งานเครื่องมือสมัยใหม่จากมุมมองของนักวิทยาศาสตร์รุ่นบุกเบิก ผู้เข้าร่วมงานและคนในชุมชนแสดงความชื่นชมที่ได้เห็นอาจารย์ยังคงกระตือรือร้นในการตรวจสอบข้อผิดพลาดด้วยตนเองอย่างละเอียด และตื่นเต้นกับการได้ฟังมุมมองต่อเทคโนโลยี AI ยุคใหม่&lt;/p&gt;&lt;p&gt;▲ 177 · 💬 60 · youtube.com · กระทู้: https://news.ycombinator.com/item?id=50755200&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] ทดลองใช้ AI ควบคุมโดรนราคาถูกด้วยคำสั่งภาษางา่น</title>
+      <link>https://oleksgorpynich.com/blog/claude-drone</link>
+      <guid isPermaLink="false">https://oleksgorpynich.com/blog/claude-drone</guid>
+      <pubDate>Sun, 06 Dec 2026 06:13:03 +0700</pubDate>
+      <description>&lt;p&gt;นักพัฒนาทดลองนำโมเดล Claude มาเชื่อมต่อกับวิดีโอสตรีมจากโดรนราคาประหยัด เพื่อสั่งการและควบคุมการบินภายในอาคารแบบอัตโนมัติ โครงการนี้ชี้ให้เห็นศักยภาพของการนำ AI ทั่วไปมาประยุกต์ใช้กับงานหุ่นยนต์ทางอากาศ เช่น การค้นหาและกู้ภัยในพื้นที่ประสบภัย โดยไม่ต้องพึ่งพาระบบควบคุมราคาแพง ความเห็นในชุมชนมองว่าเป็นเรื่องที่น่าทึ่งที่โมเดลภาษาเริ่มเข้ามาทดแทนสแตกส์ระบบอัตโนมัติราคาแพงได้ แต่ก็ยังมีความกังวลเรื่องข้อจำกัดด้านความปลอดภัยและความแม่นยำในการบินกลางแจ้ง&lt;/p&gt;&lt;p&gt;▲ 291 · 💬 110 · oleksgorpynich.com · กระทู้: https://news.ycombinator.com/item?id=50778976&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] Open Music Theory ตำราดนตรีศึกษาออนไลน์ฟรี</title>
+      <link>https://viva.pressbooks.pub/openmusictheory/</link>
+      <guid isPermaLink="false">https://viva.pressbooks.pub/openmusictheory/</guid>
+      <pubDate>Sun, 06 Dec 2026 09:03:12 +0700</pubDate>
+      <description>&lt;p&gt;Open Music Theory เป็นแหล่งเรียนรู้ด้านทฤษฎี องค์ความรู้ และแบบฝึกหัดดนตรีสำหรับระดับปริญญาตรีแบบออนไลน์ที่เปิดให้ใช้งานฟรี เนื้อหาครอบคลุมตั้งแต่พื้นฐาน โน้ต ฮาร์โมนี ไปจนถึงดนตรีแจ๊สและดนตรีร่วมสมัย เพื่อช่วยสนับสนุนการเรียนการสอนดนตรีที่หลากหลายขึ้น ความเห็นในชุมชนมองว่าตำราในรูปแบบหนังสืออ่านยาวๆ อาจไม่เพียงพอสำหรับการเริ่มต้นยุคใหม่ และควรจับคู่กับการปฏิบัติจริงหรือใช้ระบบ AI แบบอินเทอร์แอกทีฟมาช่วยสอนเพื่อให้ผู้เรียนเข้าใจได้ดีขึ้น&lt;/p&gt;&lt;p&gt;▲ 226 · 💬 78 · viva.pressbooks.pub · กระทู้: https://news.ycombinator.com/item?id=50780145&lt;/p&gt;</description>
+      <enclosure url="https://viva.pressbooks.pub/app/uploads/sites/12/2021/07/OMT-cover-lower-res-1.png" type="image/png" length="0" />
+      <media:content url="https://viva.pressbooks.pub/app/uploads/sites/12/2021/07/OMT-cover-lower-res-1.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] Mistral เปิดตัว Vibe โค้ดดิ้งเอเจนต์สำหรับโปรเจกต์ใหญ่</title>
+      <link>https://mistral.ai/products/vibe/</link>
+      <guid isPermaLink="false">https://mistral.ai/products/vibe/</guid>
+      <pubDate>Sat, 05 Dec 2026 22:38:36 +0700</pubDate>
+      <description>&lt;p&gt;Mistral รีแบรนด์บริการแชทบอตและเปิดตัว Vibe ซึ่งเป็น AI coding agent สำหรับจัดการงานเขียนโค้ดระยะยาวใน codebase ขนาดใหญ่ ข่าวนี้จุดประเด็นอภิปรายเรื่องช่องโหว่ความปลอดภัย โดยเฉพาะกรณีที่บริการดึงหน้าเว็บภายนอกไปพรีวิวอาจเสี่ยงถูกโจมตีแบบ SSRF เพื่อดึงข้อมูลรับรองจากเมทาดาตาร์ของเซิร์ฟเวอร์บนระบบคลาวด์ ความเห็นในกระทู้ส่วนใหญ่สงสัยและสับสนกับการเปลี่ยนแปลงแบรนด์ครั้งนี้ รวมถึงการใช้คำศัพท์ทางการตลาดที่เข้าใจยาก ขณะที่บางส่วนมองว่าชื่อใหม่สะท้อนตัวตนได้ตรงไปตรงมาดี&lt;/p&gt;&lt;p&gt;▲ 465 · 💬 156 · mistral.ai · กระทู้: https://news.ycombinator.com/item?id=50774578&lt;/p&gt;</description>
+      <enclosure url="https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp" type="image/png" length="0" />
+      <media:content url="https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] Anthropic และ OpenAI แถลงร่วมพบจุดอ่อนในระบบ cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-cryptography</link>
+      <guid isPermaLink="false">https://www.anthropic.com/news/joint-statement-cryptography</guid>
+      <pubDate>Sun, 06 Dec 2026 00:22:31 +0700</pubDate>
+      <description>&lt;p&gt;นี่คือแถลงการณ์ร่วมจากบริษัท Anthropic และ OpenAI เกี่ยวกับการค้นพบจุดอ่อนในคณิตศาสตร์พื้นฐานของระบบ cryptography ที่ใช้อยู่บนอินเทอร์เน็ตระหว่างทดสอบโมเดลรุ่นใหม่ จุดอ่อนเหล่านี้ไม่ได้ส่งผลกระทบต่อมาตรฐาน post-quantum ของ NIST ทันทีและยังไม่เป็นอันตรายเร่งด่วนต่อสาธารณะ ทั้งสองบริษัทได้รายงานเรื่องนี้ให้รัฐบาลสหรัฐฯ ทราบและกำลังเร่งย้ายระบบของตัวเองให้เสร็จภายในครึ่งแรกของปี 2027 พร้อมทั้งจำกัดการเข้าถึงข้อมูลการค้นพบนี้เพื่อความปลอดภัย คนในกระทู้แสดงความกังวลและสงสัยว่าตกลงแล้วจุดอ่อนนี้กระทบกับ RSA หรือ ECC มากน้อยแค่ไหน และบางส่วนก็หงุดหงิดกับการออกแถลงการณ์แบบคลุมเครือที่ไม่มีรายละเอียดทางเทคนิคที่ชัดเจน&lt;/p&gt;&lt;p&gt;▲ 1197 · 💬 791 · anthropic.com · กระทู้: https://news.ycombinator.com/item?id=50775641&lt;/p&gt;</description>
+      <enclosure url="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" type="image/png" length="0" />
+      <media:content url="https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

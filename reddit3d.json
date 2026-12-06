@@ -1,0 +1,209 @@
+{
+ "version": 1,
+ "source": "reddit3d",
+ "title": "Reddit 3D Print และงานปั้นภาษาไทย",
+ "description": "สรุปโพสต์ยอดนิยมจาก r/functionalprint, r/PrintedMinis, r/ZBrush และ r/NomadSculpting เป็นภาษาไทย",
+ "updated": "2026-12-06T23:56:16+07:00",
+ "groups": [
+  {
+   "id": "functionalprint",
+   "label": "r/functionalprint"
+  },
+  {
+   "id": "printedminis",
+   "label": "r/PrintedMinis"
+  },
+  {
+   "id": "zbrush",
+   "label": "r/ZBrush"
+  },
+  {
+   "id": "nomadsculpting",
+   "label": "r/NomadSculpting"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.reddit.com/r/functionalprint/comments/1ydyyg0/drawing_invoice_clip/",
+   "url": "https://www.reddit.com/r/functionalprint/comments/1ydyyg0/drawing_invoice_clip/",
+   "name": "r/functionalprint",
+   "badge": "r/functionalprint",
+   "group": "functionalprint",
+   "headline": "รีไซเคิลคลิปหนีบกระดาษมาติดกล่องเครื่องมือ",
+   "summary": "เจ้าของโพสต์นำคลิปหนีบกระดาษมาดัดแปลงเป็นที่หนีบเอกสารบนกล่อง Packout แต่ครอบครัวดูจะไม่ค่อยประทับใจเท่าไหร่ คนในกระทู้เลยแซวขำ ๆ ว่าให้หาครอบครัวใหม่ด้วยการไปใช้โปรแกรม blender ปั้นคนในครอบครัวขึ้นมาใหม่ หรือไม่ก็บอกว่ามาเป็นครอบครัวเดียวกันที่นี่แทน ข้อมูลจากต้นทางมีจำกัดเพียงภาพผลงานและมุกตลกในคอมเมนต์",
+   "meta": "r/functionalprint · ⬆ 101 · 💬 10",
+   "image": "https://preview.redd.it/v3px9o3npu5i1.jpeg?width=140&height=105&auto=webp&s=49e4ba59fe3b5dfbc9cedca600a6797dbf9c62ec",
+   "published": "2026-12-06T09:34:42+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/functionalprint/comments/1yeaahm/every_mechanism_in_this_pinball_machine_is/",
+   "url": "https://www.reddit.com/r/functionalprint/comments/1yeaahm/every_mechanism_in_this_pinball_machine_is/",
+   "name": "r/functionalprint",
+   "badge": "r/functionalprint",
+   "group": "functionalprint",
+   "headline": "เครื่องพินบอลทำมือ พิมพ์ 3 มิติทุกชิ้นส่วน",
+   "summary": "โพสต์นี้นำเสนอเครื่องพินบอลตั้งโต๊ะที่ใช้ชิ้นส่วนพิมพ์ 3 มิติกว่า 150 ชิ้น โดยใช้วัสดุ PETG สำหรับจุดที่ขดลวดกระแทก และ PLA สำหรับทำจิ๊กประกอบ มีการแชร์เทคนิคการใช้ heat-set inserts แทนสกรูไม้เพื่อความแข็งแรงและการใช้จิ๊กเจาะรูชิ้นงาน คนในกระทู้สนใจเรื่องการต่อวงจรไฟฟ้าและสอบถามหาเอกสารรายการวัสดุหรือ BOM พร้อมทั้งลิงก์ดาวน์โหลดไฟล์ CAD",
+   "meta": "r/functionalprint · ⬆ 92 · 💬 14",
+   "image": "https://preview.redd.it/yg6yqpxfzx5i1.jpeg?auto=webp&s=595080ef78aa234a9ca3fc6f1e669b66c7d83255",
+   "published": "2026-12-06T20:38:01+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/functionalprint/comments/1ye8lam/made_a_minipc_holder_for_explore_scientifics/",
+   "url": "https://www.reddit.com/r/functionalprint/comments/1ye8lam/made_a_minipc_holder_for_explore_scientifics/",
+   "name": "r/functionalprint",
+   "badge": "r/functionalprint",
+   "group": "functionalprint",
+   "headline": "ที่วาง Mini-PC สำหรับกล้องดูดาว iEXOS 100",
+   "summary": "ผู้ใช้ประดิษฐ์ที่วาง Mini-PC รุ่น Intel NUC เพื่อติดตั้งเข้ากับแท่นกล้องดูดาวควบคุมด้วยคอมพิวเตอร์ ช่วยให้ควบคุมกล้องและซอฟต์แวร์ดาราศาสตร์จากในบ้านผ่าน Remote Desktop ได้โดยไม่ต้องออกไปทนหนาวข้างนอก การติดตั้งใช้วูบวาบรูสกรูเดิมของช่อง Polar Scope และมีช่องสำหรับรัดเคเบิ้ลไทร์หรือตีนตุ๊กแก คนในคอมเมนต์ชื่นชมไอเดียที่ช่วยให้ทำงานได้สะดวกสบายยิ่งขึ้น",
+   "meta": "r/functionalprint · ⬆ 5 · 💬 2",
+   "image": "https://preview.redd.it/gf8jpaqqhx5i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=6b7a5013cdf94e5a52e3210279fa1286737846dc",
+   "published": "2026-12-06T19:06:13+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/PrintedMinis/comments/1ydr0uh/any_more_stylized_creators_out_there/",
+   "url": "https://www.reddit.com/r/PrintedMinis/comments/1ydr0uh/any_more_stylized_creators_out_there/",
+   "name": "r/PrintedMinis",
+   "badge": "r/PrintedMinis",
+   "group": "printedminis",
+   "headline": "ตามหานักปั้นโมเดลสไตล์แฟนตาซีและไซไฟสเกลใหญ่",
+   "summary": "เจ้าของโพสต์เป็นแฟนตัวยงของ Twin Goddess Miniatures และกำลังมองหานักสร้างโมเดลแนวแฟนตาซีไซไฟที่มีสไตล์คล้ายคลึงกันสำหรับนำมาเพนต์ในสเกล 75 มิลลิเมตรและงาน bust โดยสนใจค่ายอย่าง Moonlight Miniatures และ Cobramode เป็นพิเศษ สมาชิกในคอมเมนต์ช่วยแนะนำค่ายอื่นเพิ่มเติม เช่น Artisan Guild ที่มีงาน sculpt สวยงาม",
+   "meta": "r/PrintedMinis · ⬆ 82 · 💬 14",
+   "image": "https://preview.redd.it/cv9skdgbts5i1.jpeg?auto=webp&s=411fc50daf8e4217d38a7cc12f4a92a63b64fcf6",
+   "published": "2026-12-06T03:11:44+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/PrintedMinis/comments/1ydnsv9/is_wildmesh_using_ai_i_am_almost_certain_they_are/",
+   "url": "https://www.reddit.com/r/PrintedMinis/comments/1ydnsv9/is_wildmesh_using_ai_i_am_almost_certain_they_are/",
+   "name": "r/PrintedMinis",
+   "badge": "r/PrintedMinis",
+   "group": "printedminis",
+   "headline": "ชาวเน็ตถก WildMesh ใช้ AI ช่วยสร้างโมเดลหรือไม่",
+   "summary": "เจ้าของกระทู้ตั้งข้อสังเกตว่าค่าย WildMesh น่าจะใช้ AI สร้างโมเดลเพราะดูจากรายละเอียดพื้นผิวเกราะและหนวดที่ดูแปลกตาและมีความสมมาตรที่ไม่เป็นธรรมชาติ สมาชิกในความเห็นส่วนใหญ่เห็นตรงกันว่าสังเกตได้จากท่าทางที่ไม่สมจริงและพื้นผิวที่มีรายละเอียดรกจนเกินไป",
+   "meta": "r/PrintedMinis · ⬆ 58 · 💬 31",
+   "image": "https://preview.redd.it/n7zfugyl4s5i1.jpeg?width=140&height=140&auto=webp&s=2a884e905f5f947bfb58bfb4a59904406d53aeeb",
+   "published": "2026-12-06T00:53:19+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/PrintedMinis/comments/1ydyh0n/painted_for_fun_first_time/",
+   "url": "https://www.reddit.com/r/PrintedMinis/comments/1ydyh0n/painted_for_fun_first_time/",
+   "name": "r/PrintedMinis",
+   "badge": "r/PrintedMinis",
+   "group": "printedminis",
+   "headline": "ผลงานเพนต์โมเดลตัวแรกเพื่อความสนุก",
+   "summary": "ผู้โพสต์แชร์ภาพผลงานการเพนต์โมเดลครั้งแรกในชีวิตเพื่อความสนุกสนาน ข้อมูลจากต้นทางมีเพียงรูปภาพและลิงก์ไปยังโพสต์ต้นฉบับ ความเห็นยอดนิยมระบุว่าโมเดลรูปมังกรตัวนี้นั้นสนุกมากตอนที่พวกเขาได้ลองเพนต์เอง",
+   "meta": "r/PrintedMinis · ⬆ 13 · 💬 1",
+   "image": "https://preview.redd.it/zcjvf9r3lu5i1.jpeg?auto=webp&s=5771ae91804b879a96d39f18837e6e49a48c77f0",
+   "published": "2026-12-06T09:09:16+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/PrintedMinis/comments/1yeazmt/trench_crusade_for_commission/",
+   "url": "https://www.reddit.com/r/PrintedMinis/comments/1yeazmt/trench_crusade_for_commission/",
+   "name": "r/PrintedMinis",
+   "badge": "r/PrintedMinis",
+   "group": "printedminis",
+   "headline": "โชว์งานเพนต์โมเดล Trench Crusade สำหรับรับจ้าง",
+   "summary": "โพสต์นี้นำเสนอภาพผลงานการเพนต์โมเดลจากจักรวาล Trench Crusade ที่ทำขึ้นเพื่อรับจ้างคอมมิชชัน ข้อมูลเนื้อหามีจำกัดเนื่องจากมีเพียงภาพถ่ายผลงาน สมาชิกในกระทู้เข้ามาพูดคุยชื่นชมความโดดเด่นและเอกลักษณ์ของยูนิต Artillery Witch ในเกมนี้",
+   "meta": "r/PrintedMinis · ⬆ 7 · 💬 1",
+   "image": "https://preview.redd.it/ajy7qyi06y5i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=7d54c6a58eeaf5b6e2a0eaf7807f0a10dc2b0bc3",
+   "published": "2026-12-06T21:11:53+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/ZBrush/comments/1year9s/bird_lizard_model_ive_been_working_on_its_finally/",
+   "url": "https://www.reddit.com/r/ZBrush/comments/1year9s/bird_lizard_model_ive_been_working_on_its_finally/",
+   "name": "r/ZBrush",
+   "badge": "r/ZBrush",
+   "group": "zbrush",
+   "headline": "โมเดลสัตว์เลื้อยคลานมีปีกพร้อมนำไปทำอนิเมชัน",
+   "summary": "ผู้โพสต์แชร์ผลงานโมเดล 3 มิติรูปสัตว์เลื้อยคลานมีปีกที่พัฒนาขึ้นสำหรับใช้ในเกมแนวสะสมสัตว์อินดี้ และต้องการขอคำติชมจากสมาชิก โพสต์นี้มีข้อมูลจำกัดและไม่มีการระบุเครื่องมือหรือโปรแกรมที่ใช้ปั้นอย่างชัดเจนในเนื้อหาหลัก",
+   "meta": "r/ZBrush · ⬆ 20 · 💬 0",
+   "image": "https://preview.redd.it/upmei5104y5i1.png?width=140&height=104&auto=webp&s=4f02d4550a956010a1ba609d96f24d862c7f9067",
+   "published": "2026-12-06T21:00:56+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/ZBrush/comments/1ye10qb/wip_gravitron_h01_hightower_finessing_phase/",
+   "url": "https://www.reddit.com/r/ZBrush/comments/1ye10qb/wip_gravitron_h01_hightower_finessing_phase/",
+   "name": "r/ZBrush",
+   "badge": "r/ZBrush",
+   "group": "zbrush",
+   "headline": "งานปั้น Mecha ความละเอียดสูงด้วย ZBrush สำหรับชุดเรซิ่น 16K",
+   "summary": "นี่คือผลงานระหว่างทำหรือ WIP ของยูนิต GRAVITRON H-01 HighTower ซึ่งปั้นด้วยโปรแกรม ZBrush สำหรับโปรเจกต์ GRAVITRON SENTINELS ของสตูดิโอ งานชิ้นนี้ออกแบบมาเพื่อชุดคิทเรซิ่นความละเอียดสูงถึง 16K โดยเฉพาะ โดยเน้นหลักการออกแบบเชิงกลไกอุตสาหกรรมที่มีความหนาแน่นสูง",
+   "meta": "r/ZBrush · ⬆ 4 · 💬 0",
+   "image": "https://preview.redd.it/2zkxt6ba9v5i1.jpeg?auto=webp&s=9dd416bc8b1f28ba49de9aef59f91b0bbfab9d5f",
+   "published": "2026-12-06T11:25:48+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/ZBrush/comments/1ydpzuv/my_first_sculpted_human_i_named_him_egor/",
+   "url": "https://www.reddit.com/r/ZBrush/comments/1ydpzuv/my_first_sculpted_human_i_named_him_egor/",
+   "name": "r/ZBrush",
+   "badge": "r/ZBrush",
+   "group": "zbrush",
+   "headline": "ผลงานปั้นโมเดลมนุษย์ตัวแรกในชื่อ Egor",
+   "summary": "เจ้าของโพสต์แชร์ผลงานการปั้นโมเดลรูปมนุษย์ตัวแรกในชีวิตและตั้งชื่อให้ว่า Egor พร้อมทั้งเปิดรับคำติชมจากคอมมูนิตี้ ข้อมูลจากต้นทางมีจำกัดเนื่องจากมีเพียงภาพผลงานและคำถามสั้น ๆ เท่านั้น",
+   "meta": "r/ZBrush · ⬆ 4 · 💬 0",
+   "image": "https://preview.redd.it/qya2y77kls5i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=1f461829eeb66bd1dbbc2459459349ef1a0c16cb",
+   "published": "2026-12-06T02:28:17+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/ZBrush/comments/1ye7uor/need_some_help_for_an_assignment/",
+   "url": "https://www.reddit.com/r/ZBrush/comments/1ye7uor/need_some_help_for_an_assignment/",
+   "name": "r/ZBrush",
+   "badge": "r/ZBrush",
+   "group": "zbrush",
+   "headline": "ขอความช่วยเหลือวิธีแสดงเส้นโครงโครงสร้าง Wireframe ในงานปั้น",
+   "summary": "ผู้ใช้งานประสบปัญหาไม่สามารถทำให้เส้น wireframe ปรากฏทับบนพื้นผิว mesh ของชิ้นงานได้ตามที่ต้องการในโปรแกรม 3 มิติ สมาชิกในคอมเมนต์เข้ามาแนะนำวิธีแก้ไขเบื้องต้นโดยให้ลองคลิกปุ่มย่อยในปุ่ม PolyF ที่ชื่อว่า line หรือ fill แล้วปรับแต่งค่าทั้งสองนี้เพื่อให้เส้นโครงข่ายแสดงขึ้นมา",
+   "meta": "r/ZBrush · ⬆ 1 · 💬 1",
+   "image": "https://preview.redd.it/8wgdyu6dbx5i1.png?auto=webp&s=52689a4f2910c00fc4bf0fc2bcf53f0e60d35834",
+   "published": "2026-12-06T18:20:38+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/NomadSculpting/comments/1ye8fad/kitty/",
+   "url": "https://www.reddit.com/r/NomadSculpting/comments/1ye8fad/kitty/",
+   "name": "r/NomadSculpting",
+   "badge": "r/NomadSculpting",
+   "group": "nomadsculpting",
+   "headline": "งานปั้น 3 มิติรูปแมวสุดน่ารักด้วย Nomad Sculpt",
+   "summary": "เจ้าของโพสต์แชร์ผลงานการปั้นแมวของตัวเองโดยใช้แอปพลิเคชัน Nomad Sculpt และทำตามวิดีโอสอนจาก Dave Reed สมาชิกในคอมเมนต์ต่างเข้ามาแสดงความชื่นชมว่าผลงานทำออกมาได้ยอดเยี่ยมและน่ารักมาก",
+   "meta": "r/NomadSculpting · ⬆ 18 · 💬 4",
+   "image": "https://external-preview.redd.it/eXpnemhrZXdoeDVpMW9n1HCsu6Vzr8jyLH-4Qh-zAOdV7WMvGNGcXMwxj7QD.jpeg?format=pjpg&auto=webp&s=18d0e1367061f99be7d0040a549ce0e0c306b777",
+   "published": "2026-12-06T18:57:01+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/NomadSculpting/comments/1ye2gyb/how_to_keep_my_sculpts_even_and_smooth/",
+   "url": "https://www.reddit.com/r/NomadSculpting/comments/1ye2gyb/how_to_keep_my_sculpts_even_and_smooth/",
+   "name": "r/NomadSculpting",
+   "badge": "r/NomadSculpting",
+   "group": "nomadsculpting",
+   "headline": "วิธีแก้ปัญหาโมเดลขรุขระและปั้นทรงเหลี่ยมใน Nomad Sculpt",
+   "summary": "มือใหม่หัดปั้นขวดใน Nomad Sculpt เจอปัญหาโมเดลเป็นก้อนขรุขระและทำมุมเหลี่ยมยาก เจ้าของโพสต์จึงมาขอคำแนะนำจากคอมมิวนิตี้ สมาชิกแนะนำให้ลดจำนวน divisions ใน wireframe ให้ต่ำที่สุดสำหรับงาน hard surface modeling จะได้ไม่มี vertices ส่วนเกินทำให้เป็นก้อน บางคนแนะนำให้ใช้เครื่องมืออื่นช่วยหรือเริ่มปั้นใหม่ถ้าโมเดลยังไม่ซับซ้อน ความเห็นส่วนใหญ่ชี้ว่าการลบรอยขรุขระบนโมเดลที่ทำไปเยอะแล้วทำได้ยาก",
+   "meta": "r/NomadSculpting · ⬆ 10 · 💬 2",
+   "image": "https://preview.redd.it/u7mvw9uxnv5i1.jpeg?auto=webp&s=ddf391ae2a5d0f30dd6e1fac0d2b9f1a3e223ac7",
+   "published": "2026-12-06T12:46:55+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/NomadSculpting/comments/1ye383a/lenticular_print_nomad_sculpt_to_xtool_omni_01/",
+   "url": "https://www.reddit.com/r/NomadSculpting/comments/1ye383a/lenticular_print_nomad_sculpt_to_xtool_omni_01/",
+   "name": "r/NomadSculpting",
+   "badge": "r/NomadSculpting",
+   "group": "nomadsculpting",
+   "headline": "โชว์งานพิมพ์ลายสามมิติแบบ Lenticular จาก Nomad Sculpt",
+   "summary": "โพสต์นี้เป็นการแชร์ผลงานพิมพ์ภาพแบบ Lenticular ขั้นสูง โดยนำโมเดลฟิกเกอร์ที่ปั้นจาก Nomad Sculpt ไปพิมพ์ผ่านเครื่อง xTool Omni 01 เป็นงานโชว์เคสการใช้งานร่วมกันระหว่างโปรแกรมปั้น 3 มิติและเครื่องพิมพ์ UV รุ่นใหม่ ต้นทางมีลิงก์วิดีโอสาธิตการทำงานแบบเต็มรูปแบบให้รับชม ข้อมูลจากต้นทางมีจำกัดเพราะเป็นโพสต์แชร์คลิปผลงานสั้นๆ",
+   "meta": "r/NomadSculpting · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/u8qljeB6-rlcJOIB0ThQZ3JTgC-uhUomOfJc3cB9SPI.jpeg?format=pjpg&auto=webp&s=ff783749a6a7388230437a15bbdc656f6b67e46c",
+   "published": "2026-12-06T13:29:58+07:00",
+   "translated": true
+  }
+ ]
+}
