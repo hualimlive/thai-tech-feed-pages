@@ -1,0 +1,381 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>ข่าวแกดเจ็ตภาษาไทย</title>
+    <link>https://www.theverge.com/tech</link>
+    <description>สรุปข่าวแกดเจ็ตจาก The Verge, GSMArena, Engadget, Ars Technica, Gizmochina, Notebookcheck, Huawei Central, Android Authority และ 9to5Google เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 12 Dec 2026 09:04:56 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/gadget.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Notebookcheck] Playground เผย Fable รีบูตมีความยาวเนื้อเรื่องหลัก 15-20 ชม.</title>
+      <link>https://www.notebookcheck.net/Fable-isn-t-a-15-hour-game-Playground-tells-worried-fans.1475470.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Fable-isn-t-a-15-hour-game-Playground-tells-worried-fans.1475470.0.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:24:00 +0700</pubDate>
+      <description>&lt;p&gt;ทีมพัฒนา Playground Games ยืนยันว่าเกม RPG รีบูต Fable จะมีความยาวเนื้อเรื่องหลักประมาณ 15 ถึง 20 ชั่วโมง และมีเนื้อหาเสริมอีก 15 ถึง 20 ชั่วโมงให้ผู้เล่นได้สำรวจ เกมมีกำหนดวางจำหน่ายในวันที่ 23 กุมภาพันธ์ 2027 บนแพลตฟอร์ม Xbox Series X|S, PC และ PS5 โดยผู้ซื้อรุ่น Premium Edition จะได้เล่นล่วงหน้า 5 วันก่อนวันจริง นอกจากนี้ยังมีระบบจำลองการใช้ชีวิตที่ลึกซึ้ง เช่น การปฏิสัมพันธ์กับ NPC กว่า 1,000 ตัว การซื้อบ้าน และการทำธุรกิจ การกำหนดความยาวในระดับนี้ถือว่ามีความพอดีและสมเหตุสมผลท่ามกลางกระแสเกมโลกเปิดที่มีขนาดใหญ่จนเกินไป&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/the-game-length-for-the-new-fable-has-been-clarified-xbox.jpg89.jpeg" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/the-game-length-for-the-new-fable-has-been-clarified-xbox.jpg89.jpeg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] Unitcom เปิดตัวแล็ปท็อปเกมมิ่งราคาประหยัด จอ 144Hz สเปกคุ้ม</title>
+      <link>https://www.notebookcheck.net/Japanese-brand-launches-affordable-gaming-laptops-with-up-to-10-core-CPUs-16GB-RAM-and-144Hz-displays.1474914.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Japanese-brand-launches-affordable-gaming-laptops-with-up-to-10-core-CPUs-16GB-RAM-and-144Hz-displays.1474914.0.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:15:00 +0700</pubDate>
+      <description>&lt;p&gt;แบรนด์ญี่ปุ่น Unitcom เปิดตัวแล็ปท็อปเกมมิ่งขนาด 15.6 นิ้วสองรุ่นใหม่ในซีรีส์ iiyama LEVELθ มาพร้อมหน้าจอความละเอียด 1920x1080 พิกเซล รีเฟรชเรท 144Hz และกราฟิกการ์ด GeForce RTX 3050 รุ่นประหยัด รุ่นเริ่มต้นใช้ซีพียู Intel Core i5-13420H แรม 16GB และ SSD ความจุ 500GB ราคาเริ่มต้นประมาณ 928 ดอลลาร์สหรัฐ ส่วนรุ่นท็อปใช้ซีพียู Intel Core 7 240H ราคาเริ่มต้นประมาณ 1,113 ดอลลาร์สหรัฐ ทั้งสองรุ่นติดตั้ง Windows 11 มาให้พร้อมใช้งานและเริ่มวางจำหน่ายผ่านร้านค้าออนไลน์ในประเทศญี่ปุ่นแล้ว&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/iiyama-level-theta-15fxt50-gaming-laptop.png" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/iiyama-level-theta-15fxt50-gaming-laptop.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] เผยข้อมูลสตูดิโอเกมปิดตัวกว่า 200 แห่งตั้งแต่ปี 2022 สูญเสียประวัติศาสตร์ยาวนาน</title>
+      <link>https://www.notebookcheck.net/More-than-200-game-studios-have-closed-since-2022-erasing-over-2-200-years-of-studio-history.1475456.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/More-than-200-game-studios-have-closed-since-2022-erasing-over-2-200-years-of-studio-history.1475456.0.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:13:00 +0700</pubDate>
+      <description>&lt;p&gt;รายงานจากนักวิจัยเผยว่ามีสตูดิโอพัฒนาเกมปิดตัวลงมากกว่า 200 แห่งในช่วงปี 2022 ถึง 2026 โดยสตูดิโอเหล่านี้มีอายุเฉลี่ยราว 11 ปีและมีพนักงานเฉลี่ย 58 คน ซึ่งสะท้อนถึงการสูญเสียบุคลากรและองค์ความรู้ที่มีประสบการณ์สูงในอุตสาหกรรมเกม สถิติยังชี้ว่ากว่า 37 เปอร์เซ็นต์ของสตูดิโอที่ปิดตัวเคยถูกบริษัทใหญ่เข้าซื้อกิจการมาก่อนหน้านี้ สถานการณ์ดังกล่าวเกิดขึ้นท่ามกลางการปลดพนักงานครั้งใหญ่ในบริษัทเกมยักษ์ใหญ่หลายแห่ง ส่งผลให้ผู้พัฒนาอิสระหลายรายมองว่าการรักษาความเป็นอินดี้เป็นทางเลือกที่ปลอดภัยกว่า&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/over-200-game-studios-have-shut-down-over-the-last-4-years-ubisoft.jpg.jpeg" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/over-200-game-studios-have-shut-down-over-the-last-4-years-ubisoft.jpg.jpeg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] Google อัปเดต Fitbit Air เพิ่ม 12 โหมดกีฬาและปรับปรุงการติดตาม</title>
+      <link>https://www.gsmarena.com/google_fitbit_air_gets_12_new_sports_modes_and_improved_tracking-news-75875.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/google_fitbit_air_gets_12_new_sports_modes_and_improved_tracking-news-75875.php</guid>
+      <pubDate>Sat, 12 Dec 2026 08:01:02 +0700</pubDate>
+      <description>&lt;p&gt;Google ปล่อยซอฟต์แวร์อัปเดตใหม่ให้กับสายรัดข้อมือเพื่อสุขภาพแบบไร้หน้าจอ Fitbit Air โดยเพิ่มโหมดกีฬาใหม่เข้ามาอีก 12 โหมด เช่น แบดมินตัน บาสเกตบอล มวย คริกเก็ต และพิกิลบอล อัปเดตนี้ยังช่วยให้ตัวอุปกรณ์สามารถติดตามอัตราการเต้นของหัวใจขณะว่ายน้ำได้ พร้อมทั้งแสดงสรุปผลการออกกำลังกายผ่านแอปพลิเคชัน Google Health นอกจากนี้ยังมีการปรับปรุงความแม่นยำในการคำนวณแคลอรีและการนับก้าวให้สม่ำเสมอยิ่งขึ้น โดยระบบกำลังทยอยปล่อยอัปเดตแบบ OTA ให้ผู้ใช้งานทุกคนในอีกไม่กี่สัปดาห์ข้างหน้า&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/26/12/google-fitbit-air-update/-184x111/gsmarena_00.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/26/12/google-fitbit-air-update/-184x111/gsmarena_00.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] HP วางจำหน่าย ElitePad G2i 13 แท็บเล็ตจอ OLED 120Hz สเปกแรง</title>
+      <link>https://www.notebookcheck.net/HP-ElitePad-G2i-13-receives-early-release-to-rival-Surface-Pro-with-64-GB-RAM-and-120-Hz-OLED-display.1474963.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/HP-ElitePad-G2i-13-receives-early-release-to-rival-Surface-Pro-with-64-GB-RAM-and-120-Hz-OLED-display.1474963.0.html</guid>
+      <pubDate>Sat, 12 Dec 2026 08:00:00 +0700</pubDate>
+      <description>&lt;p&gt;HP วางจำหน่ายแท็บเล็ต ElitePad G2i 13 ขนาด 13 นิ้วรุ่นใหม่อย่างเป็นทางการแล้ว โดยตั้งใจให้เป็นคู่แข่งกับ Microsoft Surface Pro ตัวเครื่องมาพร้อมหน้าจอ OLED ความละเอียด 1200p รองรับอัตรารีเฟรช 120Hz ราคาเริ่มต้นบนเว็บไซต์ทางการอยู่ที่ 3,594 ดอลลาร์สหรัฐ ซึ่งสูงกว่าราคาที่ประกาศเปิดตัวไว้ตอนแรก ผู้ใช้งานสามารถเลือกปรับแต่งสเปกสูงสุดได้ด้วยซีพียู Core Ultra 7 365, แรม 64GB, ความจุ SSD 1TB และรองรับการเชื่อมต่อ 5G ในรุ่นท็อปสุดที่ราคา 6,861 ดอลลาร์สหรัฐ&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/elitepad-g2i-13-release-early-kv.jpg" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/elitepad-g2i-13-release-early-kv.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] Path of Exile 2 เตรียมลุ้นยอดผู้เล่นบน Steam ทะลุสถิติหลังเปิดตัวเวอร์ชัน 1.0</title>
+      <link>https://www.notebookcheck.net/Path-of-Exile-2-Steam-player-count-set-to-top-578K-record-after-1-0-release-date.1475268.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Path-of-Exile-2-Steam-player-count-set-to-top-578K-record-after-1-0-release-date.1475268.0.html</guid>
+      <pubDate>Sat, 12 Dec 2026 07:16:00 +0700</pubDate>
+      <description>&lt;p&gt;เกม Path of Exile 2 เตรียมตัวรับกระแสผู้เล่นหลั่งไหลเข้ามาอีกครั้งหลังสิ้นสุดช่วง Early Access และเปิดตัวเวอร์ชัน 1.0 อย่างเป็นทางการ แม้ตัวเกมรูปแบบเล่นฟรีจะยังไม่ทำลายสถิติสูงสุดเดิมที่ 578,569 คนบน Steam แต่ทีมพัฒนามีเป้าหมายที่สูงถึง 1 ล้านคน การอัปเดตครั้งนี้มาพร้อมกับการขยายแคมเปญเนื้อเรื่อง คลาสตัวละครใหม่ และระบบปรับแต่งการสร้างตัวละครที่หลากหลาย รวมถึงชาเลนจ์ลีกใหม่อย่าง Conquerors of Wraeclast ที่เปิดให้ผู้เล่นแย่งชิงปราสาทมากกว่า 100 แห่งบนแพลตฟอร์ม PC, Xbox Series X|S และ PS5&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PathofExile2SteamChartsBanner.jpg" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PathofExile2SteamChartsBanner.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] Dell เปิดตัวแล็ปท็อป 15 นิ้วรุ่นใหม่ใช้ซีพียู Intel Wildcat Lake</title>
+      <link>https://www.notebookcheck.net/Dell-releases-new-15-inch-laptop-with-Intel-Wildcat-Lake-and-up-to-32-GB-RAM.1475258.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Dell-releases-new-15-inch-laptop-with-Intel-Wildcat-Lake-and-up-to-32-GB-RAM.1475258.0.html</guid>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Dell เริ่มวางจำหน่ายแล็ปท็อป Pro 15 Essential PV15261 รุ่นใหม่ขนาด 15 นิ้ว โดยเปลี่ยนมาใช้หน่วยประมวลผล Intel Wildcat Lake รุ่นใหม่แทนสถาปัตยกรรมเดิม ผู้ใช้สามารถเลือกปรับ 8GB, 16GB หรือ 32GB ของแรม DDR5-5600 และเลือกความจุ SSD ตั้งแต่ 256GB ถึง 1TB ตัวเครื่องมีตัวเลือกสีฟ้า Celestial Blue และสีเงิน Platinum Silver พร้อมความจุแบตเตอรี่ 41Wh หรือ 54Wh ทุกรุ่นมาพร้อมหน้าจอความละเอียด 1080p ที่อัตรารีเฟรช 60Hz ไม่มีระบบสัมผัส โดยในสหรัฐอเมริกามีราคาเริ่มต้นอยู่ที่ 956 ดอลลาร์สหรัฐ&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/pro-15-essential-pv15621-release-kv.jpg" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/pro-15-essential-pv15621-release-kv.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] OpenAI เปิดตัว GPT-6.3 Astra เพิ่มความสามารถเข้าใจเสียงและวิดีโอขั้นสูง</title>
+      <link>https://www.androidauthority.com/gpt-6-3-astra-3745840/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/gpt-6-3-astra-3745840/</guid>
+      <pubDate>Sat, 12 Dec 2026 06:15:20 +0700</pubDate>
+      <description>&lt;p&gt;OpenAI เปิดตัวโมเดลปัญญาประดิษฐ์รุ่นใหม่ GPT-6.3 Astra ซึ่งบริษัทระบุว่าเป็นโมเดลระดับแนวหน้าที่ทำงานได้เร็วที่สุดในปัจจุบัน จุดเด่นสำคัญคือความสามารถในการประมวลผลเสียงให้อยู่ในรูปแบบโทเค็นเช่นเดียวกับข้อความและรูปภาพ รวมถึงการเข้ารหัสวิดีโอหลายเฟรมเพื่อวิเคราะห์ได้อย่างรวดเร็วและมีต้นทุนต่ำ โมเดลนี้ได้รับการพัฒนาศักยภาพด้านการทำงานร่วมกับผู้ใช้ การสร้างภาพวาดทางเทคนิค 2D จากโมเดล 3D และการตัดต่อวิดีโอตามสตอรี่บอร์ด โดยเปิดให้ใช้งานแล้ววันนี้ผ่าน ChatGPT และ Codex สำหรับผู้ใช้ระดับ Plus, Pro, Business, Edu และ Enterprise โดยไม่มีการปรับราคาเพิ่มขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-2.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2026/05/Open-AI-ChatGPT-logo-on-phone-stock-photo-2.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] เครื่องมือ SynthID Detector ของ Google รองรับการตรวจสอบข้อมูล C2PA แล้ว</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</link>
+      <guid isPermaLink="false">https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video</guid>
+      <pubDate>Sat, 12 Dec 2026 06:13:05 +0700</pubDate>
+      <description>&lt;p&gt;Google อัปเดตเครื่องมือตรวจสอบเนื้อหา AI อย่าง SynthID Detector ให้สามารถอ่านข้อมูลรับรองเนื้อหาจาก C2PA ได้แล้ว ทำให้สามารถตรวจสอบประวัติการแก้ไขและแอปพลิเคชันที่ใช้สร้างสื่อดิจิทัลได้ละเอียดยิ่งขึ้น มาตรฐาน C2PA ได้รับการสนับสนุนจากบริษัทเครื่องมือสร้างภาพและกล้องชั้นนำหลายแห่ง เช่น Adobe, Canon, Nikon และ Sony ช่วยแสดงรายละเอียดผู้สร้างและไทม์ไลน์การแก้ไขไฟล์ นอกจากนี้ Google Cloud ยังได้เปิดให้บริการ Verify AI API อย่างเป็นทางการ เพื่อช่วยตรวจสอบพิกเซลภาพและเมตาเดตของ C2PA สำหรับตรวจจับภาพที่สร้างจาก AI อีกด้วย&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] ลือ Samsung Galaxy Z Fold9 ซีรีส์จะมาพร้อมตัวเครื่องบางและแบตใหญ่ขึ้น</title>
+      <link>https://www.gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php</guid>
+      <pubDate>Sat, 12 Dec 2026 05:59:02 +0700</pubDate>
+      <description>&lt;p&gt;รายงานข่าวจากเกาหลีใต้ระบุว่าสมาร์ตโฟนจอพับรุ่นใหม่อย่าง Samsung Galaxy Z Fold9 และ Galaxy Z Fold9 Ultra อาจจะยังคงใช้กล้องชุดเดิมจากรุ่นก่อนหน้า แต่จะได้รับการอัปเกรดสำคัญในเรื่องความบางของตัวเครื่องและความจุแบตเตอรี่ที่เพิ่มขึ้น 100 ถึง 250 มิลลิแอมป์ชั่วโมง ซึ่งคาดว่าเป็นการสานต่อการใช้แบตเตอรี่ซิลิคอนคาร์บอน (Si/C) เช่นเดียวกับรุ่นก่อนหน้า โดยรุ่น Galaxy Z Fold8 มีแบตเตอรี่ 4,800 มิลลิแอมป์ชั่วโมง และรุ่น Ultra มีแบตเตอรี่ 5,000 มิลลิแอมป์ชั่วโมง ทั้งนี้ยังไม่มีการยืนยันชัดเจนว่าการอัปเกรดดังกล่าวจะเกิดขึ้นกับสมาร์ตโฟนจอพับทั้งสองรุ่นหรือเพียงรุ่นใดรุ่นหนึ่งเท่านั้น&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-z-fold9-series-bigger-battery-tipped/-184x111/gsmarena_001.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/26/12/samsung-galaxy-z-fold9-series-bigger-battery-tipped/-184x111/gsmarena_001.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] รายงานเผยผู้บริหารสูงสุดในธุรกิจสุขภาพสหรัฐโกยรายได้รวมกันกว่า 4.3 พันล้านดอลลาร์</title>
+      <link>https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/</link>
+      <guid isPermaLink="false">https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/</guid>
+      <pubDate>Sat, 12 Dec 2026 05:44:19 +0700</pubDate>
+      <description>&lt;p&gt;สำนักข่าว Stat เผยผลวิเคราะห์รายได้ที่แท้จริงของผู้บริหารระดับสูงจากบริษัทด้านการดูแลสุขภาพมากกว่า 350 แห่งในสหรัฐอเมริกา ประจำปีงบประมาณ 2025 พบว่าผู้บริหาร 237 คนจากบริษัทชั้นนำมีรายได้เฉลี่ยเพิ่มขึ้น 19 เปอร์เซ็นต์เป็น 17 ล้านดอลลาร์ต่อคน โดยมีผู้บริหาร 6 คนที่ทำรายได้สูงถึง 100 ล้านดอลลาร์ขึ้นไป รายได้ส่วนใหญ่มาจากหุ้นและสิทธิซื้อหุ้นที่ได้รับตามเงื่อนไข ท่ามกลางภาวะที่ประชาชนชาวอเมริกันกำลังเผชิญกับภาระค่าใช้จ่ายด้านการรักษาพยาบาลและค่ายาที่พุ่งสูงขึ้นอย่างต่อเนื่อง&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2018/09/GettyImages-148302547-1152x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] Discord เริ่มทดสอบไคลเอนต์ใหม่พัฒนาด้วยภาษา Rust เพื่อความเร็วและประหยัดแรม</title>
+      <link>https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/</link>
+      <guid isPermaLink="false">https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/</guid>
+      <pubDate>Sat, 12 Dec 2026 05:24:07 +0700</pubDate>
+      <description>&lt;p&gt;Discord เริ่มทยอยเปิดให้สมาชิกแพ็กเกจ Nitro ทดสอบใช้งานแอปพลิเคชันเวอร์ชันใหม่ที่พัฒนาขึ้นด้วยภาษา Rust ในชื่อ Discord Phoenix ซึ่งถูกออกแบบมาเพื่อทดแทนเฟรมเวิร์ก Electron เดิม ทีมพัฒนาสัญญาว่าแอปพลิเคชันใหม่นี้จะช่วยให้เปิดโปรแกรมได้เร็วขึ้น ลดการใช้หน่วยความจำ RAM และ CPU ลงอย่างเห็นได้ชัด รวมถึงทำงานเสถียรขึ้นบนระบบปฏิบัติการหลากหลาย สำหรับช่วงทดสอบนี้รองรับการใช้งานบน Windows, macOS, iOS, Android และ Linux โดยผู้ใช้สามารถสลับกลับไปใช้เวอร์ชันเก่าได้ตลอดเวลาหากต้องการ&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Discord_Welcome_to_Phoenix.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] Ultrahuman ชนะคดีสิทธิบัตรแหวนอัจฉริยะกับ Oura</title>
+      <link>https://www.gsmarena.com/ultrahuman_scores_major_victory_in_its_legal_fight_with_oura_over_smart_ring_patents-news-75859.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/ultrahuman_scores_major_victory_in_its_legal_fight_with_oura_over_smart_ring_patents-news-75859.php</guid>
+      <pubDate>Sat, 12 Dec 2026 05:02:02 +0700</pubDate>
+      <description>&lt;p&gt;สำนักงานสิทธิบัตรและเครื่องหมายการค้าสหรัฐอเมริกาหรือ USPTO ได้ปฏิเสธคำกล่าวอ้างสิทธิบัตรทั้ง 10 รายการที่ Oura ฟ้องร้อง Ultrahuman เกี่ยวกับแหวนอัจฉริยะ การตัดสินนี้ส่งผลให้ข้อกล่าวหาเรื่องการละเมิดสิทธิบัตรโครงสร้างภายในถูกตีตกไป แม้คำสั่งห้ามนำเข้าแหวน Ultrahuman Ring Air จะยังมีผลอยู่ แต่บริษัทเตรียมยื่นอุทธรณ์ต่อศาลรัฐบาลกลางสหรัฐในช่วงครึ่งแรกของปี 2027 ในระหว่างนี้ Ultrahuman ได้วางขายแหวนรุ่น Ring Pro ในสหรัฐอเมริกาแล้วเนื่องจากอยู่นอกเหนือขอบเขตคำสั่งแบน เรื่องนี้น่าสนใจเพราะแสดงถึงความขัดแย้งด้านทรัพย์สินทางปัญญาในตลาดแหวนอัจฉริยะที่กำลังดุเดือด&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/26/12/ultrahuman-oura-ring-patent-dispute-uspto-decision/-184x111/gsmarena_000.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/26/12/ultrahuman-oura-ring-patent-dispute-uspto-decision/-184x111/gsmarena_000.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] บอร์ดกำกับดูแล Meta สอบสวนกรณีแว่นอัจฉริยะคุกคามผู้อื่น</title>
+      <link>https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:50:15 +0700</pubDate>
+      <description>&lt;p&gt;คณะกรรมการกำกับดูแลของ Meta เตรียมพิจารณาเคสครีเอเตอร์รายหนึ่งที่โพสต์วิดีโอยอดวิวกว่าล้านครั้งจากการใช้แว่นอัจฉริยะแอบถ่ายและกลั่นแกล้งผู้คนบนท้องถนนในสหราชอาณาจักร เหตุการณ์ดังกล่าวทำให้เกิดเสียงวิพากษ์วิจารณ์ถึงปัญหาการบันทึกภาพโดยไม่ได้รับความยินยอมผ่านอุปกรณ์สวมใส่ แม้จะมีรายงานเรื่องนี้มากกว่า 150 ครั้งแต่ Meta ยังคงปล่อยวิดีโอดังกล่าวไว้จนกระทั่งคณะกรรมการเข้ามาตรวจสอบ ทาง Meta เพิ่งเพิ่มข้อห้ามเรื่องการแกล้งกันแบบคุกคามในมาตรฐานชุมชนเมื่อเดือนกันยายนที่ผ่านมา เรื่องนี้มีความสำคัญเพราะอาจนำไปสู่การปรับเปลี่ยนนโยบายความปลอดภัยและการใช้งานแว่นอัจฉริยะในอนาคต&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/l-intro-1797025640.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/metas-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/l-intro-1797025640.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] Ars Technica เปิดรับสมัครนักข่าวสาย AI อาวุโส</title>
+      <link>https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/</link>
+      <guid isPermaLink="false">https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:44:27 +0700</pubDate>
+      <description>&lt;p&gt;เว็บไซต์ Ars Technica กำลังเปิดรับสมัครนักข่าวสายปัญญาประดิษฐ์หรือ AI ในตำแหน่งระดับอาวุโสแบบเต็มเวลาพร้อมสวัสดิการ ตำแหน่งนี้เน้นการรายงานข่าวเชิงลึก วิเคราะห์ผลกระทบในหลากหลายมิติ และมีความเข้าใจด้านเทคนิคอย่างถ่องแท้โดยไม่เอียงไปทางอวยหรือตื่นตระหนกจนเกินไป ผู้สมัครต้องมีความสามารถในการทำงานจากที่บ้านในสหรัฐอเมริกาและสามารถเดินทางได้ ทางกองบรรณาธิการคาดหวังว่าจะได้ผู้มารับตำแหน่งนี้ภายในสิ้นเดือนมกราคม การจ้างงานครั้งนี้สะท้อนว่าวงการสื่อให้ความสำคัญกับการรายงานข่าว AI ตามความเป็นจริง&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2024/11/ars-subscriber-typewriter-1152x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] คำแนะนำการเลือกซื้อการ์ด microSD Express สำหรับ Switch 2</title>
+      <link>https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</link>
+      <guid isPermaLink="false">https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy</guid>
+      <pubDate>Sat, 12 Dec 2026 04:30:00 +0700</pubDate>
+      <description>&lt;p&gt;เครื่องเล่นเกม Nintendo Switch 2 เปลี่ยนมาใช้การ์ดหน่วยความจำแบบ microSD Express ซึ่งมีความเร็วในการโอนถ่ายข้อมูลสูงกว่าการ์ด microSD ทั่วไปถึง 4.4 เท่าเพื่อรองรับการโหลดเกมกราฟิกละเอียดสูง ราคาของการ์ดความจำเหล่านี้มีความผันผวนโดยความจุ 1TB มีราคาพุ่งสูงถึงประมาณ 300 ดอลลาร์สหรัฐเนื่องจากปัญหาต้นทุน RAM ผู้เชี่ยวชาญแนะนำให้เลือกซื้อการ์ดความจำที่มีราคาถูกที่สุดจากแบรนด์ที่น่าเชื่อถือในความจุที่ต้องการ เช่น ความจุ 256GB หรือ 512GB สำหรับผู้ใช้ที่ต้องการเพิ่มพื้นที่เก็บข้อมูลโดยไม่ต้องจ่ายแพงเกินไป&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/microsdexpress.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] VMware บังคับล็อกอินตรวจสอบสิทธิ์เพื่อเข้าถึงบทความช่วยเหลือ</title>
+      <link>https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/</link>
+      <guid isPermaLink="false">https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:21:37 +0700</pubDate>
+      <description>&lt;p&gt;Broadcom เปลี่ยนแปลงนโยบายการเข้าถึงฐานข้อมูลความรู้หรือ KB ของ VMware โดยกำหนดให้ผู้ใช้งานต้องล็อกอินและยืนยันสิทธิ์การใช้งานแอคทีฟเท่านั้นจึงจะสามารถค้นหาและอ่านบทความช่วยเหลือได้ การตัดสินใจครั้งนี้มีเป้าหมายเพื่อยกระดับความปลอดภัยของแพลตฟอร์มและป้องกันการเข้าถึงเอกสารทางเทคนิคที่ละเอียดอ่อนในยุคภัยคุกคาม AI อย่างไรก็ตาม ลูกค้าและผู้ใช้งานทั่วไปต่างแสดงความกังวลว่ามาตรการนี้จะทำให้การแก้ไขปัญหาและการทำ troubleshooting ทำได้ยากขึ้น และอาจส่งผลให้มีเคสแจ้งซัพพอร์ตหลั่งไหลเข้าไปที่บริษัทมากขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/02/GettyImages-2188662122-1024x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] ลือ iPhone 21 Pro อาจมาพร้อมฟีเจอร์จอกันมองข้าง</title>
+      <link>https://www.gizmochina.com/2026/12/11/apples-iphone-21-pro-could-get-its-own-version-of-samsungs-privacy-display/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2026/12/11/apples-iphone-21-pro-could-get-its-own-version-of-samsungs-privacy-display/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:16:57 +0700</pubDate>
+      <description>&lt;p&gt;แหล่งข่าวหลุดระบุว่า Apple กำลังพัฒนาฟีเจอร์หน้าจอความเป็นส่วนตัวคล้ายกับ Privacy Display ของ Samsung ที่เปิดตัวไปในรุ่น Galaxy S26 Ultra ฟีเจอร์ดังกล่าวจะจำกัดมุมมองของหน้าจอ AMOLED ให้มืดลงเมื่อมีคนแอบมองจากด้านข้าง สำหรับฝั่ง Apple คาดว่าจะใช้ชื่อเรียกว่า Privacy Island โดยจะเริ่มใช้งานบน iPhone 21 Pro ที่มีกำหนดเปิดตัวในปี 2028 ฟีเจอร์นี้อาจทำงานร่วมกับ Dynamic Island เพื่อซ่อนเนื้อหาแจ้งเตือนหรือรหัสผ่านในที่สาธารณะ ข้อมูลดังกล่าวยังคงเป็นข่าวลือแต่สอดคล้องกับนโยบายเน้นความเป็นส่วนตัวของ Apple&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-iphone-21-pro-could-get-its-own-version-of-samsung-s-privacy-display-300x169.jpg?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2026/12/apple-s-iphone-21-pro-could-get-its-own-version-of-samsung-s-privacy-display-300x169.jpg?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] Qualcomm เตรียมส่งชิป AI เดี่ยวลงสมาร์ตโฟน Xiaomi รุ่น Global</title>
+      <link>https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/xiaomi-qualcomm-dedicated-ai-chip-3745813/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:06:05 +0700</pubDate>
+      <description>&lt;p&gt;มีรายงานว่า Xiaomi กำลังพัฒนาสมาร์ตโฟนรุ่นใหม่ที่ใช้ชิปร่วมกันระหว่าง Snapdragon 8 Elite Extreme Gen 6 และชิปประมวลผล AI แยกต่างหากโคဒเนม Firewheel ของ Qualcomm โดยมีแผนทำตลาดในระดับ Global ด้วย ชิป AI ตัวนี้ถูกออกแบบมาเพื่อช่วยแบ่งเบาภาระและรันโมเดลภาษาขนาดใหญ่บนเครื่องโดยไม่ต้องพึ่งพาคลาวด์ แต่อุปสรรคสำคัญคือปัญหาความร้อนจากการจำลองการทดสอบที่พบว่าตัวเครื่องอาจถึงขีดจำกัดความร้อนอย่างรวดเร็ว ข้อมูลนี้ยังไม่ได้รับการยืนยันอย่างเป็นทางการจากทั้งสองบริษัท&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2026/09/Xiaomi-18-Pro-Max-White-3-of-4.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2026/09/Xiaomi-18-Pro-Max-White-3-of-4.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] YouTube Music อัปเดตมุมมองเนื้อเพลงพร้อมปุ่มควบคุมสื่อ</title>
+      <link>https://www.androidauthority.com/youtube-music-split-screen-lyrics-3745802/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/youtube-music-split-screen-lyrics-3745802/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:00:16 +0700</pubDate>
+      <description>&lt;p&gt;Google ปล่อยอัปเดตแอปพลิเคชัน YouTube Music บนระบบปฏิบัติการ Android ในเวอร์ชัน 9.49.53 ซึ่งขยายรูปแบบหน้าจอแบบแยกส่วนหรือ split-view มาสู่หน้าแสดงเนื้อเพลง เมื่อผู้ใช้แตะที่แถบเนื้อเพลง หน้าจอจะแสดงเนื้อเพลงที่ครึ่งล่างในขณะที่ครึ่งบนยังคงแสดงภาพปกอัลบั้มและปุ่มควบคุมการเล่นเพลง การเปลี่ยนแปลงนี้ช่วยให้ผู้ใช้งานสามารถเปลี่ยนเพลงหรือหยุดชั่วคราวได้ทันทีโดยไม่ต้องกดออกจากหน้าเนื้อเพลงแบบเต็มจอเหมือนเวอร์ชันก่อนหน้า&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2026/12/youtube-music-split-view-lyrics-hero-2-scaled.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2026/12/youtube-music-split-view-lyrics-hero-2-scaled.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] 10 ไอเดียแกดเจ็ตของขวัญราคาต่ำกว่า 50 ดอลลาร์สหรัฐ</title>
+      <link>https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:00:00 +0700</pubDate>
+      <description>&lt;p&gt;แนะนำแกดเจ็ตราคาสบายกระเป๋าไม่เกิน 50 ดอลลาร์สหรัฐที่เหมาะสำหรับเป็นของขวัญแลกเปลี่ยนในเทศกาลต่าง ๆ ตัวเลือกที่น่าสนใจประกอบด้วยแบตเตอรี่สำรองไร้สาย Anker Nano ความจุ 5,000mAh รองรับการชาร์จแม่เหล็กราคาประมาณ 50 ดอลลาร์ และจอยเกม 8Bitdo Ultimate 2C BT สำหรับเครื่อง Nintendo Switch ราคาประมาณ 34 ดอลลาร์ที่มีปุ่มเสริมและควบคุมการเคลื่อนไหวได้ดี การเลือกซื้อแกดเจ็ตที่มีประโยชน์เหล่านี้ช่วยให้ผู้รับได้ใช้งานจริงและเป็นที่แย่งชิงในงานแลกเปลี่ยนของขวัญ&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/10-white-elephant-gadget-gifts-under-50-that-are-too-good-not-to-steal/l-intro-1796843026.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/10-white-elephant-gadget-gifts-under-50-that-are-too-good-not-to-steal/l-intro-1796843026.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] MECOOL ปล่อยเฟิร์มแวร์อัปเดตกำจัดมัลแวร์บน Android TV Box</title>
+      <link>https://www.androidauthority.com/android-tv-box-maker-firmware-update-3745805/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/android-tv-box-maker-firmware-update-3745805/</guid>
+      <pubDate>Sat, 12 Dec 2026 03:49:38 +0700</pubDate>
+      <description>&lt;p&gt;บริษัท MECOOL ออกประกาศอัปเดตเฟิร์มแวร์สำหรับอุปกรณ์สตรีมมิ่งหลายรุ่น อาทิ KM2 Plus, KM2, KM7 Plus และรุ่นอื่น ๆ เพื่อแก้ไขปัญหาและกำจัดมัลแวร์ประเภทบอตเน็ตที่ตรวจพบเมื่อเดือนก่อน การอัปเดตครั้งนี้จะทำการรีเซ็ตเครื่องกลับเป็นค่าโรงงานซึ่งจะลบแอปพลิเคชันและข้อมูลทั้งหมดของผู้ใช้ออก Google เคยเปิดเผยก่อนหน้านี้ว่าช่องโหว่ดังกล่าวเกิดจากผู้ผลิตฮาร์ดแวร์ Videostrong ที่จงใจใส่แบ็คดอร์เพื่อหาประโยชน์ทางการเงิน ผู้ใช้ที่อัปเดตแล้วอาจพบปัญหา Wi-Fi ในบางรุ่นและต้องแก้ปัญหาด้วยการใช้สาย LAN แทน&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2024/05/Google-TV-or-Android-TV-UI-on-screen-stock-photo-8.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2024/05/Google-TV-or-Android-TV-UI-on-screen-stock-photo-8.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] Android Auto ปล่อยดีไซน์อินเทอร์เฟซใหม่รหัส Cielo ให้กลุ่มเบต้า</title>
+      <link>https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790/</guid>
+      <pubDate>Sat, 12 Dec 2026 03:47:27 +0700</pubDate>
+      <description>&lt;p&gt;Google เริ่มปล่อยอินเทอร์เฟซใหม่ในรหัส Cielo ให้กับผู้ใช้งาน Android Auto ในกลุ่มเบต้าได้สัมผัสกันแล้ว การอัปเดตครั้งใหญ่ครั้งนี้อ้างอิงจากงาน I/O โดยมีการปรับปรุงหน้าตาการใช้งานครั้งสำคัญ ซึ่งอดีตผู้ร่วมงานของ Android Authority อย่าง Mishaal Rahman ได้ออกมาสรุปไฮไลต์สำคัญของการเปลี่ยนแปลงรวมถึงการรองรับโหมดสว่างทั่วทั้งระบบอินเทอร์เฟซ ผู้ใช้กลุ่มเบต้าสามารถอัปเดตและทดลองใช้งานดีไซน์ใหม่นี้ได้แล้ววันนี้&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2026/12/the-new-android-auto-experience-is-heading-to-beta-come-try-v0-0ro4nds1ry6i1.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2026/12/the-new-android-auto-experience-is-heading-to-beta-come-try-v0-0ro4nds1ry6i1.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] Matic ผู้ผลิตหุ่นยนต์ดูดฝุ่นแย้มแผนพัฒนาหุ่นยนต์มีแขน</title>
+      <link>https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser</link>
+      <guid isPermaLink="false">https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser</guid>
+      <pubDate>Sat, 12 Dec 2026 03:46:00 +0700</pubDate>
+      <description>&lt;p&gt;Matic บริษัทผู้พัฒนาหุ่นยนต์ดูดฝุ่นเผยทีเซอร์หุ่นยนต์แม่บ้านอัตโนมัติรุ่นใหม่ที่มีรูปร่างคล้ายเด็กเล็ก มาพร้อมกล้อง ดวงตา และแขนยาวสีขาวคู่หนึ่งเพื่อช่วยเก็บกวาดของเล่นและจัดระเบียบบ้าน หุ่นยนต์ตัวนี้ใช้โค้ดเนมว่า Droid และเป็นการต่อยอดเทคโนโลยีนำทางภายในบ้านนาน 9 ปีมาสู่ความสามารถในการหยิบจับสิ่งของ หุ่นยนต์ตัวนี้ไม่ใช่หุ่นยนต์ดูดฝุ่นและถูกออกแบบมาให้เอื้อมหยิบสิ่งของบนโต๊ะได้ บริษัทมีแผนเปิดตัวรายละเอียดเต็มรูปแบบพร้อมชื่อใหม่อย่างเป็นทางการในงาน CES เดือนหน้า&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-2.19.30-PM.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] Gemini ใน Chrome เพิ่มฟีเจอร์สร้างสกิลอัตโนมัติและแม่นยำขึ้น</title>
+      <link>https://www.gsmarena.com/gemini_in_chrome_can_now_build_skills_with_you_and_use_them_automatically-news-75866.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/gemini_in_chrome_can_now_build_skills_with_you_and_use_them_automatically-news-75866.php</guid>
+      <pubDate>Sat, 12 Dec 2026 03:39:02 +0700</pubDate>
+      <description>&lt;p&gt;Google อัปเดต Gemini ใน Chrome ให้ผู้ใช้สามารถสร้างสกิลหรือคำสั่งซ้ำๆ ได้ง่ายขึ้นผ่านการแชทโดยตรงและการแนบไฟล์อ้างอิง ระบบยังมีความสามารถในการตรวจสอบความปลอดภัยด้วย VirusTotal ก่อนบันทึก และสามารถเรียกใช้งานสกิลที่บันทึกไว้โดยอัตโนมัติเมื่อตรงกับบริบทของหน้าที่กำลังใช้งาน การอัปเดตนี้ช่วยประหยัดเวลาและทำให้การทำงานร่วมกับ AI สะดวกยิ่งขึ้นสำหรับผู้ใช้เดสก์ท็อปทุกภูมิภาค&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/26/12/gemini-in-chrome-improved-skills/-184x111/gsmarena_000.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/26/12/gemini-in-chrome-improved-skills/-184x111/gsmarena_000.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] หลุดภาพหูฟังเปิดหูพร้อมกล้องในตัวจาก Motorola ลุ้นเปิดตัวมกราคม</title>
+      <link>https://www.gizmochina.com/2026/12/11/motorolas-next-earbuds-could-beat-apple-to-the-market-with-built-in-cameras/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2026/12/11/motorolas-next-earbuds-could-beat-apple-to-the-market-with-built-in-cameras/</guid>
+      <pubDate>Sat, 12 Dec 2026 03:31:37 +0700</pubDate>
+      <description>&lt;p&gt;ภาพหลุดใหม่เผยให้เห็นหูฟังไร้สายดีไซน์เปิดหูรุ่นใหม่จาก Motorola ที่มาพร้อมกล้องติดตั้งอยู่บนตัวหูฟังด้านละหนึ่งตัว ดีไซน์ปรับปรุงจากรุ่นก่อนหน้าด้วยแถบคาดด้านบนและเคสชาร์จทรงกลม คาดว่ากล้องเหล่านี้จะถูกนำมาใช้ร่วมกับผู้ช่วยอัจฉริยะ Qira AI เพื่อเพิ่มการรับรู้สภาพแวดล้อมรอบตัว ข้อมูลสเปกและราคาอย่างเป็นทางการยังไม่เปิดเผย แต่มีลุ้นเปิดตัวในงาน CES เดือนมกราคม 2027&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2026/12/motorola-s-next-earbuds-could-beat-apple-to-the-market-with-built-in-cameras-300x169.webp?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2026/12/motorola-s-next-earbuds-could-beat-apple-to-the-market-with-built-in-cameras-300x169.webp?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] NASA กู้ระบบสื่อสารยาน Voyager 1 สำเร็จหลังสัญญาณหายไปเกือบเดือน</title>
+      <link>https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/</link>
+      <guid isPermaLink="false">https://arstechnica.com/space/2026/12/voyager-1-stopped-communicating-so-nasa-tried-turning-it-off-and-on-again/</guid>
+      <pubDate>Sat, 12 Dec 2026 03:07:30 +0700</pubDate>
+      <description>&lt;p&gt;ยานอวกาศ Voyager 1 ที่อยู่ไกลที่สุดจากโลกหยุดส่งข้อมูลวิทยาศาสตร์ไปเมื่อเดือนพฤศจิกายนที่ผ่านมา ล่าสุด NASA สามารถกู้คืนการสื่อสารได้สำเร็จด้วยการรีเซ็ตระบบคอมพิวเตอร์จัดการข้อมูลการบิน FDS และแก้ไขค่าสถานะที่ตั้งค่าไว้ผิดพลาด ขณะนี้ยานยังคงอยู่ในโหมดปฏิบัติการและอยู่ระหว่างการตรวจสอบหาสาเหตุที่ทำให้ค่าสถานะคลาดเคลื่อน นับเป็นความสำเร็จที่น่าทึ่งของยานอวกาศอายุเกือบ 50 ปีลำนี้&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2023/07/GettyImages-1157145069-1152x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] The Verge ปล่อยคู่มือแนะนำของขวัญเทคโนโลยีประจำปี 2026</title>
+      <link>https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026</link>
+      <guid isPermaLink="false">https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026</guid>
+      <pubDate>Sat, 12 Dec 2026 03:00:00 +0700</pubDate>
+      <description>&lt;p&gt;The Verge รวบรวมรายชื่อแกดเจ็ตและสินค้าเทคโนโลยีที่น่าสนใจสำหรับเป็นของขวัญในเทศกาลปี 2026 ไฮไลท์ในรายการมีทั้งอุปกรณ์เพิ่มความโปรดักตทิวิตี้อย่าง Busy Bar, เครื่องพิมพ์สติกเกอร์ Cricut StickerPix และชุดตัวต่อดอกไม้ Play-Doh สำหรับผู้ใหญ่ นอกจากนี้ยังมีอุปกรณ์เสริมการเดินทางอย่าง Belkin ConnectAir และไฟฉายพกพา Wuben G5 เพื่อเป็นไอเดียให้ผู้ซื้อสามารถเลือกสรรของขวัญที่ตอบโจทย์ผู้รับได้หลากหลายสไตล์&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] Resident Evil Requiem ลดราคา 50% ครั้งแรกทุกแพลตฟอร์ม</title>
+      <link>https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox</link>
+      <guid isPermaLink="false">https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox</guid>
+      <pubDate>Sat, 12 Dec 2026 03:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Capcom จัดโปรโมชันลดราคาเกม Resident Evil Requiem ครั้งแรกถึง 50% สำหรับทุกแพลตฟอร์ม จากราคาปกติ 69.99 ดอลลาร์ เหลือ 34.99 ดอลลาร์บน PS5, Xbox Series X และ Nintendo Switch 2 รวมถึงมีส่วนลดพิเศษบน Steam ด้วย ผู้เล่นจะได้สัมผัสเนื้อเรื่องสไตล์ตัวละครคู่และการกลับมาของเรื่องราวเมือง Raccoon City นอกจากนี้ยังมีประกาศเตรียมปล่อยเนื้อเรื่องเสริม DLC ชุด Echoes of Spencer ในวันที่ 19 มีนาคม 2027&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/RE9_SS_02.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] LiveWire บริษัทลูกมอเตอร์ไซค์ไฟฟ้าของ Harley-Davidson ยื่นล้มละลาย</title>
+      <link>https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy</link>
+      <guid isPermaLink="false">https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy</guid>
+      <pubDate>Sat, 12 Dec 2026 02:55:45 +0700</pubDate>
+      <description>&lt;p&gt;บริษัทมอเตอร์ไซค์ไฟฟ้า LiveWire ประกาศยื่นล้มละลายภายใต้บทที่ 11 หลังจากประสบปัญหาขาดทุนจากการดำเนินงานต่อเนื่อง โดยวางแผนที่จะขายทรัพย์สินส่วนใหญ่ของบริษัท Harley-Davidson มีข้อตกลงยื่นเสนอซื้อทรัพย์สินบางส่วนด้วยวงเงินเครดิต 25 ล้านดอลลาร์และเงินสด 2.5 ล้านดอลลาร์ พร้อมจัดสรรงบอีก 10 ล้านดอลลาร์เพื่อดูแลบริการรับประกันและซ่อมแซมรถที่ขายไปแล้ว ส่วนธุรกิจจักรยานทรงตัวไฟฟ้า STACYC ยังคงดำเนินกิจการตามปกติในช่วงกระบวนการนี้&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13411783/50056_115th_BC2_181485.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/13411783/50056_115th_BC2_181485.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] หลุดภาพเรนเดอร์แท็บเล็ตราคาประหยัด Redmi Pad 3 สามสีสามสไตล์</title>
+      <link>https://www.gizmochina.com/2026/12/11/redmi-pad-3-renders-leak-in-three-colors-revealing-a-familiar-design/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2026/12/11/redmi-pad-3-renders-leak-in-three-colors-revealing-a-familiar-design/</guid>
+      <pubDate>Sat, 12 Dec 2026 02:51:48 +0700</pubDate>
+      <description>&lt;p&gt;ภาพเรนเดอร์ของแท็บเล็ตรุ่นใหม่ Redmi Pad 3 หลุดออกมาในสามตัวเลือกสี ได้แก่ สีเงิน สีเทา และสีชมพู โดยยังคงดีไซน์ขอบจอหนาและโมดูลกล้องหลังเดี่ยวคล้ายกับรุ่นก่อนหน้า ข้อมูลจากการรับรองระบุว่าอาจมาพร้อมแบตเตอรี่ 10,000mAh รองรับชาร์จ 15W หน่วยความจำสูงสุด RAM 8GB และความจุ 256GB พร้อมมาตรฐานกันน้ำฝุ่น IP52 แม้ Xiaomi ยังไม่ยืนยันข้อมูล แต่คาดว่าจะมีการประกาศเปิดตัวอย่างเป็นทางการเร็วๆ นี้&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-pad-3-renders-leak-in-three-colors-revealing-a-familiar-design-300x169.jpg?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2026/12/redmi-pad-3-renders-leak-in-three-colors-revealing-a-familiar-design-300x169.jpg?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] CDC กลับมารายงานตัวเลขผู้เสียชีวิตจากโรคหัดครบถ้วนหลังถูกสั่งลบ</title>
+      <link>https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/</link>
+      <guid isPermaLink="false">https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/</guid>
+      <pubDate>Sat, 12 Dec 2026 02:49:32 +0700</pubDate>
+      <description>&lt;p&gt;ศูนย์ควบคุมและป้องกันโรคแห่งชาติสหรัฐฯ (CDC) กลับมารายงานตัวเลขผู้เสียชีวิตจากโรคหัดจำนวน 17 รายในปี 2026 ให้ตรงกับข้อมูลของสำนักงานสาธารณสุขรัฐต่างๆ แล้ว หลังจากก่อนหน้านี้ตัวเลขถูกลดทอนลงตามคำสั่งของ Robert F. Kennedy Jr. การเปลี่ยนแปลงนี้เกิดขึ้นหลังจากสภาผู้ระบาดวิทยาแห่งรัฐได้กำหนดนิยามมาตรฐานของอาการเสียชีวิตจากโรคหัดอย่างเป็นทางการ เพื่อให้ทุกรัฐใช้เกณฑ์เดียวกันในการประเมินและรายงานข้อมูลสถานการณ์โรคระบาดอย่างโปร่งใส&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/04/GettyImages-2271874300-1152x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] โหมดมัลติ플레이어가ของ GTA 6 อาจเลื่อนยาวไปหลังช่วงซัมเมอร์ปี 2027</title>
+      <link>https://www.gizmochina.com/2026/12/11/gta-6-multiplayer-could-arrive-much-later-than-expected-potentially-after-summer-2027/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2026/12/11/gta-6-multiplayer-could-arrive-much-later-than-expected-potentially-after-summer-2027/</guid>
+      <pubDate>Sat, 12 Dec 2026 02:15:18 +0700</pubDate>
+      <description>&lt;p&gt;รายงานจากแหล่งข่าวระบุว่าโหมดมัลติเพลเยอร์ของเกม GTA 6 อาจต้องรอนานกว่าที่คาดการณ์ไว้ โดยมีความเป็นไปได้สูงว่าจะไม่ทันปล่อยออกมาในช่วง 6 เดือนแรกหลังเกมเวอร์ชันเนื้อเรื่องเดี่ยววางจำหน่ายในเดือนพฤศจิกายน 2026 ทาง Rockstar ยังไม่มีการประกาศกำหนดการอย่างเป็นทางการเนื่องจากต้องการเน้นความสมบูรณ์ของโหมดเนื้อเรื่องในรัฐ Leonida ก่อน และความสำเร็จต่อเนื่องของ GTA Online ก็ทำให้ทางค่ายไม่มีความจำเป็นต้องเร่งรีบปล่อยโหมดใหม่ออกมา&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2023/12/GTA-6-300x169.webp?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2023/12/GTA-6-300x169.webp?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] OnePlus เผยดีไซน์ Turbo 7 และยืนยันชิปเซ็ตของรุ่น Turbo 7 Pro</title>
+      <link>https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/oneplus_turbo_7_design_revealed_turbo_7_pro_chipset_confirmed-news-75874.php</guid>
+      <pubDate>Sat, 12 Dec 2026 02:11:02 +0700</pubDate>
+      <description>&lt;p&gt;OnePlus เผยโฉมดีไซน์ตัวเครื่องสีดำและขอบแบนของสมาร์ทโฟนรุ่นมาตรฐาน OnePlus Turbo 7 พร้อมเปิดให้จองล่วงหน้าในประเทศจีนแล้ว ข้อมูลหลุดระบุว่ารุ่นนี้อาจมา1พร้อมแบตเตอรี่ความจุ 10,000mAh และชิปเซ็ต MediaTek Dimensity 7500 ส่วนรุ่น Pro ยืนยันว่าจะใช้ชิปเซ็ต Snapdragon 8 Gen 5 และมาพร้อมหน้าจออัตรารีเฟรช 185Hz โดยซีรีส์นี้มีกำหนดเปิดตัวอย่างเป็นทางการในสัปดาห์หน้า&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-turbo-7-design/-184x111/gsmarena_00.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/26/12/oneplus-turbo-7-design/-184x111/gsmarena_00.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] Apple เผยเหตุผลที่ฟีเจอร์ Custom EQ ใน AirPods เน้นความเรียบง่าย</title>
+      <link>https://www.engadget.com/2343836/apple-airpods-custom-eq-development/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2343836/apple-airpods-custom-eq-development/</guid>
+      <pubDate>Sat, 12 Dec 2026 02:10:26 +0700</pubDate>
+      <description>&lt;p&gt;วิศวกรและผู้จัดการผลิตภัณฑ์ของ Apple ออกมาอธิบายเบื้องหลังการพัฒนาฟีเจอร์ Custom EQ บน iOS 27 สำหรับ AirPods ว่าเน้นความเรียบง่ายด้วยการปรับแต่งเสียงย่านแหลม กลาง และทุ้มได้ เนื่องจากระบบอัตโนมัติเดิมอย่าง Adaptive EQ และ Adaptive Audio ได้จัดการเรื่องความพอดีของช่องหูและการชดเชยการได้ยินมาให้ก่อนแล้ว ฟีเจอร์ปรับแต่งเสียงด้วยตนเองนี้จึงถูกมองว่าเป็นขั้นตอนสุดท้ายสำหรับผู้ใช้ที่ต้องการปรับโทนเสียงตามความชอบส่วนตัวเพิ่มเติมหลังจากระบบจัดการพื้นฐานให้เสร็จเรียบร้อย&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/the-airpods-custom-eq-is-simple-apple-says-thats-exactly-what-users-wanted/l-intro-1797016025.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/the-airpods-custom-eq-is-simple-apple-says-thats-exactly-what-users-wanted/l-intro-1797016025.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] WhatsApp เตรียมบังคับใช้กฎระเบียบผูกซิมการ์ดใหม่ในอินเดีย</title>
+      <link>https://www.androidauthority.com/whatsapp-sim-binding-3745690/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/whatsapp-sim-binding-3745690/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:46:20 +0700</pubDate>
+      <description>&lt;p&gt;WhatsApp เวอร์ชันเบต้า 2.27.1.5 เริ่มเตรียมรองรับมาตรการผูกซิมการ์ดของรัฐบาลอินเดีย ซึ่งกำหนดให้แอปพลิเคชันรับส่งข้อความต้องทำงานร่วมกับซิมการ์ดที่ใช้งานอยู่จริงเท่านั้นเพื่อป้องกันปัญหาการฉ้อโกง หากผู้ใช้งานไม่อนุญาตสิทธิ์ดังกล่าวจะทำให้ไม่สามารถใช้งานแอปบนอุปกรณ์นั้นได้ แม้รัฐบาลอินเดียจะปรับเปลี่ยนแผนการบังคับใช้ให้มีความยืดหยุ่นขึ้นสำหรับบัญชีเดิม แต่กฎนี้จะมีผลบังคับใช้ทันทีกับบัญชีที่สมัครใช้งานใหม่&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2023/05/WhatsApp-logo-on-smartphone-next-to-other-devices-Stock-photo-4.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2023/05/WhatsApp-logo-on-smartphone-next-to-other-devices-Stock-photo-4.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] Netflix คว้าสิทธิ์ถ่ายทอดสดฟุตบอลโลก 2030 และ 2034 ในสหรัฐฯ</title>
+      <link>https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2343776/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:42:21 +0700</pubDate>
+      <description>&lt;p&gt;Netflix ชนะการประมูลคว้าลิขสิทธิ์การถ่ายทอดสดการแข่งขันฟุตบอลโลกชายในปี 2030 และ 2034 ในสหรัฐอเมริกา โดยทุ่มเงินสูงถึง 3,500 ถึง 4,000 ล้านดอลลาร์เพื่อเอาชนะคู่แข่งอย่าง Fox Sports และ Amazon การถ่ายทอดสดครั้งนี้นับเป็นก้าวสำคัญครั้งใหญ่ของแพลตฟอร์มในการเข้าสู่ตลาดกีฬาสด คาดว่าการแข่งขันทั้งหมดจะรับชมได้ผ่านทุกแพ็กเกจสมาชิก แต่ยังไม่มีการยืนยันอย่างเป็นทางการจากทาง Netflix การเปลี่ยนแปลงนี้ทำให้ Fox Sports ออกมาแสดงความกังวลว่าทัวร์นาเมนต์ระดับโลกจะถูกจำกัดอยู่หลังกำแพง paywall ของระบบสมาชิก&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/l-intro-1797014504.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/netflix-will-stream-the-next-two-fifa-world-cups-in-the-us/l-intro-1797014504.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] ช่องโหว่ระบบตรวจคนเข้าเมืองทำข้อมูลเดินทางคนดังรั่วไหล</title>
+      <link>https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:25:15 +0700</pubDate>
+      <description>&lt;p&gt;นักวิจัยด้านความปลอดภัยเปิดเผยว่าพบช่องโหว่รุนแรงในระบบควบคุมพรมแดนและวีซ่าของ 6 ประเทศ ได้แก่ ไนจีเรีย เอธิโอเปีย ฟิจิ ศรีลังกา แซมเบีย และกานา ช่องโหว่ดังกล่าวทำให้ข้อมูลหนังสือเดินทางและใบสมัครวีซ่าของบุคคลสำคัญระดับโลก บุคคลในราชวงศ์ และผู้บริหารเทคโนโลยีหลายล้านคนรั่วไหล รวมถึงบุคคลอย่าง Bill Gates, Sam Altman และเจ้าชายแฮร์รี นักวิจัยระบุว่าเขาสามารถเข้าถึงระบบเพื่ออนุมัติหรือปฏิเสธวีซ่าและดูข้อมูลการเดินทางแบบเรียลไทม์ได้ หน่วยงานที่เกี่ยวข้องของประเทศเหล่านั้นกำลังเร่งตรวจสอบและยืนยันว่าได้แก้ไขช่องโหว่ความปลอดภัยทั้งหมดแล้ว&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[9to5Google] Google ยืนยันปล่อย Android Auto ดีไซน์ใหม่ในเวอร์ชันเบต้า</title>
+      <link>https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/</link>
+      <guid isPermaLink="false">https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Google ยืนยันการปล่อยอัปเดต Android Auto ดีไซน์ใหม่ในรูปแบบเบต้าหลังจากที่ผู้ใช้เริ่มทยอยเห็นการเปลี่ยนแปลง โดยทางบริษัทได้ให้รายละเอียดเพิ่มเติมเกี่ยวกับอัปเดตจำเป็นที่ต้องใช้งานร่วมกัน แต่ยังไม่มีการเปิดเผยรายละเอียดเกี่ยวกับวิดเจ็ตในขณะนี้ ผู้ใช้จำเป็นต้องตรวจสอบและอัปเดตซอฟต์แวร์ตามที่กำหนดเพื่อให้สามารถใช้งานหน้าตาอินเทอร์เฟซใหม่ได้อย่างสมบูรณ์&lt;/p&gt;&lt;p&gt;ที่มา: 9to5Google&lt;/p&gt;</description>
+      <enclosure url="https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-auto-redesign-beta-release.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/png" length="0" />
+      <media:content url="https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-auto-redesign-beta-release.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] เบื้องหลังกลยุทธ์ธุรกิจและพันธมิตรที่ทำให้ Xiaomi ผลิตสินค้าได้หลากหลาย</title>
+      <link>https://www.engadget.com/2342113/how-xiaomi-can-make-different-products-phones-cars-cookers/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2342113/how-xiaomi-can-make-different-products-phones-cars-cookers/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:45:00 +0700</pubDate>
+      <description>&lt;p&gt;Xiaomi ขยายสายผลิตภัณฑ์จากสมาร์ทโฟนไปสู่รถยนต์ไฟฟ้า เครื่องใช้ไฟฟ้า และอุปกรณ์อัจฉริยะมากมายโดยไม่ต้องสร้างโรงงานเองสำหรับทุกชิ้น บริษัทอาศัยการลงทุนในบริษัทคู่ค้าผู้เชี่ยวชาญ การใช้โรงงานผลิตตามสัญญา และเครือข่ายห่วงโซ่อุปทานขนาดใหญ่ในจีน ในขณะเดียวกันก็มีโรงงานผลิตสมาร์ทโฟนและรถยนต์ไฟฟ้าของตนเองในปักกิ่งและอู่ฮั่น กลยุทธ์นี้ทำให้ Xiaomi สามารถทำราคาแข่งขันได้ พร้อมกับนโยบายควบคุมอัตรากำไรสุทธิรวมประจำปีของธุรกิจฮาร์ดแวร์ให้อยู่ที่หรือต่ำกว่า 5 เปอร์เซ็นต์&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/phones-cars-cookers-and-more-how-xiaomi-can-make-so-many-different-products/l-intro-1796855082.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/phones-cars-cookers-and-more-how-xiaomi-can-make-so-many-different-products/l-intro-1796855082.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] Apple ปล่อยโฆษณา iPhone Duo พร้อมส่งมอบสินค้าทันช่วงวันหยุด</title>
+      <link>https://www.gsmarena.com/new_iphone_duo_ad_arrives_as_the_foldable_gets_easier_to_buy_before_the_holidays-news-75865.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/new_iphone_duo_ad_arrives_as_the_foldable_gets_easier_to_buy_before_the_holidays-news-75865.php</guid>
+      <pubDate>Sat, 12 Dec 2026 00:41:02 +0700</pubDate>
+      <description>&lt;p&gt;Apple ปล่อยโฆษณาตัวใหม่สำหรับ iPhone Duo สมาร์ทโฟนจอพับรุ่นแรกของค่าย หลังจากเผชิญปัญหาของขาดตลาดมาตั้งแต่ช่วงเปิดพรีออเดอร์ในเดือนตุลาคม ตอนนี้สถานการณ์การจัดส่งสินค้าดีขึ้นมากโดยลูกค้าที่สั่งซื้อล่วงหน้าจะได้รับสินค้าทันก่อนช่วงวันหยุดยาวนี้ เว็บไซต์ออนไลน์ของ Apple ในสหรัฐฯ ระบุวันที่จัดส่งเป็นวันที่ 22 ธันวาคม และยังมีบริการให้มารับสินค้าที่หน้าร้าน Apple Store เกือบทุกสาขาในสหรัฐฯ อีกด้วย โฆษณาชุดใหม่นี้เน้นจุดเด่นเรื่องหน้าจอภายในที่ใหญ่กว่า iPhone 18 Pro Max ถึง 50 เปอร์เซ็นต์ และความสามารถในการใช้งานแอปพร้อมกันสองจอ&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-duo-new-ad/-184x111/gsmarena_000.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/26/12/apple-iphone-duo-new-ad/-184x111/gsmarena_000.jpg" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

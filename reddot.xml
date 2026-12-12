@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Red Dot Design Award ภาษาไทย</title>
+    <link>https://www.red-dot.org/magazine</link>
+    <description>สรุปข่าวรางวัลออกแบบ Red Dot ผลงานที่ได้รางวัล และบทสัมภาษณ์นักออกแบบ เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Fri, 11 Dec 2026 19:53:23 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/reddot.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Red Dot] หนังสือประวัติศาสตร์ศิลปะการแสดง Kunqu ดีไซน์สุดล้ำ</title>
+      <link>https://www.red-dot.org/magazine/the-biography-of-hua-wenyi-translating-the-art-of-performance-into-book-design</link>
+      <guid isPermaLink="false">https://www.red-dot.org/magazine/the-biography-of-hua-wenyi-translating-the-art-of-performance-into-book-design</guid>
+      <pubDate>Fri, 04 Dec 2026 21:16:23 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้พูดถึงผลงานออกแบบหนังสือชีวประวัติ The Biography of Hua Wenyi ของศิลปิน Kunqu ศิลปะการแสดงดั้งเดิมของจีน โดยดีไซน์เนอร์ Zewen Wang และ Tiantian Huang จาก Ningbo University ได้รับรางวัล Red Dot: Grand Prix ในสาขา Red Dot Award: Brands &amp;amp; Communication Design 2026 ตัวเล่มถูกแบ่งออกเป็น 11 เล่มย่อยที่ร้อยเรียงกันด้วยโครงสร้างตัวพิมพ์และม่านโรงละคร จำลองจังหวะการเปลี่ยนฉากและการแสดง พร้อมเลือกใช้สัมผัสของกระดาษและรูปแบบที่แตกต่างกันในแต่ละเล่มเพื่อกระตุ้นการมีส่วนร่วมผ่านการสัมผัส เปิดโอกาสให้ผู้อ่านได้สำรวจเรื่องราวในมุมมองที่หลากหลาย&lt;/p&gt;&lt;p&gt;ที่มา: Red Dot&lt;/p&gt;</description>
+      <enclosure url="https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261203_The_Biography_of_Hua_Wenyi/Header3.png" type="image/png" length="0" />
+      <media:content url="https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261203_The_Biography_of_Hua_Wenyi/Header3.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Red Dot] อัตลักษณ์แบรนด์ทัวร์เดินป่าโครเอเชีย RUTA</title>
+      <link>https://www.red-dot.org/magazine/ruta-on-foot-tours</link>
+      <guid isPermaLink="false">https://www.red-dot.org/magazine/ruta-on-foot-tours</guid>
+      <pubDate>Fri, 04 Dec 2026 20:30:17 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้เล่าถึงการพัฒนาอัตลักษณ์แบรนด์และระบบภาพสำหรับ RUTA ผู้ให้บริการทัวร์เดินป่าในโครเอเชีย โดยเอเจนซี่ Fabula ซึ่งได้รับรางวัล Red Dot: Grand Prix ในสาขา Red Dot Award: Brands &amp;amp; Communication Design 2026 ผลงานเน้นแนวคิดการเดินทางแบบช้าๆ และการเชื่อมโยงกับธรรมชาติผ่านโลโก้รูปตัวอักษร R ที่ปรับเปลี่ยนได้ มาสคอตเคลื่อนไหวได้ และสัญลักษณ์พืช 3 ชนิดที่สื่อถึงระดับความยากง่ายของการเดินป่า ทีมงานยังได้ออกแบบโทนสี ตัวอักษร สโลแกน และสินค้าที่ระลึกเพื่อสร้างประสบการณ์การท่องเที่ยวที่สอดคล้องไปในทิศทางเดียวกัน&lt;/p&gt;&lt;p&gt;ที่มา: Red Dot&lt;/p&gt;</description>
+      <enclosure url="https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261204_Unterwegs_mit_RUTA/Header_RUTA.png" type="image/png" length="0" />
+      <media:content url="https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261204_Unterwegs_mit_RUTA/Header_RUTA.png" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

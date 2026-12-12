@@ -1,0 +1,45 @@
+{
+ "version": 1,
+ "updated": "2026-12-12T09:07:57+07:00",
+ "stories": [
+  [
+   "https://arxiv.org/abs/2509.24372",
+   "https://arxiv.org/abs/2509.24372"
+  ],
+  [
+   "https://www.androidauthority.com/gpt-6-3-astra-3745840/",
+   "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+   "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+   "https://openai.com/index/introducing-gpt-6-3-astra/"
+  ],
+  [
+   "https://portablemarkdown.com",
+   "https://portablemarkdown.com"
+  ],
+  [
+   "https://www.androidauthority.com/android-auto-redesign-highlights-detailed-3745790/",
+   "https://9to5google.com/2026/12/11/android-auto-redesign-beta-updates-widgets/"
+  ],
+  [
+   "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+   "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/"
+  ],
+  [
+   "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+   "https://jank-lang.org/blog/2026-12-11-clojurenative/"
+  ],
+  [
+   "https://3dprint.com/338473/nexusam-raises-4-6-million-for-qa/",
+   "https://3dprintingindustry.com/news/nexus-additive-raises-4-6m-for-ai-defect-detection-in-metal-3d-printing-290284/"
+  ],
+  [
+   "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+   "https://www.reddit.com/r/technology/comments/1yi3qs0/big_walk_designer_tells_gamers_to_boycott_xbox/"
+  ],
+  [
+   "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+   "https://simonwillison.net/2026/Dec/10/sqlite-utils/"
+  ]
+ ]
+}

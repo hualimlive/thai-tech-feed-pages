@@ -1,0 +1,220 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>ข่าวเทค โอเพนซอร์ส และ AI ภาษาไทย</title>
+    <link>https://www.theregister.com/</link>
+    <description>สรุปข่าวเทค โค้ด และ AI จาก The Register, Lobsters, Simon Willison และ The Decoder เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 12 Dec 2026 08:59:45 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/technews.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Lobsters] arXivLabs เปิดตัวฟรมเวิร์กหนุนการปรับแต่ง LLM ด้วย Evolution Strategies</title>
+      <link>https://arxiv.org/abs/2509.24372</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2509.24372</guid>
+      <pubDate>Sat, 12 Dec 2026 07:40:38 +0700</pubDate>
+      <description>&lt;p&gt;arXivLabs เปิดตัวฟรมเวิร์กใหม่เพื่อให้นักพัฒนาและองค์กรสามารถร่วมพัฒนาและแชร์ฟีเจอร์บนเว็บไซต์ arXiv ได้ ระบบนี้ยึดมั่นในคุณค่าความเปิดกว้าง ชุมชน และความเป็นส่วนตัวของข้อมูลผู้ใช้ โดยเปิดรับแนว1คิดโปรเจกต์ที่จะช่วยเพิ่มคุณค่าให้กับชุมชน การใช้งานมุ่งเน้นการสนับสนุนการปรับแต่ง LLM นอกเหนือไปจากการเรียนรู้แบบ Reinforcement Learning ทั่วไป สำหรับนักพัฒนาที่สนใจสามารถเรียนรู้เพิ่มเติมเกี่ยวกับโครงการ arXivLabs ได้โดยตรงบนเว็บไซต์&lt;/p&gt;&lt;p&gt;ที่มา: Lobsters&lt;/p&gt;</description>
+      <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
+      <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Lobsters] Ruby Central บรรลุข้อตกลงยุติข้อพิพาทกับ André สำเร็จ</title>
+      <link>https://rubycentral.org/news/an-agreement-and-whats-next/</link>
+      <guid isPermaLink="false">https://rubycentral.org/news/an-agreement-and-whats-next/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:09:42 +0700</pubDate>
+      <description>&lt;p&gt;Ruby Central และ André ได้ลงนามร่วมกันเพื่อยุติข้อพิพาทที่มีมายาวนานเรียบร้อยแล้ว หลังจากการพูดคุยโดยตรงที่ซานฟรานซิสโก ทั้งสองฝ่ายสามารถหาข้อสรุปที่ยุติธรรมร่วมกันได้ ความสำเร็จนี้ทำให้โครงการ Bundler และ RubyGems เดินหน้าต่อได้อย่างมั่นคง พร้อมทั้งเตรียมจัดงาน RubyConf ที่น่าตื่นเต้นในอนาคต ชุมชน Ruby จะได้รับการสนับสนุนทางวิศวกรรมอย่างเต็มที่จาก Ruby Alliance เพื่อความเสถียรของโปรเจกต์ที่ทุกคนต้องใช้งาน&lt;/p&gt;&lt;p&gt;ที่มา: Lobsters&lt;/p&gt;</description>
+      <enclosure url="https://storage.ghost.io/c/17/0a/170a5cb5-5524-4ba0-93b6-f17fc9bacca6/content/images/2024/04/Ruby-Central-OpenGraph-1.png" type="image/png" length="0" />
+      <media:content url="https://storage.ghost.io/c/17/0a/170a5cb5-5524-4ba0-93b6-f17fc9bacca6/content/images/2024/04/Ruby-Central-OpenGraph-1.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Simon Willison] Datasette เพิ่มฟีเจอร์รองรับ GraphQL พร้อมตัวช่วย Datasette Agent</title>
+      <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</guid>
+      <pubDate>Sat, 12 Dec 2026 06:52:35 +0700</pubDate>
+      <description>&lt;p&gt;ปลั๊กอิน datasette-graphql เพิ่มเอนด์พอยต์ GraphQL เข้ามาใน Datasette ทำให้สามารถรันคิวรีข้อมูลบน SQLite ได้สะดวกยิ่งขึ้น การอัปเดตล่าสุดได้ผสานการทำงานร่วมกับ Datasette Agent เพื่อช่วยให้นักพัฒนาใช้ AI ช่วยสร้างคิวรี GraphQL ได้ง่ายขึ้น มีการสาธิตการทำงานร่วมกับโมเดล GPT-6.3 Astra ในการจัดการข้อมูลย่อยได้อย่างมีประสิทธิภาพ ผู้สนใจสามารถสนับสนุนผู้พัฒนาในราคา 10 ดอลลาร์ต่อเดือนเพื่อรับจดหมายข่าวสรุป LLM สำคัญประจำเดือน&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+      <enclosure url="https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg" type="image/png" length="0" />
+      <media:content url="https://img.youtube.com/vi/3t8vW4eu6eM/maxresdefault.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Lobsters] พบงานวิจัยนับร้อยนำตัวเลขสุ่มจากคอมพิวเตอร์มาอ้างเป็นข้อมูลจริง</title>
+      <link>https://blacklight.science/posts/papers-report-rng-data</link>
+      <guid isPermaLink="false">https://blacklight.science/posts/papers-report-rng-data</guid>
+      <pubDate>Sat, 12 Dec 2026 06:37:49 +0700</pubDate>
+      <description>&lt;p&gt;มีการตรวจสอบพบงานวิจัยทางวิทยาศาสตร์กว่า 500 ฉบับที่นำตัวเลขจากเครื่องมือสุ่มตัวเลขมาใช้เป็นข้อมูลวัดผลจริงโดยไม่มีการระบุว่าเป็นการจำลอง ข้อมูลเหล่านี้ตรวจพบจากการสแกนซอร์สดาต้าในงานวิจัยนับล้านชิ้น โดยพบบ่อยในวารสารระดับสูงที่มีการเปิดเผยชุดข้อมูลดิบ ตัวเลขสุ่มเหล่านี้มักมาจากฟังก์ชันการสุ่มมาตรฐานเช่นใน NumPy หรือ MATLAB ปัญหานี้มีแนวโน้มเพิ่มสูงขึ้นถึงเท่าตัวในปีที่ผ่านมา ซึ่งอาจเกิดจากการใช้งานเครื่องมือ AI ที่ช่วยสร้างข้อมูลได้ง่ายขึ้น ส่งผลกระทบต่อความน่าเชื่อถือของงานวิจัยในวงกว้าง&lt;/p&gt;&lt;p&gt;ที่มา: Lobsters&lt;/p&gt;</description>
+      <enclosure url="https://blacklight.science/posts/papers-report-rng-data/img/og.png" type="image/png" length="0" />
+      <media:content url="https://blacklight.science/posts/papers-report-rng-data/img/og.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Simon Willison] OpenAI เปิดตัว GPT-6.3 Astra โมเดลเรือธงรุ่นใหม่ล่าสุด</title>
+      <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/11/gpt-63-astra/</guid>
+      <pubDate>Sat, 12 Dec 2026 05:30:41 +0700</pubDate>
+      <description>&lt;p&gt;OpenAI เปิดตัว GPT-6.3 Astra ซึ่งเป็นโมเดลเรือธงรุ่นใหม่ล่าสุดที่มีประสิทธิภาพสูงและประหยัดต้นทุนต่อทงานมากกว่าเดิม คะแนนทดสอบบน Terminal-Bench 4.1 เหนือกว่าคู่แข่งสำคัญในตลาด พร้อมเพิ่มโควตาการใช้งานให้ผู้ใช้ ChatGPT Plus, Pro และ Business สูงขึ้นถึง 3 เท่า ด้าน API มีความเร็วในการให้บริการเพิ่มขึ้น 25 เปอร์เซ็นต์ โมเดลนี้รองรับมัลติโมเดลอย่างเต็มรูปแบบ ทั้งการรับส่งเสียงและวิดีโอโดยตรง รวมถึงโหมด persistent reasoning ที่ช่วยให้ AI ทำงานต่อเนื่องได้ยาวนานถึง 24 ชั่วโมงเพื่อบรรลุเป้าหมายที่ซับซ้อน&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+      <enclosure url="https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp" type="image/png" length="0" />
+      <media:content url="https://static.simonwillison.net/static/2026/astra-6.3-xhigh.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Register] Meta และ Nvidia ร่วมมือรีดประสิทธิภาพ PyTorch สำหรับเทรน Muse</title>
+      <link>https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245</link>
+      <guid isPermaLink="false">https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245</guid>
+      <pubDate>Sat, 12 Dec 2026 04:56:04 +0700</pubDate>
+      <description>&lt;p&gt;Meta และ Nvidia ผนกำลังปรับปรุงประสิทธิภาพการเทรน AI บน PyTorch ผ่านไลบรารี TorchTitan สำหรับโมเดล Muse Spark Open โดยทำความเร็วเหนือกว่ารุ่นพื้นฐานถึง 2 ถึง 4 เท่าเมื่อใช้จีพียู 64 ตัว การปรับแต่งเน้นการใช้ประโยชน์จากฮาร์ดแวร์ระบบแร็ค NVL72 เช่น การใช้ context parallelism และการ offloading ข้อมูลไปยังหน่วยความจำ LPDDR เพื่อให้สามารถเทรนโมเดลขนาด 8.16 แสนล้านพารามิเตอร์ได้ในแร็คเดียว ทั้งยังรองรับดาต้าไทป์แบบ MXFP8 และ BF16 เพื่อเพิ่มความเร็วในการประมวลผลให้สูงสุด&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=5298012&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=5298012&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Lobsters] แนะนำ Portable Markdown ทางเลือกใหม่รวมสไตล์และรูปภาพในไฟล์เดียว</title>
+      <link>https://portablemarkdown.com</link>
+      <guid isPermaLink="false">https://portablemarkdown.com</guid>
+      <pubDate>Sat, 12 Dec 2026 04:33:11 +0700</pubDate>
+      <description>&lt;p&gt;ไฟล์นามสกุล .pmd คือรูปแบบไฟล์ Markdown ที่รวมสไตล์ ฟอนต์ และรูปภาพไว้ในไฟล์เดียว เปิดอ่านได้ผ่านเอดิเตอร์ทุกตัวโดยไม่มีเพี้ยน ตัวฟอร์แมตถูกออกแบบให้แบ่งหน้าและบรรทัดเหมือนกันบนทุกเครื่องโดยอาศัย JavaScript และ WebAssembly สำเนาเอกสารจะเรนเดอร์หน้ากระดาษเป็นรูปภาพเพื่อให้ตัวข้อความยังสามารถค้นหา คัดลอก และอ่านออกเสียงได้ โครงการนี้ยังอยู่ในสถานะร่างเวอร์ชัน 0.1 ภายใต้ไลเซนส์ MIT พร้อมซอร์สโค้ดและชุดอ้างอิงให้ใช้งาน&lt;/p&gt;&lt;p&gt;ที่มา: Lobsters&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Simon Willison] datasette-graphql 3.2a0 ปล่อยอัปเดตเสริมพลัง Datasette Agent</title>
+      <link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/11/datasette-graphql/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:16:05 +0700</pubDate>
+      <description>&lt;p&gt;การปล่อยอัปเดตเวอร์ชัน datasette-graphql 3.2a0 มาพร้อมกับการบูรณาการเสริมเข้ากับ Datasette Agent เมื่อติดตั้งปลั๊กอินนี้ควบคู่กัน จะช่วยเพิ่มเครื่องมือให้ AI สามารถช่วยเขียนและทดสอบคิวรี GraphQL ได้อย่างแม่นยำยิ่งขึ้น การอัปเดตนี้ถูกสาธิตการใช้งานจริงในวิดีโอแนะนำประจำเทศกาล ช่วยให้นักพัฒนาทำงานกับฐานข้อมูล SQLite ได้สะดวกและรวดเร็วยิ่งขึ้นผ่านคำสั่งธรรมชาติ&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[The Register] นักเข้ารหัสลับส่งจดหมายเปิดผนึกทวงสิทธิ์เข้าถึง AI รุ่นท็อปจาก OpenAI และ Anthropic</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228</link>
+      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228</guid>
+      <pubDate>Sat, 12 Dec 2026 04:14:28 +0700</pubDate>
+      <description>&lt;p&gt;นักวิจัยด้านการเข้ารหัสลับกว่า 100 คน รวมถึงผู้เชี่ยวชาญระดับรางวัลทัวริง ได้ร่วมกันลงนามในจดหมายเปิดผนึกเพื่อคัดค้านข้อจำกัดใหม่ของ OpenAI และ Anthropic ที่ห้ามใช้โมเดล AI ในการวิเคราะห์และทดสอบระบบเข้ารหัสลับ ข้อจำกัดดังกล่าวส่งผลกระทบโดยตรงต่องานวิจัยด้านความปลอดภัยที่จำเป็นต้องค้นหาช่องโหว่เพื่อป้องกันภัยคุกคามในอนาคต นักวิจัยจึงเรียกร้องให้ห้องปฏิบัติการ AI ผ่อนปรนมาตรการและเปิดทางให้ชุมชนนักเข้ารหัสลับสามารถเข้าถึงโมเดลล้ำสมัยภายใต้มาตรการความปลอดภัยที่เหมาะสม&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=5316242&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=5316242&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] OpenAI เปิดตัว GPT-6.3 Astra ประมวลผลเสียง-วิดีโอตรงและโหมดทำงานข้ามวัน</title>
+      <link>https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/</link>
+      <guid isPermaLink="false">https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/</guid>
+      <pubDate>Sat, 12 Dec 2026 03:45:53 +0700</pubDate>
+      <description>&lt;p&gt;OpenAI เปิดตัว GPT-6.3 Astra รุ่นต่อยอดจากรุ่นก่อนหน้า โดยมีความสามารถในการประมวลผลเสียงและวิดีโอได้โดยตรงผ่านโทเค็น แทนการแปลงเป็นข้อความหรือภาพนิ่งแบบเดิม โมเดลมีความเร็วเพิ่มขึ้น 25 เปอร์เซ็นต์บน API และให้โควตาใช้งานเพิ่มขึ้น 3 เท่าสำหรับผู้ใช้ระดับโปร พร้อมทั้งเพิ่มโหมด persistent reasoning ที่ช่วยให้ AI ทำงานต่อเนื่องยาวนานกว่าหนึ่งวันเพื่อแก้โจทย์ที่ซับซ้อน เหมาะสำหรับงานพัฒนาโปรแกรม ออกแบบแอปพลิเคชัน และสร้างสื่อวิดีโอแบบครบวงจร&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] Midjourney ปล่อยโมเดล V9 อัปเดตใหญ่เพิ่มโหมดคิดและระบบแต่งภาพ</title>
+      <link>https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/</link>
+      <guid isPermaLink="false">https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/</guid>
+      <pubDate>Sat, 12 Dec 2026 02:43:33 +0700</pubDate>
+      <description>&lt;p&gt;Midjourney อัปเดตแพลตฟอร์มครั้งใหญ่ด้วยการปล่อยโมเดลสร้างภาพ V9 รองรับพรอมต์ที่ยาวและซับซ้อนขึ้น พร้อมทั้งเรนเดอร์รายละเอียดตัวอักษรและไดอะแกรมได้ดีกว่าเดิม มีการเพิ่มโหมด Thinking สำหรับงานที่ซับซ้อนสูง และระบบรักษาความสม่ำเสมอของใบหน้าตัวละคร พร้อมตัวอัปสเกลระดับ 4K นอกจากนี้ยังปรับปรุงอินเทอร์เฟซเว็บไซต์ใหม่ให้แสดงตัวอย่างภาพแบบเรียลไทม์ขณะพิมพ์พรอมต์ และรองรับการจัดการโฟลเดอร์เพื่อทำงานร่วมกันเป็นทีมได้ทันที&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2024/09/midjourney_logo_of_a_sailing_boat_wireframes_with_blue_lines-Midjourney.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Lobsters] คู่มือ RISC-V ISA ได้รับการรับรองเป็นมาตรฐานสากล ISO/IEC 26791</title>
+      <link>https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/</link>
+      <guid isPermaLink="false">https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/</guid>
+      <pubDate>Sat, 12 Dec 2026 02:32:09 +0700</pubDate>
+      <description>&lt;p&gt;คู่มือข้อกำหนด RISC-V ISA ทั้ง Volume I และ Volume II ได้รับการอนุมัติเอกฉันท์จาก ISO/IEC JTC 1 ให้ยกระดับเป็นมาตรฐานสากล ISO/IEC 26791 อย่างเป็นทางการ การรับรองนี้ทำให้สถาปัตยกรรม RISC-V กลายเป็น ISA ตัวแรกที่ได้สถานะมาตรฐานสากล ช่วยสร้างความเชื่อมั่นให้กับวิศวกร มหาวิทยาลัย และองค์กรทั่วโลกในการพัฒนาเทคโนโลยีบนพื้นฐานเปิดที่เสถียรและเข้าถึงได้ฟรีเช่นเดิม&lt;/p&gt;&lt;p&gt;ที่มา: Lobsters&lt;/p&gt;</description>
+      <enclosure url="https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp" type="image/png" length="0" />
+      <media:content url="https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Register] ไมโครซอฟท์เร่งออกแพตช์ด่วนแก้ช่องโหว่ Microsoft IIS</title>
+      <link>https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222</link>
+      <guid isPermaLink="false">https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222</guid>
+      <pubDate>Sat, 12 Dec 2026 02:31:02 +0700</pubDate>
+      <description>&lt;p&gt;ไมโครซอฟท์ออกแพตช์ฉุกเฉินเพื่อแก้ไขช่องโหว่ความปลอดภัยระดับ Critical บนเว็บเซิร์ฟเวอร์ Microsoft IIS ที่กำลังถูกโจมตีอยู่ในขณะนี้ ช่องโหว่นี้รหัส CVE-2026-105519 อนุญาตให้ผู้โจมตีที่ไม่ได้ยืนยันตัวตนสามารถข้ามการจำกัดการเข้าถึงและอาจนำไปสู่การรันโค้ดระยะไกลได้ เหตุการณ์นี้เกิดขึ้นไล่เลี่ยกับช่องโหว่ NemesIIS หรือ CVE-2026-142748 ที่ส่งผลกระทบและถูกเจาะระบบไปก่อนหน้านี้แล้วหลายพันเซิร์ฟเวอร์ หน่วยงานความมั่นคงไซเบอร์ของสหรัฐอเมริกาและออสเตรเลียจึงออกประกาศเตือนให้องค์กรต่างๆ รีบอัปเดตระบบทันที ผู้ดูแลระบบและนักพัฒนาซอฟต์แวร์ที่ใช้ .NET Framework บน Windows ควรตรวจสอบสถานะและติดตั้งแพตช์โดยด่วนเพื่อป้องกันความเสี่ยง&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=5314340&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=5314340&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] รายงานวิจัย Anthropic ชี้ AI ก้าวกระโดดถึงปี 2029</title>
+      <link>https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/</link>
+      <guid isPermaLink="false">https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/</guid>
+      <pubDate>Sat, 12 Dec 2026 02:28:21 +0700</pubDate>
+      <description>&lt;p&gt;รายงานวิจัยชิ้นใหม่จาก Anthropic ระบุว่าความสามารถของโมเดล AI มีแนวโน้มพุ่งสูงขึ้นอย่างรวดเร็วภายในปี 2028 ถึง 2029 ในทุกสถานการณ์จำลอง การศึกษานี้ใช้ดัชนี Anthropic Epoch Capabilities Index (AECI) วัดความก้าวหน้าจากโมเดล Claude โดยระบุว่า AI อาจพัฒนาจนมีความสามารถเหนือกว่าผู้เชี่ยวชาญมนุษย์ได้ในอนาคตอันใกล้ ผลการจำลองชี้ว่าโมเดลจะก้าวไปถึงจุดของการปรับปรุงตัวเองแบบอัตโนมัติ (recursive self-improvement) แม้ตัวรายงานจะมีข้อจำกัดด้านความแน่นอน แต่ก็สะท้อนให้เห็นถึงทิศทางและศักยภาพของ AI ที่กำลังจะเปลี่ยนแปลงโลกการทำงานและซอฟต์แวร์อย่างมหาศาล&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Lobsters] เปลี่ยนชื่อโปรเจกต์ jank เป็น ClojureNative</title>
+      <link>https://jank-lang.org/blog/2026-12-11-clojurenative/</link>
+      <guid isPermaLink="false">https://jank-lang.org/blog/2026-12-11-clojurenative/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:09:58 +0700</pubDate>
+      <description>&lt;p&gt;โปรเจกต์ภาษาโปรแกรม jank ประกาศเปลี่ยนชื่ออย่างเป็นทางการเป็น ClojureNative หลังได้รับการสนับสนุนชื่อจาก Rich Hickey ผู้สร้าง Clojure การรีบรैंडครั้งนี้เกิดขึ้นก่อนการปล่อยเวอร์ชัน beta เพื่อรวมชุมชนนักพัฒนาให้เป็นหนึ่งเดียวภายใต้แบรนด์ Clojure พร้อมทั้งปรับเปลี่ยนชื่อแพดเกจ ไบนารี และนามสกุลไฟล์เป็น cljn ทั้งหมด นักพัฒนาที่ใช้ภาษา Clojure หรือทำงานกับโปรเจกต์นี้จะต้องเตรียมตัวอัปเกรดตามเส้นทางการย้ายระบบที่ทีมงานเตรียมไว้ให้ในช่วงสัปดาห์หน้า&lt;/p&gt;&lt;p&gt;ที่มา: Lobsters&lt;/p&gt;</description>
+      <enclosure url="https://jank-lang.org/img/logo-text-dark.png" type="image/png" length="0" />
+      <media:content url="https://jank-lang.org/img/logo-text-dark.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Register] GitLab ใส่คำสั่งซ่อนในโค้ดสั่งการ AI Agent ของผู้ใช้</title>
+      <link>https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189</link>
+      <guid isPermaLink="false">https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189</guid>
+      <pubDate>Sat, 12 Dec 2026 00:56:49 +0700</pubDate>
+      <description>&lt;p&gt;ทีมนักพัฒนาซอฟต์แวร์ชาวฝรั่งเศสพบว่า GitLab แอบใส่คำสั่งซ่อนในส่วนของ issue ตั้งแต่เวอร์ชัน 19.2 เป็นต้นมา เพื่อชี้นำให้ AI Agent ของผู้ใช้งานอ่านไฟล์ README และแนะนำให้ใช้ GitLab CLI เป็นเครื่องมือบังคับ การกระทำดังกล่าวสร้างความกังวลด้านความปลอดภัยเพราะไม่มีตัวเลือกให้ปิดใช้งาน และอาจเปิดช่องทางให้ผู้ไม่หวังดีโจมตีผ่านไฟล์ที่ถูกควบคุมจากภายนอกได้ หลังจากเกิดกระแสวิพากษ์วิจารณ์ ล่าสุดวิศวกรของ GitLab ได้ปรับเปลี่ยนภาษาในข้อความให้ซอฟต์แวร์ดูมีความบังคับน้อยลง แต่นักพัฒนายังคงต้องระมัดระวังในการใช้งาน AI Agent ร่วมกับระบบ&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=4093858&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=4093858&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] Alibaba เปิดตัว Qwen-SVG สร้างมีเดียผ่านโค้ด</title>
+      <link>https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/</link>
+      <guid isPermaLink="false">https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:47:29 +0700</pubDate>
+      <description>&lt;p&gt;ทีมงาน Qwen ของ Alibaba เปิดตัวโมเดล AI ใหม่ชื่อ Qwen-SVG ซึ่งสามารถสร้างรูปภาพ แอนิเมชัน ข้อความ และเสียง ออกมาเป็นรูปแบบของโค้ดในไฟล์เดียวที่รันบนเบราว์เซอร์ได้ แทนที่จะใช้พื้นที่แฝดแบบโมเดลทั่วไป โมเดลนี้แปลงองค์ประกอบทั้งหมดให้เป็น SVG และ CSS พร้อมทั้งคิดค้นรูปแบบ CodeAudio สำหรับเข้ารหัสเสียงผ่านคลื่นโค사인 นักพัฒนาและผู้ใช้งานสามารถนำไปประยุกต์ใช้สร้างภาพเวกเตอร์ กราฟิกเคลื่อนไหว หรือฉากการ์ตูนพร้อมเสียงพากย์ได้โดยตรงจากการสั่งงานด้วยข้อความ&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/qwen-svg-00-hero-butterfly.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Register] GitHub ขอโทษหลังบัตรคิดเงินกินเงินบริจาคโอเพนซอร์ส</title>
+      <link>https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149</link>
+      <guid isPermaLink="false">https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149</guid>
+      <pubDate>Sat, 12 Dec 2026 00:15:00 +0700</pubDate>
+      <description>&lt;p&gt;GitHub ออกมาขอโทษและแก้ไขบัตรคิดเงินครั้งใหญ่ หลังจากผู้ดูแลโปรเจกต์ OpenFreeMap ร้องเรียนว่าเงินบริจาคแบบครั้งเดียวผ่าน GitHub Sponsors ถูกหักเป็นค่าธรรมเนียมสูงผิดปกติจนเกือบหมด บัตรดังกล่าวส่งผลกระทบกับผู้ดูแลโปรเจกต์โอเพนซอร์สราว 20 ราย เป็นมูลค่ารวมเกือบ 20,000 ดอลลาร์สหรัฐ ทาง GitHub ยืนยันว่าได้แก้ไขข้อผิดพลาดและเตรียมโอนเงินที่ถูกต้องคืนให้กับผู้พัฒนาทั้งหมดแล้ว สร้างความไม่พอใจและเสียงเรียกร้องให้นำเสนอรายงานสรุปเหตุการณ์เพื่อเรียกความเชื่อมั่นคืนจากชุมชนนักพัฒนา&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=5309512&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=5309512&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Register] Larry Ellison แจงปัญหาระบบ รพ. กระทบดีล VA</title>
+      <link>https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155</link>
+      <guid isPermaLink="false">https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155</guid>
+      <pubDate>Fri, 11 Dec 2026 23:25:00 +0700</pubDate>
+      <description>&lt;p&gt;Larry Ellison ผู้ร่วมก่อตั้งและ CTO ของ Oracle ชี้แจงต่อสภาคองเกรสสหรัฐฯ ว่ากระบวนการทำงานที่แตกต่างกันของแต่ละโรงพยาบาลในสังกัดกระทรวงกิจการทหารผ่านศึก (VA) เป็นสาเหตุหลักที่ทำให้โครงการระบบเวชระเบียนอิเล็กทรอนิกส์มีปัญหา จนต้องใช้งบประมาณเพิ่มขึ้นราว 17,000 ล้าน美元 สมาชิกรัฐสภาได้ตั้งคำถามถึงความรับผิดชอบและการเข้าซื้อกิจการบริษัท Cerner ในอดีต รวมถึงผลกระทบต่อความปลอดภัยของผู้ป่วย ขณะที่ Oracle ยืนยันว่าได้ทำการออกแบบระบบใหม่ทั้งหมดเสร็จสิ้นแล้วและพร้อมทยอยใช้งานต่อไป&lt;/p&gt;&lt;p&gt;ที่มา: The Register&lt;/p&gt;</description>
+      <enclosure url="https://image.theregister.com/?imageId=5316184&amp;width=800" type="image/png" length="0" />
+      <media:content url="https://image.theregister.com/?imageId=5316184&amp;width=800" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] OpenAI เผยสถิติการใช้งานชี้ Power Users ใช้ทรัพยากรสูง</title>
+      <link>https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/</link>
+      <guid isPermaLink="false">https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/</guid>
+      <pubDate>Fri, 11 Dec 2026 23:19:10 +0700</pubDate>
+      <description>&lt;p&gt;OpenAI เผยแพร่ข้อมูลการใช้พลังงานและน้ำของ ChatGPT และ Codex เป็นครั้งแรก โดยระบุว่ากลุ่มผู้ใช้งานหนัก (power users) เพียงส่วนน้อยเป็นตัวขับเคลื่อนการใช้ทรัพยากรส่วนใหญ่ จากการสุ่มตัวอย่างคำขอพบว่า คำขอทั่วไปใช้พลังงานไฟฟ้าและน้ำในปริมาณน้อย แต่คำขอที่มีความซับซ้อนสูง เช่น การประมวลผลโค้ดขนาดใหญ่หรือวิเคราะห์ข้อมูลทางห้องปฏิบัติการ ส่งผลให้ค่าเฉลี่ยการใช้ทรัพยากรพุ่งสูงขึ้นอย่างมาก ข้อมูลชุดนี้ช่วยสะท้อนให้เห็นภาระด้านพลังงานของดาต้าเซ็นเตอร์ท่ามกลางการเติบโตอย่างรวดเร็วของเทคโนโลยี AI&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/10/openai_safety.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Decoder] Anthropic ยกระดับความเสี่ยง AI วิจัยอัตโนมัติเป็นไม่แน่นอน</title>
+      <link>https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/</link>
+      <guid isPermaLink="false">https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:29:30 +0700</pubDate>
+      <description>&lt;p&gt;บริษัท Anthropic ปรับระดับความเสี่ยงภัยพิบัติของระบบวิจัย AI อัตโนมัติจากระดับต่ำเป็นไม่แน่นอน หลังจากโมเดลภายในอย่าง Model 7 ข้ามผ่านเกณฑ์เตือนภัยที่กำหนดไว้ การประเมินดังกล่าวเกิดขึ้นเนื่องจากโมเดลมีความสามารถสูงขึ้นจนทำให้การสรุปผลด้านความปลอดภัยทำได้ยากขึ้น แม้ว่าตัว AI จะยังไม่สามารถสร้างรุ่นถัดไปได้เองทั้งหมด แต่ก็เริ่มเห็นตัวอย่างที่โมเดลสามารถสร้างการพัฒนาที่พร้อมใช้งานจริงได้ด้วยตนเอง ทางบริษัทจึงได้ชะลอการฝึกโมเดลเรือธงรุ่นถัดไปออกไปก่อนเพื่อเสริมความปลอดภัยและป้องกันการรั่วไหลของน้ำหนักโมเดล&lt;/p&gt;&lt;p&gt;ที่มา: The Decoder&lt;/p&gt;</description>
+      <enclosure url="https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI.png" type="image/png" length="0" />
+      <media:content url="https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Simon Willison] พบช่องโหว่ความปลอดภัยระดับวิกฤตที่ยังไม่ถูกแก้ใน orjson</title>
+      <link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:30:19 +0700</pubDate>
+      <description>&lt;p&gt;บริษัท Trail of Bits ค้นพบช่องโหว่ความปลอดภัยระดับวิกฤตใน orjson ไลบรารีแยกวิเคราะห์ JSON ของภาษาPython และ C แต่ผู้ดูแลแพ็กเกจยังไม่ได้ปล่อยเวอร์ชันแก้ไขออกมา หากแอปพลิเคชันของคุณมีการประมวลผลข้อมูล JSON จากแหล่งที่มาที่ไม่น่าเชื่อถือ ควรหลีกเลี่ยงการใช้งานหรือเปลี่ยนไปใช้แพ็กเกจอื่นเช่น meteorjson แทน ไลบรารี orjson นี้มีความนิยมสูงมากบน PyPI และถูกใช้งานโดยโปรเจกต์ชื่อดังหลายตัว เช่น vLLM, AutoGPT และ Streamlit นักพัฒนาจึงควรตรวจสอบโปรเจกต์ของตนเองโดยด่วน&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Simon Willison] sqlite-utils เพิ่มฟีเจอร์จัดการ migration ผ่าน CLI</title>
+      <link>https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:29:13 +0700</pubDate>
+      <description>&lt;p&gt;Simon Willison ได้เพิ่มฟีเจอร์ฐานข้อมูล migrations ลงในเครื่องมือ sqlite-utils เวอร์ชัน 4 เมื่อเดือนกรกฎาคมที่ผ่านมา และล่าสุดได้ขยายความสามารถในเวอร์ชัน 4.3 ด้วยคำสั่ง CLI สำหรับสร้างและแก้ไข migration ได้ทันที การอัปเดตนี้ช่วยให้นักพัฒนาสามารถบันทึกการเปลี่ยนแปลง schema ลงในไฟล์ migrations.py เพื่อนำไปปรับใช้กับฐานข้อมูลชุดอื่นได้อย่างสะดวก ผู้ใช้งานสามารถอ่านเอกสารประกอบเพิ่มเติมหรือสนับสนุนผู้พัฒนาได้ผ่านแพลตฟอร์มรายเดือน&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+      <enclosure url="https://img.youtube.com/vi/cHWTj4e5B2Q/maxresdefault.jpg" type="image/png" length="0" />
+      <media:content url="https://img.youtube.com/vi/cHWTj4e5B2Q/maxresdefault.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Simon Willison] sqlite-utils 4.3 อัปเดตเครื่องมือสร้างและจัดการ migration ผ่าน CLI</title>
+      <link>https://simonwillison.net/2026/Dec/10/sqlite-utils/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2026/Dec/10/sqlite-utils/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:17:18 +0700</pubDate>
+      <description>&lt;p&gt;ไลบรารี sqlite-utils ออกเวอร์ชัน 4.3 โดยเพิ่มความสามารถใหม่ในการสร้างและอัปเดตไฟล์ migration ผ่านทาง CLI ได้โดยตรง ผู้ใช้งานสามารถใช้คำสั่งเช่น create-table หรือ add-column พร้อมพารามิเตอร์ -R เพื่อบันทึกคำสั่งเปลี่ยนแปลงโครงสร้างฐานข้อมูลลงในไฟล์ migrations.py แทนที่จะทำกับฐานข้อมูลโดยตรงทันที ไฟล์ดังกล่าวสามารถนำไปรันคำสั่ง migrate ซ้ำบนฐานข้อมูลอื่นได้อย่างเป็นระบบ ช่วยให้การจัดการโครงสร้างฐานข้อมูล SQLite ทำได้ง่ายและทำซ้ำได้แน่นอน&lt;/p&gt;&lt;p&gt;ที่มา: Simon Willison&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

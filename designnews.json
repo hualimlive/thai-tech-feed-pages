@@ -1,0 +1,209 @@
+{
+ "version": 1,
+ "source": "designnews",
+ "title": "ข่าวงานออกแบบผลิตภัณฑ์ภาษาไทย",
+ "description": "สรุปข่าวงานออกแบบผลิตภัณฑ์และแกดเจ็ตจาก Yanko Design, Designboom และ Dezeen เป็นภาษาไทย",
+ "updated": "2026-12-12T09:07:34+07:00",
+ "groups": [
+  {
+   "id": "yanko",
+   "label": "Yanko Design"
+  },
+  {
+   "id": "designboom_tech",
+   "label": "Designboom"
+  },
+  {
+   "id": "designboom_design",
+   "label": "Designboom Design"
+  },
+  {
+   "id": "dezeen",
+   "label": "Dezeen"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.yankodesign.com/2026/12/11/tdm-neo-review-these-2-in-1-headphones-twist-into-a-wireless-speaker-but-the-bass-stole-the-show/?utm_source=rss&utm_medium=rss&utm_campaign=tdm-neo-review-these-2-in-1-headphones-twist-into-a-wireless-speaker-but-the-bass-stole-the-show",
+   "url": "https://www.yankodesign.com/2026/12/11/tdm-neo-review-these-2-in-1-headphones-twist-into-a-wireless-speaker-but-the-bass-stole-the-show/?utm_source=rss&utm_medium=rss&utm_campaign=tdm-neo-review-these-2-in-1-headphones-twist-into-a-wireless-speaker-but-the-bass-stole-the-show",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "หูฟัง 2-in-1 แปลงร่างเป็นลำโพง Bluetooth ได้จาก TDM Neo",
+   "summary": "หูฟัง TDM Neo แบบ On-ear จากแบรนด์ TDM เป็นหูฟัง 2-in-1 ที่สามารถบิดเปลี่ยนร่างเป็นลำโพงไร้สายได้ จุดเด่นคือยูนิตขับเสียงแยกอิสระพร้อมเสียงเบสที่ทรงพลัง และปรับ EQ ผ่านแอปพลิเคชันได้แยกกันระหว่างโหมดหูฟังกับลำโพง สินค้าดังกล่าวเป็นสินค้าจริงวางจำหน่ายแล้วในราคา 249 ดอลลาร์สหรัฐ ตัวหูฟังไม่มีระบบตัดเสียงรบกวน Active Noise Cancellation แต่ใช้วัสดุที่กระชับพอดีเพื่อช่วยกันเสียงภายนอก พร้อมเคสพกพาพิเศษที่ออกแบบมาให้เปิดเพลงฟังได้ขณะที่หูฟังยังอยู่ข้างใน",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/tdm-neo-2-in-1-headphones-speaker-review/tdm_neo_headphones_review_0.jpg",
+   "published": "2026-12-12T07:30:38+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
+   "url": "https://www.dezeen.com/2026/12/11/reefline-underwater-sculpture-habitats-miami-art-week-2026/",
+   "name": "Dezeen",
+   "badge": "Dezeen",
+   "group": "dezeen",
+   "headline": "สวนประติมากรรมใต้น้ำ Reefline ในไมอามีเริ่มมีสิ่งมีชีวิต",
+   "summary": "โครงการสวนประติมากรรมใต้น้ำ Reefline นำโดยศิลปิน Ximena Caminos และ Petroc Sesti ในเมืองไมอามี กำลังดำเนินงานติดตั้งประติมากรรมรูปหัวใจวาฬสีน้ำเงินยักษ์ที่ทำจากคอนกรีตที่เป็นมิตรต่อสิ่งแวดล้อมทางทะเล จุดเด่นคือโครงสร้างใต้น้ำเหล่านี้ออกแบบมาเพื่อให้เป็นที่อยู่อาศัยของปะการังและสัตว์ทะเลตามธรรมชาติ ซึ่งโครงการนี้เป็นโครงการจริงที่กำลังทยอยติดตั้งและใช้เวลาดำเนินงานต่อเนื่องหลายปี ผลงานก่อนหน้าแสดงให้เห็นว่ามวลชีวภาพและสัตว์ทะเลในบริเวณดังกล่าวเพิ่มขึ้นอย่างชัดเจน พร้อมทั้งมีการนำปะการังตัวอ่อนมาปลูกเสริมบนตัวประติมากรรมอย่างต่อเนื่อง",
+   "meta": "",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/reefline-miami-art-week-2026_dezeen_2364_sq-1-1024x1024.jpg",
+   "published": "2026-12-12T03:41:40+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/11/nacons-159-99-doomsday-controller-hides-drift-resistant-hall-effect-sticks-under-doctor-dooms-armor/?utm_source=rss&utm_medium=rss&utm_campaign=nacons-159-99-doomsday-controller-hides-drift-resistant-hall-effect-sticks-under-doctor-dooms-armor",
+   "url": "https://www.yankodesign.com/2026/12/11/nacons-159-99-doomsday-controller-hides-drift-resistant-hall-effect-sticks-under-doctor-dooms-armor/?utm_source=rss&utm_medium=rss&utm_campaign=nacons-159-99-doomsday-controller-hides-drift-resistant-hall-effect-sticks-under-doctor-dooms-armor",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "คอนโทรลเลอร์ Xbox ลาย Doctor Doom จาก NACON",
+   "summary": "คอนโทรลเลอร์ไร้สาย Revolution Pro X: Doomsday Edition จากแบรนด์ NACON เป็นจอยเกมพิเศษสำหรับ Xbox และ PC ที่ออกแบบตามตัวละคร Doctor Doom ดีเด่นด้วยลวดลายหน้ากากเหล็กและโทนสีเขียว พร้อมปุ่มกดหน้าจอยที่สะกดคำว่า DOOM สินค้าดังกล่าวเป็นสินค้าจริงวางจำหน่ายบน Amazon ในราคา 159.99 ดอลลาร์สหรัฐ เป็นสินค้าเอ็กซ์คลูซีฟในสหรัฐอเมริกา ฮาร์ดแวร์ภายในใช้ก้านอนาล็อกแบบ Hall Effect ที่ช่วยป้องกันปัญหา Stick Drift พร้อมสวิตช์ปรับแต่งระยะไกปืนและแท่นวางตั้งโชว์ลายภาพยนตร์",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/664431/nacon_doom_xbox_controller_1.jpg",
+   "published": "2026-12-12T03:20:11+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/11/this-pocket-sized-bluetooth-mouse-is-made-for-desks-that-barely-fit-a-laptop/?utm_source=rss&utm_medium=rss&utm_campaign=this-pocket-sized-bluetooth-mouse-is-made-for-desks-that-barely-fit-a-laptop",
+   "url": "https://www.yankodesign.com/2026/12/11/this-pocket-sized-bluetooth-mouse-is-made-for-desks-that-barely-fit-a-laptop/?utm_source=rss&utm_medium=rss&utm_campaign=this-pocket-sized-bluetooth-mouse-is-made-for-desks-that-barely-fit-a-laptop",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "เมาส์ Bluetooth ขนาดจิ๋วพกพาสะดวกจาก Nakabayashi",
+   "summary": "เมาส์ไร้สาย Bluetooth ขนาดจิ๋วจากแบรนด์ Nakabayashi ออกแบบมาสำหรับใช้งานบนโต๊ะทำงานขนาดเล็กที่ไม่มีพื้นที่พอสำหรับเมาส์ทั่วไป จุดเด่นคือรูปทรงกลมขนาดกะทัดรัด น้ำหนักเบาเพียง 1.06 ออนซ์ และใช้การควบคุมด้วยปลายนิ้วแทนการวางอุ้งมือ ปุ่มคลิกซ้ายขวามีเสียงเงียบเพื่อลดการรบกวนในพื้นที่สาธารณะ สินค้าชิ้นนี้วางจำหน่ายแล้ว เชื่อมต่อผ่าน Bluetooth ได้สูงสุด 3 อุปกรณ์ พร้อมแบตเตอรี่ชาร์จผ่านพอร์ต USB-C และเซ็นเซอร์ออปติคอลที่ปรับความเร็วตัวชี้ได้สามระดับ",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/this-pocket-sized-bluetooth-mouse-is-made-for-desks-that-barely-fit-a-laptop/nakabayashi-compact-bluetooth-mouse-06.jpg",
+   "published": "2026-12-12T01:20:36+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/11/a-camera-that-shoots-through-binoculars-without-a-phone/?utm_source=rss&utm_medium=rss&utm_campaign=a-camera-that-shoots-through-binoculars-without-a-phone",
+   "url": "https://www.yankodesign.com/2026/12/11/a-camera-that-shoots-through-binoculars-without-a-phone/?utm_source=rss&utm_medium=rss&utm_campaign=a-camera-that-shoots-through-binoculars-without-a-phone",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "กล้องดิจิทัล Nocs Provisions Portal ถ่ายผ่านกล้องส่องทางไกล",
+   "summary": "กล้องดิจิทัลคอมแพค Portal AFN7 จากแบรนด์ Nocs Provisions มาพร้อมกริปยางกันลื่นรอบตัวเครื่องและช่องมองภาพอิเล็กทรอนิกส์ จุดเด่นคือมีอุปกรณ์เสริมชิ้นพิเศษสำหรับประกบเข้ากับกล้องส่องทางไกลหรือโมโนคูลาร์ เพื่อให้ผู้ใช้งานสามารถถ่ายภาพสัตว์ป่าหรือวัตถุระยะไกลได้ทันทีโดยไม่ต้องใช้สมาร์ทโฟน สินค้าดังกล่าวเป็นสินค้าจริงที่มีวางจำหน่าย ความละเอียดภาพนิ่ง 16 เมกะพิกเซลและบันทึกวิดีโอ 4K พร้อมโครงสร้างกันละอองน้ำมาตรฐาน IP56 และไม่มีหน้าจอเล่นไฟล์ซ้ำเพื่อเน้นการใช้งานภาคสนาม",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/a-camera-that-shoots-through-binoculars-without-a-phone/portal-afn7-01.jpg",
+   "published": "2026-12-12T00:20:39+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/11/this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad/?utm_source=rss&utm_medium=rss&utm_campaign=this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad",
+   "url": "https://www.yankodesign.com/2026/12/11/this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad/?utm_source=rss&utm_medium=rss&utm_campaign=this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "จอยเกมมือถือแนวตั้ง PB Tails GameGo เพิ่มอนาล็อกสติ๊ก",
+   "summary": "คอนโทรลเลอร์เกมมือถือแนวตั้ง PB Tails GameGo ออกแบบมาสำหรับเสียบเข้ากับพอร์ต USB-C ของสมาร์ทโฟนเพื่อเล่นเกมย้อนยุค จุดเด่นคือการเพิ่มก้านอนาล็อกสติ๊กเข้ามาข้างใต้ปุ่ม D-pad แบบดั้งเดิม ทำให้ผู้เล่นควบคุมทิศทางได้หลากหลายขึ้นโดยไม่ต้องใช้นิ้วบังหน้าจอ สินค้าดังกล่าวเป็นอุปกรณ์เสริมจริงที่รองรับสมาร์ทโฟนและอีมูเลเตอร์ที่สนับสนุนการควบคุมภายนอก ตัวบอดี้ทำจากวัสดุกึ่งโปร่งใสพร้อมแผงอะลูมิเนียมอัลลอยเพื่อความสวยงาม",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/this-vertical-phone-controller-adds-an-analog-stick-without-ditching-the-d-pad/gamego-mobile-controller-02.jpg",
+   "published": "2026-12-11T23:20:35+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/technology/toyota-landrunner-electric-off-road-suv-concept-edu-klarmann/",
+   "url": "https://www.designboom.com/technology/toyota-landrunner-electric-off-road-suv-concept-edu-klarmann/",
+   "name": "Designboom",
+   "badge": "Designboom",
+   "group": "designboom_tech",
+   "headline": "คอนเซปต์รถยนต์ไฟฟ้าลุยป่า Toyota LandRunner ดีไซน์สุดล้ำ",
+   "summary": "Toyota LandRunner เป็นรถยนต์ไฟฟ้า SUV แนวคิดที่ออกแบบโดย Edu Klarmann โดยนำดีไซน์ความแข็งแกร่งของ Land Cruiser มาผสานเข้ากับความลู่ลมแบบรถยนต์ไฟฟ้า ตัวรถมีตัวถัง 3 เลเยอร์ แบ่งสีสันตามฟังก์ชันการใช้งานอย่างชัดเจน พร้อมติดตั้งอุปกรณ์ช่วยลุยป่า เช่น สายปัดกิ่งไม้และยางออฟโรด ปัจจุบันผลงานชิ้นนี้เป็นรถยนต์แนวคิดเท่านั้นและยังไม่มีการวางจำหน่าย",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/toyota-landrunner-electric-off-road-suv-concept-edu-klarmann-designboom-3-copy-500x400-22b08q85r504.jpg",
+   "published": "2026-12-11T18:43:55+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dezeen.com/2026/12/11/20x20-dezeen-weekly/",
+   "url": "https://www.dezeen.com/2026/12/11/20x20-dezeen-weekly/",
+   "name": "Dezeen",
+   "badge": "Dezeen",
+   "group": "dezeen",
+   "headline": "พอดแคสต์ Dezeen Weekly เจาะลึกอนาคตสถาปัตยกรรม 20 ปี",
+   "summary": "บทความจากนิตยสาร Dezeen นำเสนอพอดแคสต์ตอนพิเศษ Dezeen Weekly โดยมีทีมบรรณาธิการมาร่วมพูดคุยและสรุปประเด็นจากโปรเจกต์ 20x20 เนื้อหาพูดถึงสถาปนิกและนักออกแบบรุ่นใหม่ที่น่าจับตามองในอีก 20 ปีข้างหน้า รวมถึงทิศทางและแนวคิดที่กำลังเปลี่ยนแปลงไปในวงการออกแบบ ข้อมูลจากต้นทางไม่มีการระบุสินค้าหรือราคา เนื่องจากเป็นเนื้อหารายการพอดแคสต์",
+   "meta": "",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/dezeen-weekly-11-december-2026-sq-1024x1024.jpg",
+   "published": "2026-12-11T17:40:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/",
+   "url": "https://www.dezeen.com/2026/12/11/hella-jongerius-golf-buggies-guggenheim-abu-dhabi/",
+   "name": "Dezeen",
+   "badge": "Dezeen",
+   "group": "dezeen",
+   "headline": "Guggenheim Abu Dhabi ใช้รถกอล์ฟโซล่าร์เซลล์ถักทอพิเศษ",
+   "summary": "ยานพาหนะรับส่งผู้เยี่ยมชมที่พิพิธภัณฑ์ Guggenheim Abu Dhabi ออกแบบโดยดีไซเนอร์ชาวดัตช์ Hella Jongerius ผลงานชิ้นนี้มีชื่อว่า Orbit Loom เป็นการหุ้มตัวรถกอล์ฟด้วยสิ่งทอสีสันสดใสที่ผสานแผงโซล่าร์เซลล์เข้าไปในเนื้อผ้า เพื่อใช้พลังงานแสงอาทิตย์ในการขับเคลื่อน ข้อมูลจากบทความระบุว่าเป็นรถกอล์ฟใช้งานจริงในพื้นที่พิพิธภัณฑ์แต่ไม่มีการระบุราคา",
+   "meta": "",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/orbit-loom-guggenheim-abu-dhabi-hella-jongerius-sq-1024x1024.jpg",
+   "published": "2026-12-11T16:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/design/monopod-wooden-stool-four-legged-frame-one-point-ground-contact-standard-design-thodung/",
+   "url": "https://www.designboom.com/design/monopod-wooden-stool-four-legged-frame-one-point-ground-contact-standard-design-thodung/",
+   "name": "Designboom Design",
+   "badge": "Designboom Design",
+   "group": "designboom_design",
+   "headline": "Monopod สตูลไม้ดีไซน์ขาเดียวสุดมินิมอลจาก Standard Design",
+   "summary": "Monopod คือเก้าอี้สตูลไม้ที่ดีไซน์โดย Standard Design – Thodung โดยลดทอนโครงสร้างเก้าอี้ทั่วไปให้เหลือเพียงขาตั้งทรงดิ่งและเบาะนั่งแนวนอนชิ้นเดียว ตัวเบาะทำจากไม้แอชเนื้อแข็งมีผิวสัมผัสโค้งมนและน้ำหนักเบา สินค้านี้ถูกออกแบบมาให้เคลื่อนย้ายได้ง่ายและใช้งานได้หลากหลายสถานที่ แต่บทความไม่ได้ระบุราคาจำหน่าย",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/monopod-wooden-stool-standard-design-thodung-designboom-700-500x400-22b08q85r427.jpg",
+   "published": "2026-12-11T14:15:14+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+   "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+   "name": "Dezeen",
+   "badge": "Dezeen",
+   "group": "dezeen",
+   "headline": "นิทรรศการ V&A Biocolour จัดแสดงวัสดุธรรมชาติทดแทนสีเคมี",
+   "summary": "นิทรรศการ Biocolour ที่จัดขึ้นโดยพิพิธภัณฑ์ V&A ในกรุงลอนดอน เป็นการรวบรวมผลงานการออกแบบที่ใช้สีและวัสดุจากชีวภาพ เช่น สิ่งทอย้อมสีจากสาหร่ายสีแดง แผ่นกระเบื้องเชื้อราไมซีเลียม และหมึกพิมพ์จากแบคทีเรีย งานนี้จัดขึ้นเพื่อนำเสนอทางเลือกที่ยั่งยืนแทนสารเคมีอุตสาหกรรม โดยจะจัดแสดงตั้งแต่เดือนพฤศจิกายน 2026 ถึงพฤศจิกายน 2027",
+   "meta": "",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/VA_dezeen_2364_col_10-1024x1024.jpg",
+   "published": "2026-12-11T13:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/",
+   "url": "https://www.designboom.com/technology/maserati-tridente-concept-car-gull-wing-analog-cockpit-debut/",
+   "name": "Designboom",
+   "badge": "Designboom",
+   "group": "designboom_tech",
+   "headline": "รถคอนเซปต์ Maserati Tridente ประตูยกและดีไซน์ย้อนยุค",
+   "summary": "มาเซราติเปิดตัวรถยนต์คอนเซปต์ Tridente แบบสี่ที่นั่งเพื่อเฉลิมฉลองครบรอบหนึ่งศตวรรษ ตัวรถโดดเด่นด้วยประตูแบบปีกนกและสีภายนอกสีฟ้าสะท้อนแสง Blu Nettuno งานออกแบบภายในเน้นความคลาสสิกด้วยการควบคุมแบบอนาล็อกและใช้วัสดุหนังสีสนิม ขับเคลื่อนด้วยเครื่องยนต์เบนซิน V6 เทอร์โบคู่ความจุ 3.0 ลิตรพร้อมระบบขับเคลื่อนสี่ล้อ สินค้านี้เป็นรถต้นแบบยังไม่มีการวางจำหน่ายจริงและไม่มีการระบุราคา",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/maserati-tridente-concept-car-world-debut-designboom-700-500x400-22b08q85r053.jpg",
+   "published": "2026-12-11T04:35:43+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/design/salvaged-concrete-fragments-exposed-steel-mesh-functional-design-objects-off-raw-lithuania-reincarnation/",
+   "url": "https://www.designboom.com/design/salvaged-concrete-fragments-exposed-steel-mesh-functional-design-objects-off-raw-lithuania-reincarnation/",
+   "name": "Designboom Design",
+   "badge": "Designboom Design",
+   "group": "designboom_design",
+   "headline": "Reincarnation: งานดีไซน์เฟอร์นิเจอร์จากเศษคอนกรีตเก่าโดย OFF_RAW",
+   "summary": "Reincarnation เป็นผลงานการออกแบบโดยสตูดิโอ OFF_RAW จากประเทศลิทัวเนีย ซึ่งนำเศษคอนกรีตจากระเบียงตึกเก่าที่รื้อถอนมาดัดแปลงเป็นวัตถุใช้งานได้จริง จุดเด่นคือการสลับโครงสร้างโดยนำตะแกรงเหล็กเส้นที่ปกติอยู่ด้านในออกมาไว้ภายนอกเพื่อสร้างความโดดเด่นทางโครงสร้าง ผลงานชิ้นนี้เป็นแนวคิดงานศิลปะและดีไซน์จัดแสดงในนิทรรศการ ข้อมูลจากต้นทางไม่ได้ระบุราคาเนื่องจากไม่ใช่สินค้าสำหรับวางจำหน่ายทั่วไป",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/off-raw-lithuania-reincarnation-salvaged-concrete-balcony-fragments-objects-steel-exterior-designboom-700-500x400-22b08q85r499.jpg",
+   "published": "2026-12-10T14:15:42+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
+   "url": "https://www.dezeen.com/2026/12/10/sans-ai-font/",
+   "name": "Dezeen",
+   "badge": "Dezeen",
+   "group": "dezeen",
+   "headline": "Sans AI: ฟอนต์ตัวอักษรที่ออกแบบมาเพื่อป้องกัน AI อ่านขโมยข้อมูล",
+   "summary": "Sans AI เป็นฟอนต์ตัวอักษรที่พัฒนาโดยสตูดิโอ Public Letters ร่วมกับสถาบัน Royal Melbourne Institute of Technology เพื่อให้มนุษย์อ่านออกแต่เป็นขยะข้อมูลสำหรับปัญญาประดิษฐ์หรือ AI ฟอนต์นี้ใช้ขนาดกว้างเท่ากับฟอนต์ Courier และซ่อนรหัสลับไว้เบื้องหลังตัวอักษร โครงการนี้เปิดให้ใช้งานปลั๊กอินบน Google Chrome ฟรีเพื่อป้องกันการดูดข้อมูลไปฝึก LLMs แต่ยังคงมีข้อจำกัดเรื่องการเข้าถึงสำหรับผู้มีปัญหาทางสายตา",
+   "meta": "",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/sans-ai-font_dezeen_2364_col_2-1024x1024.jpg",
+   "published": "2026-12-10T13:00:00+07:00",
+   "translated": true
+  }
+ ]
+}

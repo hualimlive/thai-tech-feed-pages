@@ -1,0 +1,217 @@
+{
+ "version": 1,
+ "source": "game_mobile",
+ "title": "ข่าวเกมมือถือ (Android) ภาษาไทย",
+ "description": "สรุปข่าวเกมมือถือ เน้น Android จาก Pocket Gamer, MobileGamer.biz และเว็บข่าว Android เป็นภาษาไทย",
+ "updated": "2026-12-12T09:05:18+07:00",
+ "groups": [
+  {
+   "id": "pocketgamer",
+   "label": "Pocket Gamer"
+  },
+  {
+   "id": "mobilegamer",
+   "label": "MobileGamer.biz"
+  },
+  {
+   "id": "androidpolice",
+   "label": "Android Police"
+  },
+  {
+   "id": "androidauthority",
+   "label": "Android Authority"
+  },
+  {
+   "id": "androidcentral",
+   "label": "Android Central"
+  },
+  {
+   "id": "pockettactics",
+   "label": "Pocket Tactics"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.pocketgamer.com/the-wrapp/112/",
+   "url": "https://www.pocketgamer.com/the-wrapp/112/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "สรุปเกมมือถือและบทความน่าสนใจจากทีมงาน Pocket Gamer",
+   "summary": "บทความจาก Pocket Gamer รวบรวมเกมมือถือและเกมแพลตฟอร์มอื่นๆ ที่ทีมนำมาเล่นช่วงวันหยุดนี้ มีการพูดถึงเกมจำลองการขับรถอย่าง Highway Heroes และเกมแนวโร๊คไลค์ Manifesto Capitalism รวมถึงเกมสวมบทบาทต่างๆ ข้อมูลจากต้นทางเป็นบทความคุยสบายๆ ของทีมงานจึงไม่มีการระบุราคาหรือวันวางจำหน่ายที่แน่ชัด การนำเสนอเน้นการแชร์ประสบการณ์การเล่นเกมหลากหลายแนวที่น่าสนใจในช่วงปลายปี",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-36724-1797002646/wrapp-112.jpg",
+   "published": "2026-12-12T01:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/azur-promilia/weiwei-xiao-hailiang-yin/",
+   "url": "https://www.pocketgamer.com/azur-promilia/weiwei-xiao-hailiang-yin/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "เบื้องหลังการแปลภาษาอังกฤษของเกม Azur Promilia",
+   "summary": "บทสัมภาษณ์โปรดิวเซอร์ Weiwei Xiao และทีมงานจากเกม Azur Promilia พัฒนาโดยทีมงานต้นสังกัดจากเอเชีย โดยพูดถึงความท้าทายในการแปลเกมภาษาจีนให้เป็นภาษาอังกฤษเพื่อรองรับตลาดสากล แนวคิดหลักของเกมคือความเป็นเพื่อนและแฟนตาซีที่ผสมผสานการสำรวจ การสร้างบ้าน และการสะสมสิ่งมีชีวิตที่เรียกว่า Kibo เข้าด้วยกัน เกมเตรียมเปิดตัวเวอร์ชันภาษาอังกฤษเพื่อรองรับฐานแฟนคลับทั่วโลกที่รอคอยอยู่",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-37406-1797006013/azur-promilia-ios-android-1010x505-fight.jpg",
+   "published": "2026-12-12T00:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/pathogenic/ios-android-announcement/",
+   "url": "https://www.pocketgamer.com/pathogenic/ios-android-announcement/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Pathogenic เกมโร๊คไลค์สร้างโรคทำลายภูมิคุ้มกันเตรียมลงมือถือ",
+   "summary": "เกม Pathogenic แนวโร๊คไลค์พัฒนาโดย Slug Disco และ Aberrant Labs เตรียมปล่อยให้เล่นบน iOS และ Android โดยผู้เล่นต้องสวมบทบาทเป็นโรคเพื่อทำลายระบบภูมิคุ้มกันของโฮสต์ ตัวเกมมีการตัดระบบมัลติพลาเยอร์ออกเพื่อให้รันบนมือถือได้อย่างราบรื่น ผู้สนใจบน Android สามารถเข้าไปลงทะเบียนล่วงหน้าบน Google Play ได้แล้ว ส่วนวันวางจำหน่ายและราคาอย่างเป็นทางการยังไม่มีการประกาศในขณะนี้",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-38979-1797004056/pathogenic-ios-android-1010x505.jpg",
+   "published": "2026-12-11T22:52:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
+   "url": "https://mobilegamer.biz/nominate-your-work-heroes-in-our-2026-community-awards/",
+   "name": "MobileGamer.biz",
+   "badge": "MobileGamer.biz",
+   "group": "mobilegamer",
+   "headline": "โค้งสุดท้ายการลงคะแนนรางวัลประจำปีของ mobilegamer.biz ปิดวันศุกร์นี้",
+   "summary": "เว็บไซต์ mobilegamer.biz เปิดให้ผู้อ่านร่วมลงคะแนนเสียงในรางวัลประจำปีเพื่อเชิดชูบุคคลสำคัญในวงการเกมมือถือที่สร้างผลงานยอดเยี่ยมและขับเคลื่อนวงการให้ดีขึ้น ผู้ร่วมโหวตจะต้องกรอกอีเมลจริงเพื่อยืนยันสิทธิ์และส่งแบบฟอร์มภายในสิ้นวันที่ 11 December นี้ ประกาศรายชื่อผู้ชนะอย่างเป็นทางการในสัปดาห์ถัดไป หากพบปัญหาในการกรอกฟอร์มสามารถติดต่อทีมงานได้โดยตรงผ่านอีเมลที่ระบุไว้",
+   "meta": "",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/11/mobilegamerbiz-community-awards-2026.jpg?fit=1200%2C592&ssl=1",
+   "published": "2026-12-11T22:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/brawl-stars/secret-level-season-two/",
+   "url": "https://www.pocketgamer.com/brawl-stars/secret-level-season-two/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "ซีรีส์แอนิเมชัน Secret Level ซีซั่น 2 คอนเฟิร์มมีตอนของ Brawl Stars",
+   "summary": "แอมะซอนประกาศสร้างซีรีส์แอนิเมชัน Secret Level ซีซั่น 2 โดยจะมีตอนที่สร้างจากเกมมือถือชื่อดังอย่าง Brawl Stars ของผู้พัฒนา Supercell รวมอยู่ด้วย ซีรีส์ชุดนี้เป็นการนำโลกของวิดีโอเกมมาดัดแปลงเป็นแอนิเมชันตอนสั้น โดยซีซั่น 2 มีกำหนดฉายในช่วงฤดูร้อนปีหน้า ผู้สนใจสามารถรับชมซีซั่นแรกบนแพลตฟอร์มของ Amazon ได้แล้วระหว่างรอคอย",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/ra-108595-1797000247/secret-level-brawl-stars.jpg",
+   "published": "2026-12-11T21:47:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/where-winds-meet/the-game-awards-best-mobile-game/",
+   "url": "https://www.pocketgamer.com/where-winds-meet/the-game-awards-best-mobile-game/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Where Winds Meet คว้าชัยรางวัลเกมมือถือยอดเยี่ยมจาก The Game Awards",
+   "summary": "เกม Where Winds Meet พัฒนาโดย NetEase คว้าตำแหน่งรางวัลเกมมือถือยอดเยี่ยม (Best Mobile Game) จากเวที The Game Awards โดยเอาชนะเกมคู่แข่งร่วมเข้าชิงหลายタイトル พร้อมกันนี้ตัวเกมเตรียมปล่อยexpansionใหม่ในชื่อ Jiangnan ในวันที่ 25 ธันวาคมนี้ ตัวเกมเปิดให้ดาวน์โหลดเล่นฟรีแบบมีระบบซื้อขายภายในแอปพลิเคชันบน App Store และ Google Play แล้วในขณะนี้",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-37006-1795684408/where-winds-meet-open-world-key-art.jpg",
+   "published": "2026-12-11T21:14:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/lost-order/pre-orders/",
+   "url": "https://www.pocketgamer.com/lost-order/pre-orders/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "เปิดลงทะเบียนล่วงหน้า Lost Order เกม RPG แนวใหม่จาก Cygames",
+   "summary": "Lost Order เป็นเกมแนว cinematic RPG พัฒนาโดย Cygames และทีมงานเดิมจาก Final Fantasy XII มีกำหนดวางจำหน่ายในปี 2027 บนแพลตฟอร์มต่างๆ แม้หน้าร้านค้า Google Play และ App Store ยังไม่เปิด แต่ผู้เล่นสามารถเพิ่มเกมลงใน Wishlist บน Steam และลงทะเบียนล่วงหน้าได้แล้ว ระบบต่อสู้จะเป็นแนววางแผนผลัดตาเดินในบรรยากาศแฟนตาซีสตีมพังก์ เกมนี้มีความน่าสนใจสำหรับแฟนเกม RPG สไตล์คลาสสิกที่ชื่นชอบงานภาพและทีมสร้างระดับตำนาน",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-38432-1796987406/lost-order-ios-android-steam-announcement-cover.jpg",
+   "published": "2026-12-11T18:12:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://mobilegamer.biz/new-game-digest-lost-order-silver-palace-another-new-century-beta-dispatch-bugsnax-gothic-ii-more/",
+   "url": "https://mobilegamer.biz/new-game-digest-lost-order-silver-palace-another-new-century-beta-dispatch-bugsnax-gothic-ii-more/",
+   "name": "MobileGamer.biz",
+   "badge": "MobileGamer.biz",
+   "group": "mobilegamer",
+   "headline": "สรุปข่าวเกมมือถือใหม่เปิดตัวและอัปเดตประจำสัปดาห์",
+   "summary": "บทความนี้รวบรวมข่าวเกมมือถือใหม่ทั่วโลก โดยมีเกมเด่นอย่าง Lost Order แนว RPG จากทีมสร้าง Final Fantasy และ Silver Palace เกมแนว open-world detective ARPG ที่จะเปิดตัว 14 ธันวาคมนี้ นอกจากนี้ยังมีเกมพอร์ตอย่าง Gothic II บน iOS รวมถึงเกมอินดี้และเบต้าอีกหลายタイトル ข้อมูลจากต้นทางรวบรวมการเคลื่อนไหวสำคัญของวงการเกมมือถือในช่วงสัปดาห์นี้เพื่อให้ผู้เล่นติดตามความเคลื่อนไหวได้ทันที",
+   "meta": "",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/new-game-digest-1.jpg?fit=1200%2C553&ssl=1",
+   "published": "2026-12-11T18:11:20+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/silver-palace/pre-downloads/",
+   "url": "https://www.pocketgamer.com/silver-palace/pre-downloads/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Silver Palace เปิดให้ดาวน์โหลดล่วงหน้าแล้วก่อนเปิดตัวทางการ",
+   "summary": "เกม open-world ARPG ชื่อดัง Silver Palace เปิดให้ดาวน์โหลดล่วงหน้าแล้วบน iOS และ Android หลังกวาดยอดลงทะเบียนล่วงหน้าทะลุ 35 ล้านครั้งทั่วโลก ตัวเกมมีกำหนดเปิดให้บริการอย่างเป็นทางการในวันที่ 14 ธันวาคมนี้ พร้อมปล่อยตัวอย่างใหม่ในงาน TGA 2026 เผยระบบต่อสู้ที่สลับตัวละครได้แบบเรียลไทม์และอีเวนต์จำกัดเวลา ผู้เล่นที่สนใจสามารถดาวน์โหลดไฟล์ล่วงหน้ามารอเล่นได้ทันที",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-37478-1796985356/silver-palace-ios-android-pre-download-cover.jpg",
+   "published": "2026-12-11T17:38:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/news/oku-announcement/",
+   "url": "https://www.pocketgamer.com/news/oku-announcement/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Oku เกมผจญภัยแต่งไฮกุสุดผ่อนคลาย เตรียมเปิดให้บริการปี 2027",
+   "summary": "Oku เป็นเกมแนวผจญภัยเน้นบรรยากาศและงานภาพสวยงาม พัฒนาโดยเน้นการเก็บสะสมคำเพื่อนำมาแต่งเป็นบทกลอนไฮกุ พร้อมไขปริศนาเรื่องราวในดินแดนญี่ปุ่นที่กำลังเลือนหายไป ตัวเกมมีกำหนดวางจำหน่ายในปี 2027 บน Google Play, Google Play Games บน PC และ Steam พร้อมกัน เหมาะสำหรับผู้เล่นที่ชอบเกมแนวผ่อนคลายเล่นได้ตามใจชอบ",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/ra-108591-1796984327/oku-android-announcement-cover.jpg",
+   "published": "2026-12-11T17:19:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.androidauthority.com/peanuts-native-0-2-0-switch-games-android-3745529/",
+   "url": "https://www.androidauthority.com/peanuts-native-0-2-0-switch-games-android-3745529/",
+   "name": "Android Authority",
+   "badge": "Android Authority",
+   "group": "androidauthority",
+   "headline": "Peanuts Native อัปเดตเวอร์ชัน 0.2.0 รองรับเกม Switch บน Android เพิ่ม",
+   "summary": "แอปพลิเคชันโอเพนซอร์ส Peanuts Native เวอร์ชัน 0.2.0 เพิ่มการรองรับเกม Nintendo Switch บน Android อีก 44 เกม รวมเป็น 197 เกม โดยมีเกมดังอย่าง Red Dead Redemption และ BioShock Infinite รวมอยู่ด้วย อัปเดตนี้ปรับปรุงปุ่มควบคุมบนหน้าจอให้ปรับแต่งได้ แก้บัคสำคัญ และแนะนำให้ใช้แรม 12GB ขึ้นไป ผู้เล่นต้องเตรียมไฟล์เกมและคีย์คอนโซลของตนเองเพื่อใช้งาน",
+   "meta": "",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2022/05/Nintendo-Switch-Header-17.jpg",
+   "published": "2026-12-11T16:41:24+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.androidauthority.com/logitech-g-pro-x2-superstrike-deal-3745292/",
+   "url": "https://www.androidauthority.com/logitech-g-pro-x2-superstrike-deal-3745292/",
+   "name": "Android Authority",
+   "badge": "Android Authority",
+   "group": "androidauthority",
+   "headline": "เมาส์เกมมิ่ง Logitech G Pro X2 Superstrike ลดราคา 50 ดอลลาร์",
+   "summary": "Logitech G Pro X2 Superstrike เมาส์เกมมิ่งไร้สายรุ่นเรือธงกำลังลดราคาเหลือ 129.99 ดอลลาร์บน Amazon ประหยัดไป 50 ดอลลาร์จากราคาปกติ จุดเด่นคือระบบ Haptic Inductive Trigger System แทนสวิตช์แบบเดิมพร้อมมอเตอร์สั่นสร้างสัมผัสการคลิกและปรับแต่งระยะกดได้ น้ำหนักเบาเพียง 65 กรัม ใช้เซนเซอร์ Hero 2 และเทคโนโลยี Lightspeed ได้คะแนนรีวิวเฉลี่ยสูงถึง 4.5 ดาว เหมาะสำหรับผู้เล่นเกมแนวแข่งขัน",
+   "meta": "",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Logitech-G-Pro-X2-Superstrike-Featured.jpg",
+   "published": "2026-12-11T00:24:39+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
+   "url": "https://mobilegamer.biz/coin-master-maker-moon-active-is-cutting-200-staff-despite-record-revenue/",
+   "name": "MobileGamer.biz",
+   "badge": "MobileGamer.biz",
+   "group": "mobilegamer",
+   "headline": "Moon Active ผู้สร้าง Coin Master ปลดพนักงาน 200 คน",
+   "summary": "ค่ายเกม Moon Active ผู้พัฒนาเกมมือถือชื่อดังอย่าง Coin Master กำลังปลดพนักงานออก 200 คน หรือประมาณ 10 เปอร์เซ็นต์ของพนักงานทั้งหมด แม้ว่าบริษัทจะมีรายได้พุ่งสูงสุดเป็นประวัติการณ์ในปีนี้ การปลดพนักงานรอบนี้นับเป็นครั้งที่สามของปี 2026 ทำให้มียอดปลดพนักงานรวมทั้งหมด 365 คน การปรับโครงสร้างองค์กรครั้งนี้มุ่งเน้นไปที่การลดต้นทุนการดำเนินงานและปรับตัวตามการแข่งขันในตลาดเกมมือถือ โดยมีเกมเด่นในเครือ เช่น Travel Town และ Coin Master",
+   "meta": "",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2025/01/moon-active-coin-master.jpg?fit=1193%2C494&ssl=1",
+   "published": "2026-12-10T17:47:51+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
+   "url": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
+   "name": "MobileGamer.biz",
+   "badge": "MobileGamer.biz",
+   "group": "mobilegamer",
+   "headline": "พอดแคสต์อัปเดตธุรกิจเกมมือถือจาก mobilegamer.biz",
+   "summary": "เว็บไซต์ mobilegamer.biz นำเสนอรายการพอดแคสต์ความยาวไม่เกิน 20 นาที สรุปข่าวสารสำคัญในวงการธุรกิจเกมมือถือประจำสัปดาห์ ดำเนินรายการโดยนีล ลอง ผู้ก่อตั้งสำนักข่าว เนื้อหาครอบคลุมประเด็นร้อนในอุตสาหกรรม เช่น การปลดพนักงานของค่ายเกม การโฆษณา และเกมมือถือยอดนิยมประจำเดือน ผู้ฟังสามารถติดตามรับฟังได้ผ่านช่องทาง Apple Podcasts, Spotify และ YouTube",
+   "meta": "",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/01/mobilegamerbiz-digest-podcast-e1790855796601.png?fit=1200%2C376&ssl=1",
+   "published": "2026-12-10T16:10:00+07:00",
+   "translated": true
+  }
+ ]
+}

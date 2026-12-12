@@ -1,0 +1,322 @@
+{
+ "version": 1,
+ "updated": "2026-12-12T09:07:58+07:00",
+ "categories": [
+  {
+   "id": "tech",
+   "label": "เทค/โค้ด"
+  },
+  {
+   "id": "gadget",
+   "label": "แกดเจ็ต"
+  },
+  {
+   "id": "game",
+   "label": "เกม"
+  },
+  {
+   "id": "print3d",
+   "label": "3D Print"
+  },
+  {
+   "id": "design",
+   "label": "ดีไซน์"
+  },
+  {
+   "id": "thai",
+   "label": "ข่าวไทย"
+  },
+  {
+   "id": "market",
+   "label": "ทอง/ดอลลาร์"
+  }
+ ],
+ "sources": [
+  {
+   "name": "github",
+   "title": "GitHub Trending ภาษาไทย",
+   "short_title": "GitHub",
+   "category": "tech",
+   "json": "github.json",
+   "rss": "github.xml",
+   "updated": "2026-12-12T08:59:02+07:00"
+  },
+  {
+   "name": "hackernews",
+   "title": "Hacker News ภาษาไทย",
+   "short_title": "Hacker News",
+   "category": "tech",
+   "json": "hackernews.json",
+   "rss": "hackernews.xml",
+   "updated": "2026-12-12T08:59:29+07:00"
+  },
+  {
+   "name": "technews",
+   "title": "ข่าวเทค โอเพนซอร์ส และ AI ภาษาไทย",
+   "short_title": "ข่าวเทค/AI",
+   "category": "tech",
+   "json": "technews.json",
+   "rss": "technews.xml",
+   "updated": "2026-12-12T08:59:45+07:00"
+  },
+  {
+   "name": "reddit",
+   "title": "Reddit เทคภาษาไทย",
+   "short_title": "Reddit",
+   "category": "tech",
+   "json": "reddit.json",
+   "rss": "reddit.xml",
+   "updated": "2026-12-12T09:04:14+07:00"
+  },
+  {
+   "name": "gadget",
+   "title": "ข่าวแกดเจ็ตภาษาไทย",
+   "short_title": "แกดเจ็ต",
+   "category": "gadget",
+   "json": "gadget.json",
+   "rss": "gadget.xml",
+   "updated": "2026-12-12T09:04:56+07:00"
+  },
+  {
+   "name": "game_pc",
+   "title": "ข่าวเกม PC ภาษาไทย",
+   "short_title": "เกม PC",
+   "category": "game",
+   "json": "game_pc.json",
+   "rss": "game_pc.xml",
+   "updated": "2026-12-12T09:05:11+07:00"
+  },
+  {
+   "name": "game_mobile",
+   "title": "ข่าวเกมมือถือ (Android) ภาษาไทย",
+   "short_title": "เกมมือถือ",
+   "category": "game",
+   "json": "game_mobile.json",
+   "rss": "game_mobile.xml",
+   "updated": "2026-12-12T09:05:18+07:00"
+  },
+  {
+   "name": "print3d",
+   "title": "ข่าววงการ 3D Printing และการปั้นโมเดล 3 มิติ ภาษาไทย",
+   "short_title": "3D Print",
+   "category": "print3d",
+   "json": "print3d.json",
+   "rss": "print3d.xml",
+   "updated": "2026-12-12T09:05:29+07:00"
+  },
+  {
+   "name": "reddit3d",
+   "title": "Reddit 3D Print และงานปั้นภาษาไทย",
+   "short_title": "Reddit 3D",
+   "category": "print3d",
+   "json": "reddit3d.json",
+   "rss": "reddit3d.xml",
+   "updated": "2026-12-12T09:07:27+07:00"
+  },
+  {
+   "name": "reddot",
+   "title": "Red Dot Design Award ภาษาไทย",
+   "short_title": "Red Dot",
+   "category": "design",
+   "json": "reddot.json",
+   "rss": "reddot.xml",
+   "updated": "2026-12-11T19:53:23+07:00"
+  },
+  {
+   "name": "designnews",
+   "title": "ข่าวงานออกแบบผลิตภัณฑ์ภาษาไทย",
+   "short_title": "ข่าวดีไซน์",
+   "category": "design",
+   "json": "designnews.json",
+   "rss": "designnews.xml",
+   "updated": "2026-12-12T09:07:34+07:00"
+  },
+  {
+   "name": "thai_it",
+   "title": "ข่าวไอทีจากเว็บไทย",
+   "short_title": "ไอที/ธุรกิจเทค",
+   "category": "thai",
+   "direct": true,
+   "feeds": [
+    {
+     "id": "blognone",
+     "label": "Blognone",
+     "url": "https://www.blognone.com/atom.xml"
+    },
+    {
+     "id": "techsauce",
+     "label": "Techsauce",
+     "url": "https://www.techsauce.co/feed"
+    },
+    {
+     "id": "beartai",
+     "label": "Beartai",
+     "url": "https://www.beartai.com/feed"
+    },
+    {
+     "id": "techoffside",
+     "label": "Techoffside",
+     "url": "https://www.techoffside.com/feed/"
+    },
+    {
+     "id": "it24hrs",
+     "label": "IT24Hrs",
+     "url": "https://www.it24hrs.com/feed/"
+    },
+    {
+     "id": "techhub",
+     "label": "TechHub",
+     "url": "https://www.techhub.in.th/feed/"
+    },
+    {
+     "id": "techtalkthai",
+     "label": "TechTalkThai",
+     "url": "https://www.techtalkthai.com/feed/"
+    },
+    {
+     "id": "prachachat_tech",
+     "label": "ประชาชาติ Tech",
+     "url": "https://www.prachachat.net/tech/feed"
+    },
+    {
+     "id": "thestandard_tech",
+     "label": "The Standard Tech",
+     "url": "https://thestandard.co/category/news/tech/feed/"
+    },
+    {
+     "id": "mgr_cyberbiz",
+     "label": "MGR Cyberbiz",
+     "url": "https://mgronline.com/store/rss/cyberbiz.xml"
+    },
+    {
+     "id": "thumbsup",
+     "label": "Thumbsup",
+     "url": "https://www.thumbsup.in.th/feed"
+    }
+   ]
+  },
+  {
+   "name": "thai_mobile",
+   "title": "ข่าวมือถือและแกดเจ็ตจากเว็บไทย",
+   "short_title": "มือถือ/แกดเจ็ต",
+   "category": "thai",
+   "direct": true,
+   "feeds": [
+    {
+     "id": "droidsans",
+     "label": "Droidsans",
+     "url": "https://droidsans.com/feed/"
+    },
+    {
+     "id": "flashfly",
+     "label": "Flashfly",
+     "url": "https://www.flashfly.net/wp/feed/"
+    },
+    {
+     "id": "iphonemod",
+     "label": "iPhoneMod",
+     "url": "https://www.iphonemod.net/feed"
+    },
+    {
+     "id": "macthai",
+     "label": "MacThai",
+     "url": "https://www.macthai.com/feed/"
+    },
+    {
+     "id": "mobileocta",
+     "label": "MobileOcta",
+     "url": "https://www.mobileocta.com/feed/"
+    },
+    {
+     "id": "spin9",
+     "label": "Spin9",
+     "url": "https://www.spin9.me/feed/"
+    },
+    {
+     "id": "notebookspec",
+     "label": "Notebookspec",
+     "url": "https://notebookspec.com/web/feed"
+    },
+    {
+     "id": "extremeit",
+     "label": "Extreme IT",
+     "url": "https://www.extremeit.com/feed"
+    },
+    {
+     "id": "siamphone",
+     "label": "Siamphone",
+     "url": "https://www.siamphone.com/rss/rss-news.xml"
+    },
+    {
+     "id": "specphone",
+     "label": "Specphone",
+     "url": "https://specphone.com/web/feed"
+    },
+    {
+     "id": "appdisqus",
+     "label": "AppDisqus",
+     "url": "https://www.appdisqus.com/feed/"
+    },
+    {
+     "id": "zoomcamera",
+     "label": "Zoomcamera",
+     "url": "https://www.zoomcamera.net/feed/"
+    }
+   ]
+  },
+  {
+   "name": "thai_game",
+   "title": "ข่าวเกมจากเว็บไทย",
+   "short_title": "เกมไทย",
+   "category": "game",
+   "direct": true,
+   "feeds": [
+    {
+     "id": "gamingdose",
+     "label": "GamingDose",
+     "url": "https://www.gamingdose.com/feed/",
+     "exclude": "โค้ด|\\bcodes?\\b"
+    },
+    {
+     "id": "thisisgame",
+     "label": "ThisIsGame Thailand",
+     "url": "https://thisisgamethailand.com/feed/",
+     "exclude": "โค้ด|\\bcodes?\\b"
+    },
+    {
+     "id": "gamemonday",
+     "label": "GameMonday",
+     "url": "https://www.gamemonday.com/feed/",
+     "exclude": "โค้ด|\\bcodes?\\b"
+    },
+    {
+     "id": "4gamers",
+     "label": "4Gamers TH",
+     "url": "https://www.4gamers.co.th/rss/latest-news",
+     "exclude": "โค้ด|\\bcodes?\\b"
+    },
+    {
+     "id": "mgr_game",
+     "label": "MGR Online Game",
+     "url": "https://mgronline.com/store/rss/game.xml",
+     "exclude": "โค้ด|\\bcodes?\\b"
+    },
+    {
+     "id": "droidsans_games",
+     "label": "DroidSans Games",
+     "url": "https://droidsans.com/category/games/feed/",
+     "exclude": "โค้ด|\\bcodes?\\b"
+    }
+   ]
+  },
+  {
+   "name": "market",
+   "title": "ข่าวที่กระทบทองคำและดอลลาร์",
+   "short_title": "ทอง/ดอลลาร์",
+   "category": "market",
+   "json": "market.json",
+   "rss": "market.xml",
+   "updated": "2026-12-12T09:07:57+07:00"
+  }
+ ]
+}

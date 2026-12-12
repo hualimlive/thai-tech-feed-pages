@@ -1,0 +1,291 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>ข่าววงการ 3D Printing และการปั้นโมเดล 3 มิติ ภาษาไทย</title>
+    <link>https://3dprintingindustry.com/</link>
+    <description>สรุปข่าวเครื่องพิมพ์ 3 มิติ วัสดุ เทคนิค และโปรแกรมปั้น/สร้างโมเดล (Blender, ZBrush ฯลฯ) จากสำนักข่าวต่างประเทศ เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 12 Dec 2026 09:05:29 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/print3d.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[BlenderNation] บล็อกเชลล์แปลงบ้านเป็นซากปรักหักพังใน Blender ด้วย Geometry Nodes</title>
+      <link>https://www.blendernation.com/2026/12/11/from-intact-house-to-ruin-with-geometry-nodes-in-blender/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/11/from-intact-house-to-ruin-with-geometry-nodes-in-blender/</guid>
+      <pubDate>Sat, 12 Dec 2026 03:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Timberwright เปิดตัวเครื่องมือสร้างซากปรักหักพังเวอร์ชัน 1.1 สำหรับ Blender โดยใช้ Geometry Nodes ในการแปลงบ้านไม้ครึ่งปูนให้กลายเป็นบ้านร้างที่มีขั้นตอนการสึกหรอสี่ระดับ พร้อมระบบ Damage Seed สุ่มจุดที่อาคารจะพังเสียหาย อัปเดตใหม่นี้เพิ่มซากอาคารและของประกอบฉากเจ็ดชิ้นเหมาะสำหรับงานภายนอกอาคารระดับพื้นราบ เครื่องมือนี้รองรับ Blender 5.2 ขึ้นไปบนระบบ Windows และแนะนำให้ใช้แรม 32 GB วางจำหน่ายในราคา 29 ดอลลาร์สหรัฐบนแพลตฟอร์ม Superhive พร้อมส่วนลด 25% ถึงวันที่ 14 ธันวาคมนี้ ช่วยให้ผู้ที่สร้างฉากภายนอกใน Blender สามารถสร้างอาคารร้างได้อย่างรวดเร็วโดยไม่ต้องปั้นเองทีละชิ้น&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/12/szggjg.jpg" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/12/szggjg.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] สอนใช้ EEVEE light nodes ใหม่ใน Blender 5.3 ควบคุมไฟแต่ละดวง</title>
+      <link>https://www.blendernation.com/2026/12/11/toon-shading-in-blender-5-3-new-eevee-light-nodes-give-you-control-over-each-light/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/11/toon-shading-in-blender-5-3-new-eevee-light-nodes-give-you-control-over-each-light/</guid>
+      <pubDate>Fri, 11 Dec 2026 23:00:00 +0700</pubDate>
+      <description>&lt;p&gt;SouthernShotty เผยแพร่วิดีโอสอนวิธีใช้ EEVEE light nodes ใหม่ใน Blender 5.3 ซึ่งช่วยให้ผู้ใช้สามารถควบคุมแสงแต่ละดวงภายใน shader เดียวกันได้อย่างอิสระ ผู้สอนแสดงวิธีปรับความนุ่มนวลของแสงแต่ละดวงแยกจากกันและใส่เท็กซ์เจอร์เฉพาะตัว พร้อมทั้งสร้าง toon light node group และตั้งค่าคุณสมบัติพิเศษให้กับไฟแต่ละดวง เทคนิคนี้สามารถนำไปประยุกต์ใช้กับลายฮาฟโทน ขอบแปรงพู่กัน หรือการผสมผสานระหว่างแสงแข็งและแสงนุ่มนวลได้อย่างแม่นยำ ผู้สนใจสามารถดาวน์โหลดโมเดลตัวละครฟรีจาก Face Picker add-on มาฝึกทำตามบทเรียนนี้ได้ทันที ช่วยให้นักปั้นโมเดลและสร้างแอนิเมชันควบคุมบรรยากาศของแสงในสไตล์การ์ตูนได้ง่ายและยืดหยุ่นขึ้นมาก&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/12/maxresdefault-3.jpg" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/12/maxresdefault-3.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[80 Level] รวมแหล่งวิดีโอสอนปั้นและทำแอนิเมชันใน Blender สำหรับผู้เริ่มต้น</title>
+      <link>https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/</link>
+      <guid isPermaLink="false">https://80.lv/articles/tutorial-animation-in-blender-for-complete-beginners/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:32:00 +0700</pubDate>
+      <description>&lt;p&gt;บทความแนะนำแหล่งเรียนรู้การใช้ Blender สำหรับผู้เริ่มต้นโดยเน้นการทำแอนิเมชันและตัวละคร นำเสนอวิดีโอสอนจาก Ryan King Art ที่สอนพื้นฐานการขยับวัตถุ คีย์เฟรม ไทม์ไลน์ และ Graph Editor รวมถึงคำแนะนำในการดูวิดีโอของ Noggi เกี่ยวกับการสร้างโครงกระดูกตัวละคร การจัดท่าทาง และน้ำหนักการเคลื่อนไหว นอกจากนี้ยังมีเครื่องมือเสริมฟรีอย่าง Animo และ Hair Bone Generator รวมถึงโมเดลตัวละครฟรีอย่าง Mina จาก Deadlock ให้ดาวน์โหลดไปฝึกฝน เหมาะอย่างยิ่งสำหรับผู้ที่ต้องการเริ่มต้นศึกษาการสร้างโมเดล สามมิติและการทำแอนิเมชันด้วยโปรแกรมฟรีอย่าง Blender&lt;/p&gt;&lt;p&gt;ที่มา: 80 Level&lt;/p&gt;</description>
+      <enclosure url="https://cdn.80.lv/api/upload/post/42599/images/6b1c17a434cb5/cover_800x800.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.80.lv/api/upload/post/42599/images/6b1c17a434cb5/cover_800x800.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] แนวทางการใช้ข้อมูลชิ้นงานพิมพ์ 3 มิติเสียเพื่อฝึกฝน AI ควบคุมคุณภาพ</title>
+      <link>https://3dprint.com/337844/the-value-of-a-failed-3d-print-part-1-training-better-ai/</link>
+      <guid isPermaLink="false">https://3dprint.com/337844/the-value-of-a-failed-3d-print-part-1-training-better-ai/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:30:11 +0700</pubDate>
+      <description>&lt;p&gt;บทความวิเคราะห์ถึงปัญหาชิ้นงานพิมพ์ 3 มิติที่ล้มเหลวซึ่งสร้างความเสียหายทั้งเวลาและวัสดุ แต่นักวิจัยพบว่าชิ้นงานเสียเหล่านี้มีประโยชน์อย่างมากในการนำมาใช้เป็นชุดข้อมูลฝึกฝนระบบปัญญาประดิษฐ์เพื่อตรวจจับข้อบกพร่อง ทีมวิจัยจากมหาวิทยาลัยนิวแฮมป์เชอร์พบว่าการพิมพ์ชิ้นงานชิ้นเดียวกันจากเครื่องพิมพ์หลายเครื่องและหลายสถานที่ทำให้คุณภาพต่างกันจนต้องคัดทิ้งราว 5 เปอร์เซ็นต์ การสร้างชุดข้อมูลความล้มเหลวที่สมบูรณ์จะต้องบันทึกภาพความผิดพลาด ตั้งค่ากระบวนการพิมพ์ เช่น ความเร็ว อุณหภูมิ ความสูงของเลเยอร์ หมายเลขเครื่อง และล็อตวัสดุควบคู่กันไป เพื่อให้ AI เรียนรู้รูปแบบความผิดพลาดได้อย่างแม่นยำ ช่วยให้โรงงานอุตสาหกรรมสามารถตรวจจับปัญหาล่วงหน้า ลดอัตราของเสีย และประหยัดต้นทุนในการผลิตชิ้นงาน 3 มิติได้ดียิ่งขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2020/10/ultimaker-3D-printed-face-shields.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2020/10/ultimaker-3D-printed-face-shields.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[80 Level] เบื้องหลังการสร้างโมเดลตัวละครนักบินสงครามโลกครั้งที่สองใน Unreal Engine</title>
+      <link>https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/</link>
+      <guid isPermaLink="false">https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:17:00 +0700</pubDate>
+      <description>&lt;p&gt;Anton Komarov ศิลปินผู้สร้างตัวละครสามมิติ แบ่งปันประสบการณ์การสร้างโมเดลนักบินทหารอากาศอังกฤษในยุคสงครามโลกครั้งที่สองให้พร้อมใช้งานในเกมด้วย Unreal Engine เขาใช้โปรแกรม Marvelous Designer ในการสร้างเสื้อชูชีพและร่มชูชีพโดยอาศัยแรงดันผ้า พร้อมกับผสมผสานพื้นผิวผ้าแบบสมบูรณ์และแบบสึกหรอเข้าด้วยกัน แรงบันดาลใจในการทำงานมาจากภาพวาดของ Graham Turner และการเข้าคลาสกับเมนทอร์จากสตูดิโอ Little Red Zombies เพื่อยกระดับฝีมือการทำเสื้อผ้าดิจิทัล การเรียนรู้กระบวนการนี้ช่วยให้ศิลปินที่สนใจสร้างตัวละครสมจริงสามารถนำเทคนิคการทำพื้นผิวเสื้อผ้าและอุปกรณ์ยุคประวัติศาสตร์ไปปรับใช้กับงานเกมของตนเองได้อย่างมีประสิทธิภาพ&lt;/p&gt;&lt;p&gt;ที่มา: 80 Level&lt;/p&gt;</description>
+      <enclosure url="https://cdn.80.lv/api/upload/post/42573/images/6b1bfb513b384/cover_800x800.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.80.lv/api/upload/post/42573/images/6b1bfb513b384/cover_800x800.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] มุมมองธุรกิจและการเติบโตของอุตสาหกรรมการพิมพ์ 3 มิติในปัจจุบัน</title>
+      <link>https://3dprint.com/338402/is-3d-printing-changing-the-rules-of-its-own-industry/</link>
+      <guid isPermaLink="false">https://3dprint.com/338402/is-3d-printing-changing-the-rules-of-its-own-industry/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:40 +0700</pubDate>
+      <description>&lt;p&gt;บทความจาก 3DPrint.com วิเคราะห์ถึงทิศทางและโมเดลธุรกิจของอุตสาหกรรมการพิมพ์ 3 มิติ หลังจากที่บริษัทนอกวงการอย่าง Apple และ Safran หันมาใช้เทคโนโลยีการพิมพ์ 3 มิติเพื่อปรับปรุงผลิตภัณฑ์และลดต้นทุนการผลิต การที่เทคโนโลยีนี้เข้าถึงง่าย รวดเร็ว และราคาถูกลง ส่งผลให้ผู้ผลิตทั่วไปใช้งานมากขึ้น แต่ก็ตั้งคำถามสำคัญว่าซัพพลายเออร์ผู้พัฒนาเครื่องพิมพ์จะปรับตัวอย่างไรในแง่ของรายได้และผลกำไร บทความนี้เปิดให้สมาชิกเข้าถึงข้อมูลเชิงลึกและสถิติอุตสาหกรรมจาก AM Research เพื่อวางแผนธุรกิจ ช่วยให้ผู้ประกอบการในวงการผลิตเข้าใจทิศทางตลาดและการปรับตัวเมื่อลูกค้ามีความเชี่ยวชาญด้านการพิมพ์ 3 มิติสูงขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/Gqgkp4ETUAQ_0DS1yegPIyk-511dOM1z3eyDNe27lgNsPnitO3eqG47zr3Z-B2MDhFNNDpgUUsSTsmEwJodPd8eZAyOotitD3j-k1I-KcA00hPT8BFNGHcNBHvoMFJOMHF4IP9UwJM619oszgmNOVsrfybgWL4ZlMA1VgmC37e62RvnWv_GcFzJbD.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/Gqgkp4ETUAQ_0DS1yegPIyk-511dOM1z3eyDNe27lgNsPnitO3eqG47zr3Z-B2MDhFNNDpgUUsSTsmEwJodPd8eZAyOotitD3j-k1I-KcA00hPT8BFNGHcNBHvoMFJOMHF4IP9UwJM619oszgmNOVsrfybgWL4ZlMA1VgmC37e62RvnWv_GcFzJbD.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] ทดลองใช้งาน InfraCity Generator โปรแกรมสร้างเมืองใน Blender</title>
+      <link>https://www.blendernation.com/2026/12/11/infracity-generator-demo/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/11/infracity-generator-demo/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Aaron Schultze พัฒนา InfraCity Generator ซึ่งเป็นเดโมเครื่องมือสร้างผังเมืองแบบโพรซีดรัลสำหรับโปรแกรม Blender โดยสร้างขึ้นจาก Geometry Nodes ทั้งหมด ตัวเดโมนี้มีตัวเลือกการปรับแต่งที่หลากหลายเพื่อให้ผู้ใช้สร้างโครงสร้างเมืองได้ตามต้องการ แม้จะยังเป็นเวอร์ชันทดลองที่ฟีเจอร์บางอย่างยังไม่เสร็จสมบูรณ์ แต่ระบบหลักก็ใช้งานได้แล้ว พร้อมทั้งมีฟังก์ชันช่วยจัดการประสิทธิภาพเพื่อความลื่นไหลในการทำงาน ผู้พัฒนาได้ปล่อยเดโมนี้เพื่อให้ผู้ใช้ทดลองและส่งข้อเสนอแนะรวมถึงแจ้งบั๊ก พร้อมมีวิดีโอสอนความยาว 18 นาทีคอยแนะนำการใช้งาน ช่วยให้ผู้ที่ปั้นฉากเมืองใน Blender สามารถสร้างสภาพแวดล้อมขนาดใหญ่ได้อย่างสะดวกรวดเร็ว&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/12/InfraCityNeu4-800x450.png.webp" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/12/InfraCityNeu4-800x450.png.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[80 Level] MANI NPR ชุดเครื่องมือช่วยเรนเดอร์ภาพสไตล์อนิเมะและคอมมิคใน Blender</title>
+      <link>https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender/</link>
+      <guid isPermaLink="false">https://80.lv/articles/ultimate-stylized-shader-lookdev-toolkit-for-blender/</guid>
+      <pubDate>Fri, 11 Dec 2026 20:52:00 +0700</pubDate>
+      <description>&lt;p&gt;Mani Salguero ศิลปินผู้เชี่ยวชาญด้านพื้นผิวจาก Netflix Animation Studios เปิดตัว MANI NPR ซึ่งเป็นชุดเครื่องมือสำหรับ Blender ที่ช่วยให้การสร้างงานศิลปะสามมิติสไตล์อนิเมะ การ์ตูน และภาพวาดเป็นเรื่องง่ายขึ้น เครื่องมือนี้ทำหน้าที่เหมือนมีดพับอเนกประสงค์ในการเรนเดอร์แบบ Non-Photorealistic โดยสามารถปรับแต่งเงา สีกลาง ไฮไลต์ ขอบแสง สร้างเส้นขอบด้วย Grease Pencil ปรับบรรทัดฐานใบหน้าตัวละครสไตล์อนิเมะ รวมถึงเพิ่มลายฟักและลายฮาฟโทนได้ทันทีโดยไม่ต้องแก้โมเดล ชุดเครื่องมือนี้รองรับการใช้งานร่วมกับโปรแกรม Blender เวอร์ชัน 5.2.2 LTS ขึ้นไปและทำงานผ่าน EEVEE สนนราคาพร้อมคู่มือการติดตั้ง ช่วยให้นักปั้นโมเดลสามารถสร้างสรรค์ผลงานภาพสามมิติสไตล์การ์ตูนญี่ปุ่นได้อย่างรวดเร็วและมีเอกลักษณ์เฉพาะตัว&lt;/p&gt;&lt;p&gt;ที่มา: 80 Level&lt;/p&gt;</description>
+      <enclosure url="https://cdn.80.lv/api/upload/post/42598/images/6b1c001703d43/cover_800x800.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.80.lv/api/upload/post/42598/images/6b1c001703d43/cover_800x800.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] Domin ทุ่มงบตั้งโรงงานผลิตชิ้นส่วนไฮดรอลิกด้วยโลหะ 3 มิติในสหรัฐฯ</title>
+      <link>https://3dprint.com/338505/hydraulics-disruptor-domin-plans-to-create-over-200-high-paying-jobs-with-16-2m-us-am-site/</link>
+      <guid isPermaLink="false">https://3dprint.com/338505/hydraulics-disruptor-domin-plans-to-create-over-200-high-paying-jobs-with-16-2m-us-am-site/</guid>
+      <pubDate>Fri, 11 Dec 2026 20:30:34 +0700</pubDate>
+      <description>&lt;p&gt;บริษัท Domin ผู้ผลิตชิ้นส่วนไฮดรอลิกจากสหราชอาณาจักร ประกาศลงทุน 16.2 ล้านดอลลาร์สหรัฐเพื่อสร้างโรงงานขนาด 40,000 ตารางฟุตในรัฐนอร์ทแคโรไลนา โดยเน้นกระบวนการผลิตแบบเติมเนื้อวัสดุหรือโลหะ 3 มิติ เพื่อสร้างระบบวาล์วขับตรงที่มีน้ำหนักเบาและมีขนาดเล็กกว่าวิธีดั้งเดิม พร้อมฝังเซนเซอร์ดิจิทัลเพื่อเพิ่มประสิทธิภาพการทำงาน โรงงานแห่งนี้คาดว่าจะสร้างตำแหน่งงานค่าตอบแทนสูงกว่า 200 ตำแหน่ง และช่วยเสริมกำลังการผลิตในประเทศเพื่อรองรับความต้องการห่วงโซ่อุปทานด้านหุ่นยนต์และปัญญาประดิษฐ์เชิงกายภาพ ช่วยให้ภาคอุตสาหกรรมการผลิตได้รับชิ้นส่วนน้ำหนักเบาที่มีความแม่นยำสูงจากการพิมพ์ 3 มิติโลหะ&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/S4_Pro_Floor_v01.png.webp" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/S4_Pro_Floor_v01.png.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] NexusAM ระดมทุน 4.6 ล้านดอลลาร์พัฒนา AI ตรวจสอบงานพิมพ์ 3 มิติโลหะ</title>
+      <link>https://3dprint.com/338473/nexusam-raises-4-6-million-for-qa/</link>
+      <guid isPermaLink="false">https://3dprint.com/338473/nexusam-raises-4-6-million-for-qa/</guid>
+      <pubDate>Fri, 11 Dec 2026 20:00:06 +0700</pubDate>
+      <description>&lt;p&gt;บริษัท Nexus Additive จากลอนดอนระดมทุนในรอบ Seed Round ได้ 4.6 ล้านดอลลาร์สหรัฐ เพื่อพัฒนาโซลูชันปัญญาประดิษฐ์สำหรับตรวจสอบคุณภาพงานพิมพ์ 3 มิติโลหะด้วยวิธี Powder Bed Fusion ซึ่งมักมีต้นทุนการตรวจสอบด้วย CT Scan สูงถึง 30 ถึง 50 เปอร์เซ็นต์ของต้นทุนทั้งหมด ซอฟต์แวร์ของบริษัทจะช่วยแปลงข้อมูลเซนเซอร์ในกระบวนการผลิตให้เป็นตัวชี้วัดที่ตรวจสอบได้ ช่วยลดต้นทุนการตรวจสอบ ป้องกันข้อบกพร่อง และลดอัตราการพิมพ์ชิ้นส่วนเสียซ้ำซ้อน บริษัทกำลังดำเนินโครงการนำร่องร่วมกับบริษัทด้านอากาศยานและการป้องกันประเทศในสหราชอาณาจักร และมีแผนจะเปิดใช้งานจริงในปี 2027 พร้อมขยายตลาดสู่ยุโรป สหรัฐอเมริกา และเอเชีย ช่วยแก้ปัญหาคอขวดด้านการควบคุมคุณภาพสำหรับอุตสาหกรรมการผลิตชิ้นส่วนความปลอดภัยสูง&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/neusam-1.png" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/neusam-1.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] วิจัยพิมพ์ 3 มิติซีเมนต์ใต้น้ำด้วยทรายและน้ำทะเล</title>
+      <link>https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/underwater-3d-printing-of-concrete-using-local-sand-clay-and-seawater-290171/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:19:10 +0700</pubDate>
+      <description>&lt;p&gt;นักวิจัยจากมหาวิทยาลัยวิทยาศาสตร์และเทคโนโลยีมิสซูรีร่วมมือกับโครงการ AQUA-MINE พัฒนาเทคโนโลยีการพิมพ์ 3 มิติคอนกรีตใต้น้ำ โครงการนี้สนับสนุนโดย DARPA เพื่อลดการใช้ชิ้นส่วนสำเร็จรูปและโลจิสติกส์ในการก่อสร้างทางทะเล โดยใช้วัสดุในท้องถิ่นเช่นทราย ดินเหนียว และน้ำทะเล ทีมงานได้พัฒนาสูตรคอนกรีตและฮาร์ดแวร์พิมพ์ใต้น้ำรวมถึงการออกแบบ nozzle สำหรับซ่อมแซมกำแพงกันคลื่นและสร้างแนวปะการังเทียม ข่าวนี้แสดงให้เห็นแนวทางการประยุกต์ใช้การพิมพ์ 3 มิติในงานวิศวกรรมโครงสร้างขนาดใหญ่ใต้น้ำ&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/app/uploads/2026/12/20260629-Underwater-Concrete-BF-43.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/app/uploads/2026/12/20260629-Underwater-Concrete-BF-43.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] Electroninks เปิดตัวหมึกทองคำพ่นเคลือบเซรามิกอวกาศ</title>
+      <link>https://3dprintingindustry.com/news/electroninks-launches-spray-coatable-gold-ink-for-aerospace-ceramics-290239/</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/electroninks-launches-spray-coatable-gold-ink-for-aerospace-ceramics-290239/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:52:19 +0700</pubDate>
+      <description>&lt;p&gt;บริษัท Electroninks เปิดตัว RAD16-0002 หมึกพิมพ์ทองคำนำไฟฟ้าแบบไม่มีอนุภาคสำหรับพ่นเคลือบวัสดุเซรามิกและอะลูมินา หมึกนี้ใช้เคมีแบบ MOD และผ่านความร้อนได้สูงถึง 700 องศาเซลเซียสเพื่อให้ยึดเกาะกับพื้นผิวเซรามิกได้ดี ฟิล์มทองคำที่ได้มีความหนาประมาณสองไมครอนและมีความต้านทานต่ำ เหมาะสำหรับอุตสาหกรรมอวกาศและงานเคลือบพื้นผิว 3 มิติที่ต้องการชั้นนำไฟฟ้าบนเซรามิก หมึกนี้สามารถล้างทำความสะอาดได้ด้วย IPA และมีทางเลือกในการอบที่อุณหภูมิ 300 องศาเซลเซียสสำหรับวัสดุที่ไม่ทนความร้อนสูง&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-10-a-las-12.22.43-p.m.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/app/uploads/2026/12/Captura-de-pantalla-2026-12-10-a-las-12.22.43-p.m.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] Nexus Additive ระดมทุน 4.6 ล้านดอลลาร์พัฒนา AI ตรวจสอบงานโลหะ</title>
+      <link>https://3dprintingindustry.com/news/nexus-additive-raises-4-6m-for-ai-defect-detection-in-metal-3d-printing-290284/</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/nexus-additive-raises-4-6m-for-ai-defect-detection-in-metal-3d-printing-290284/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:26:59 +0700</pubDate>
+      <description>&lt;p&gt;บริษัทสตาร์ทอัพ Nexus Additive จากสหราชอาณาจักรระดมทุนรอบ Seed ได้ 4.6 ล้านดอลลาร์เพื่อพัฒนาแพลตฟอร์ม AI ตรวจสอบคุณภาพสำหรับการพิมพ์ 3 มิติโลหะ ซอฟต์แวร์นี้วิเคราะห์ข้อมูลจาก sensor แบบเรียลไทม์ขณะพิมพ์เพื่อตรวจหา defect ทันทีที่เกิดขึ้น เป้าหมายเพื่อช่วยลดต้นทุนและเวลาในการตรวจสอบชิ้นส่วนโลหะสำหรับอุตสาหกรรมการบินและอวกาศซึ่งมีค่าใช้จ่ายด้าน QA สูงถึง 30 ถึง 50 เปอร์เซ็นต์ บริษัทเตรียมนำออกสู่ตลาดในปี 2027 เพื่อช่วยให้ผู้ผลิตลดของเสียและเพิ่มประสิทธิภาพการผลิต&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/app/uploads/2026/12/Nexus_impeller-defect-labeled_1-scaled.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/app/uploads/2026/12/Nexus_impeller-defect-labeled_1-scaled.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] รวมประกาศรับสมัครงาน Blender ประจำวันที่ 11 ธันวาคม 2026</title>
+      <link>https://www.blendernation.com/2026/12/11/blender-jobs-for-december-11-2026/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/11/blender-jobs-for-december-11-2026/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:15:00 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้รวบรวมตำแหน่งงานล่าสุดสำหรับผู้ใช้งาน Blender จากเว็บไซต์ Blender Artists, ArtStation และ 3djobs.xyz ตำแหน่งงานที่เปิดรับประกอบด้วย Technical Blender Artist ระยะยาวสำหรับงานโฆษณาเกมมือถือ, Senior Lighting Artist แบบทำงานจากระยะไกล, งานพาร์ทไทม์สำหรับ UI/UX และ 3D artists ที่ใช้ Mac รวมถึงผู้เชี่ยวชาญ Geometry Nodes และ Python สำหรับช่วยสร้าง mesh, rigging และ add-on สำหรับอนิเมชัน ข้อมูลนี้มีประโยชน์สำหรับผู้ที่ต้องการหางานสาย 3D และทักษะโปรแกรม Blender&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2021/08/low-poly-office-file.jpeg" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2021/08/low-poly-office-file.jpeg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] แจกฟรี Maltese Studios Pie Menu สำหรับผู้ใช้งาน Blender</title>
+      <link>https://www.blendernation.com/2026/12/11/maltese-studios-pie-menu-four-radial-menus-for-everyday-blender-work/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/11/maltese-studios-pie-menu-four-radial-menus-for-everyday-blender-work/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Jorge Barrero พัฒนา pie menu สำหรับใช้งานใน Blender เพื่อปรับค่าต่างๆ ได้ทันทีขณะลากเมาส์โดยไม่ต้องออกจาก viewport เมนูนี้รวบรวมเฉพาะโหมดและปุ่มสลับที่ concept artist ใช้จริงในชีวิตประจำวัน ช่วยให้หน้าจอไม่รกและไม่มีการตั้งค่าคีย์ลัดที่ซับซ้อน เครื่องมือนี้รองรับการใช้งานบน Blender 5.0 และ 5.01 และเปิดให้ดาวน์โหลดฟรีแบบจ่ายตามความพึงพอใจเริ่มต้นที่ 0 ยูโร ช่วยเพิ่มความสะดวกรวดเร็วในการปั้นโมเดลและทำงาน 3 มิติประจำวัน&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/12/Cover_Free-800x450.jpg.webp" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/12/Cover_Free-800x450.jpg.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[BlenderNation] Polygraph ปลั๊กอิน Blender เช็กงบ vertex ก่อนส่งเข้าเกม</title>
+      <link>https://www.blendernation.com/2026/12/10/polygraph-check-your-scene-against-real-budgets-and-see-exactly-what-to-cut/</link>
+      <guid isPermaLink="false">https://www.blendernation.com/2026/12/10/polygraph-check-your-scene-against-real-budgets-and-see-exactly-what-to-cut/</guid>
+      <pubDate>Fri, 11 Dec 2026 03:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Duck Initiative เปิดตัว Polygraph ซึ่งเป็น add-on สำหรับโปรแกรม Blender ที่ช่วยตรวจสอบจำนวน vertex ในฉากว่าตรงกับข้อจำกัดของแพลตฟอร์มเกมจริงหรือไม่ เครื่องมือนี้จะแสดงผลแบบ live ในแถบ sidebar และประเมินเทียบกับงบของ Meta, VRChat, Roblox, Apple และ Epic ตัวปลั๊กอินทำงานแบบออฟไลน์ ไม่แก้ไข mesh ต้นฉบับ และไม่ต้องใช้ไลเซนส์ มีเวอร์ชัน Free ให้ดาวน์โหลดบน Blender Extensions ส่วนรุ่น Pro ราคา 19 ดอลลาร์ และ Studio ราคาเริ่มต้น 249 ดอลลาร์ โดยเวอร์ชัน 2.0 จะปล่อยให้ใช้ฟรีสำหรับผู้ถือสิทธิ์เดิมในวันที่ 12 มกราคม 2027 ช่วยให้ผู้สร้างโมเดลตรวจสอบจุดที่ต้องแก้ไขเพื่อลดภาระโพลิกอนได้อย่างรวดเร็วก่อนนำไปใช้งานจริง&lt;/p&gt;&lt;p&gt;ที่มา: BlenderNation&lt;/p&gt;</description>
+      <enclosure url="https://www.blendernation.com/wp-content/uploads/2026/12/polygraph-blendernation-1456x672-1-800x450.jpg.webp" type="image/png" length="0" />
+      <media:content url="https://www.blendernation.com/wp-content/uploads/2026/12/polygraph-blendernation-1456x672-1-800x450.jpg.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Creative Bloq] SnowPod เครื่องพิมพ์ 3 มิติโลหะตั้งโต๊ะ ระดมทุนทะลุ 8.5 ล้านดอลลาร์</title>
+      <link>https://www.creativebloq.com/news/the-snowpod-metal-3d-printer-just-passed-usd8-5-million-on-kickstarter</link>
+      <guid isPermaLink="false">https://www.creativebloq.com/news/the-snowpod-metal-3d-printer-just-passed-usd8-5-million-on-kickstarter</guid>
+      <pubDate>Thu, 10 Dec 2026 23:00:00 +0700</pubDate>
+      <description>&lt;p&gt;บริษัท SnowX เปิดตัว SnowPod เครื่องพิมพ์ 3 มิติระบบ SLM หรือ LPBF สำหรับใช้งานในบ้านที่ใช้ผงโลหะสแตนเลส 316L โดยทำยอดระดมทุนบน Kickstarter ทะลุ 8.5 ล้านดอลลาร์แล้ว ตัวเครื่องใช้เลเซอร์ขนาด 40 ไมครอน ปรับความหนาชั้นพิมพ์ได้ 30-60 ไมครอน และมีความแม่นยำแกน Z ที่ 3 ไมครอน เพื่อเก็บรายละเอียดชิ้นงานโลหะขนาดเล็ก พร้อมซอฟต์แวร์ SnowPath สำหรับเตรียมไฟล์พิมพ์ และใช้โครงสร้างรองรับแบบพับกระดาษโอริกามิแทนการแกะยาก พร้อมระบบกรองอากาศและเซนเซอร์ความปลอดภัย ราคาช่วง early bird อยู่ที่ประมาณ 5,899 ดอลลาร์ และราคาขายจริงคาดว่าจะอยู่ที่ 9,999 ดอลลาร์ เหมาะสำหรับผู้ที่ต้องการพิมพ์ชิ้นงานโลหะความละเอียดสูงระดับอุตสาหกรรมในพื้นที่จำกัด&lt;/p&gt;&lt;p&gt;ที่มา: Creative Bloq&lt;/p&gt;</description>
+      <enclosure url="https://cdn.mos.cms.futurecdn.net/7RqYmWUo7H5W4mm48e8zUf-1920-80.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.mos.cms.futurecdn.net/7RqYmWUo7H5W4mm48e8zUf-1920-80.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] งาน TCT Asia และ TCT Shenzhen 2027 ศูนย์รวมเทคโนโลยี 3 มิติ</title>
+      <link>https://3dprint.com/338413/tct-asia-2027-connect-your-am-business-with-the-fast-growing-manufacturing-market/</link>
+      <guid isPermaLink="false">https://3dprint.com/338413/tct-asia-2027-connect-your-am-business-with-the-fast-growing-manufacturing-market/</guid>
+      <pubDate>Thu, 10 Dec 2026 21:00:48 +0700</pubDate>
+      <description>&lt;p&gt;งานจัดแสดงเทคโนโลยีการผลิตadditive manufacturing ครั้งใหญ่ในจีน ได้แก่ TCT Asia ที่เซี่ยงไฮ้ ระหว่างวันที่ 27-29 พฤษภาคม 2027 และ TCT Shenzhen ที่เซินเจิ้น ระหว่างวันที่ 12-14 สิงหาคม 2027 งานนี้ครอบคลุมห่วงโซ่อุปทาน 3 มิติทั้งหมด ทั้งเครื่องพิมพ์โลหะ พลาสติก เครื่องพิมพ์ตั้งโต๊ะ วัสดุ ซอฟต์แวร์ และการสแกน ภายในงานมีฮอลล์จัดแสดงสำหรับระบบโลหะอุตสาหกรรมโดยเฉพาะ พร้อมการประชุมสัมมนาและโซน 3D Genius Hub สำหรับนักออกแบบ ผู้ผลิต และผู้สนใจในอุตสาหกรรมยานยนต์ การแพทย์ และอิเล็กทรอนิกส์ เพื่อสร้างเครือข่ายธุรกิจและหาพาร์ทเนอร์ในตลาดเอเชียแปซิฟิก&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/images.jpeg" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/images.jpeg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Tom's Hardware] บริษัทรถไฟญี่ปุ่นเปิดตัวชานชาลา 3 มิติกันแผ่นดินไหว</title>
+      <link>https://www.tomshardware.com/3d-printing/japanese-rail-company-reveals-3d-printed-earthquake-resistant-railway-platform-modular-design-can-be-built-overnight-made-up-of-just-two-parts</link>
+      <guid isPermaLink="false">https://www.tomshardware.com/3d-printing/japanese-rail-company-reveals-3d-printed-earthquake-resistant-railway-platform-modular-design-can-be-built-overnight-made-up-of-just-two-parts</guid>
+      <pubDate>Thu, 10 Dec 2026 20:53:31 +0700</pubDate>
+      <description>&lt;p&gt;กลุ่มบริษัทรถไฟญี่ปุ่นประกอบด้วย JR West, JR West Innovations และ Serendix ร่วมกันพัฒนาชานชาลาสถานีรถไฟพิมพ์ 3 มิติที่ออกแบบให้มีความแข็งแรงทนทานต่อแผ่นดินไหว ชานชาลานี้ใช้กระบวนการโมดูลาร์โดยพิมพ์ชิ้นส่วนหลักออกมาเพียงสองแบบที่สามารถนำมาประกอบเข้าด้วยกันได้อย่างรวดเร็วในช่วงเวลากลางคืนที่รถไฟไม่ให้บริการ การออกแบบยังมีพื้นที่รองรับการเดินท่อและสายไฟใต้ดิน รวมถึงช่วยให้วิศวกรตรวจสอบและซ่อมบำรุงได้ง่าย เทคโนโลยีนี้ช่วยให้การสร้างหรือขยายสถานีรถไฟทำได้เสร็จสิ้นอย่างรวดเร็วภายในข้ามคืน&lt;/p&gt;&lt;p&gt;ที่มา: Tom&amp;#x27;s Hardware&lt;/p&gt;</description>
+      <enclosure url="https://cdn.mos.cms.futurecdn.net/Z4E8rb9FBGQtewSqLKzRQS-1920-80.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.mos.cms.futurecdn.net/Z4E8rb9FBGQtewSqLKzRQS-1920-80.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] FilaDC i10 ตู้เก็บฟิล์มพิมพ์ 3 มิติ 10 ม้วนโดยไม่ต้องใช้ความร้อน</title>
+      <link>https://3dprintingindustry.com/news/review-sunlu-and-inslogic-filadc-i10-keeps-ten-spools-print-ready-without-heat-290204/</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/review-sunlu-and-inslogic-filadc-i10-keeps-ten-spools-print-ready-without-heat-290204/</guid>
+      <pubDate>Thu, 10 Dec 2026 20:31:10 +0700</pubDate>
+      <description>&lt;p&gt;SUNLU และ INSLOGIC ร่วมกันพัฒนา FilaDC i10 ตู้เก็บฟิล์ม 3 มิติความจุ 10 ม้วนที่ไม่ใช้ความร้อนในการอบแห้ง แต่ใช้ระบบหมุนเวียนอากาศผ่านสารดูดความชื้นแบบ molecular sieve ที่อุณหภูมิห้อง พร้อมระบบฟื้นสภาพสารดูดความชื้นอัตโนมัติด้วยความร้อน ทำให้ไม่ต้องเปลี่ยนซองซิลิเจล ผู้ใช้สามารถตั้งค่าความชื้นสัมพัทธ์ได้ระหว่าง 10% ถึง 55% RH ตู้มีขนาดกะทัดรัด กินไฟน้อยเพราะไม่ต้องเผาความร้อนกับตัวฟิล์มซ้ำ ๆ ช่วยป้องกันฟิล์มประเภทดูดความชื้นง่าย เช่น PA6-CF, TPU และ PC ไม่ให้เสื่อมสภาพและพร้อมใช้งานตลอดเวลาในราคาจำหน่ายประมาณ 199.99 ดอลลาร์&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/app/uploads/2026/12/machine-scaled.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/app/uploads/2026/12/machine-scaled.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3DPrint.com] ออสเตรเลียทุ่มงบหนุนโรงงาน 3 มิติโลหะและเซรามิกสำหรับยุทโธปกรณ์</title>
+      <link>https://3dprint.com/338092/australia-boosts-3d-printing-for-munitions-with-10-million-grant/</link>
+      <guid isPermaLink="false">https://3dprint.com/338092/australia-boosts-3d-printing-for-munitions-with-10-million-grant/</guid>
+      <pubDate>Thu, 10 Dec 2026 20:30:12 +0700</pubDate>
+      <description>&lt;p&gt;รัฐบาลรัฐควีนส์แลนด์ ประเทศออสเตรเลีย มอบเงินสนับสนุน 10 ล้านดอลลาร์ให้แก่บริษัท NIOA เพื่อสร้างโรงงานพิมพ์ 3 มิติขนาดอุตสาหกรรมมูลค่า 19 ล้านดอลลาร์ ที่โรงงานผลิตกระสุน Rheinmetall NIOA Munitions ในเมืองแมรีโบโรห์ โรงงานแห่งนี้จะมีกำลังการผลิตทั้งเซรามิกและโลหะระดับอุตสาหกรรมด้วยเทคโนโลยี additive manufacturing เพื่อผลิตชิ้นส่วนขั้นสูงสำหรับยุทโธปกรณ์ มิสไซล และโดรน โครงการนี้คาดว่าจะพร้อมปฏิบัติการเต็มรูปแบบภายในปลายปี 2028 เพื่อเสริมสร้างขีดความสามารถด้านการผลิตทางทหารภายในประเทศ&lt;/p&gt;&lt;p&gt;ที่มา: 3DPrint.com&lt;/p&gt;</description>
+      <enclosure url="https://3dprint.com/wp-content/uploads/2026/12/rhein2.jpeg" type="image/png" length="0" />
+      <media:content url="https://3dprint.com/wp-content/uploads/2026/12/rhein2.jpeg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Hackaday] Faradaic เครื่องพิมพ์ 3 มิติระบบหลายหัวพิมพ์และชุบทองแดง</title>
+      <link>https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/</link>
+      <guid isPermaLink="false">https://hackaday.com/2026/12/10/faradaic-printer-extrudes-electroplates/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:19:41 +0700</pubDate>
+      <description>&lt;p&gt;Johnson Che นักพัฒนาได้สร้างเครื่องพิมพ์ 3 มิติ Voron ดัดแปลงพิเศษในชื่อ Faradaic ที่ติดตั้งหัวพิมพ์หลากหลายรูปแบบรวมถึงแอร์บรัชสำหรับพ่นสีแกรไฟต์ ตัวจ่ายอิเล็กโทรไลต์ และหัวชุบโลหะด้วยไฟฟ้าควบคู่ไปกับหัวฉีดพลาสติกแบบเดิม เป้าหมายคือการพิมพ์ชิ้นงานและสร้างวงจรไฟฟ้าบนวัตถุ 3 มิติโดยการพ่นสีแกรไฟต์และชุบทองแดงทับเพื่อลดความต้านทานไฟฟ้าลงราว 50% เครื่องพิมพ์นี้ใช้ปั๊มรีดท่อและมอเตอร์ควบคุมการป้อนลวดทองแดงเพื่อจำลองวงจรบนชั้นชิ้นงาน นับเป็นโปรเจกต์ที่ผลักดันขีดจำกัดของเครื่องพิมพ์ 3 มิติแบบหลายหัวพิมพ์ให้ก้าวไปอีกขั้น&lt;/p&gt;&lt;p&gt;ที่มา: Hackaday&lt;/p&gt;</description>
+      <enclosure url="https://hackaday.com/wp-content/uploads/2026/12/single-layer.jpg" type="image/png" length="0" />
+      <media:content url="https://hackaday.com/wp-content/uploads/2026/12/single-layer.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Bambu Lab Blog] โรงพยาบาลในจีนใช้เครื่องพิมพ์ Bambu Lab ช่วยวางแผนผ่าตัด</title>
+      <link>https://blog.bambulab.com/when-every-millimeter-counts-how-bambu-lab-printers-help-surgeons-in-zhengzhou-plan-their-operations/</link>
+      <guid isPermaLink="false">https://blog.bambulab.com/when-every-millimeter-counts-how-bambu-lab-printers-help-surgeons-in-zhengzhou-plan-their-operations/</guid>
+      <pubDate>Thu, 10 Dec 2026 14:47:15 +0700</pubDate>
+      <description>&lt;p&gt;ศูนย์การพิมพ์ 3 มิติทางการแพทย์แห่งมณฑลเหอหนาน ณ โรงพยาบาลในเครือแห่งแรกของมหาวิทยาลัยเจิ้งโจว ได้นำเครื่องพิมพ์ 3 มิติเดสก์ท็อป Bambu Lab X1C และ H2D มาเสริมทัพเครื่องจักรอุตสาหกรรมขนาดใหญ่ เพื่อให้แพทย์สามารถพิมพ์คู่มือผ่าตัดและโมเดลกายวิภาคเฉพาะบุคคลได้อย่างรวดเร็วในแผนก เครื่องพิมพ์ X1C รองรับความละเอียดชั้นพิมพ์สูงสุด 0.08 มิลลิเมตร ช่วยให้การพิมพ์ไกด์นำเข็มเจาะเลือดคั่งในสมองมีความแม่นยำสูง ขณะที่รุ่น H2D มีพื้นที่พิมพ์ใหญ่และรองรับการพิมพ์หลายสี ช่วยจำลองอวัยวะเสมือนจริงให้แพทย์วางแผนการผ่าตัดได้อย่างแม่นยำรวดเร็วโดยไม่ต้องรอคิวจากศูนย์กลาง&lt;/p&gt;&lt;p&gt;ที่มา: Bambu Lab Blog&lt;/p&gt;</description>
+      <enclosure url="https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/Zhengzhou-University-07.png" type="image/png" length="0" />
+      <media:content url="https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/Zhengzhou-University-07.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] รายชื่อผู้เข้าชิงรางวัลเครื่องพิมพ์ 3 มิติ FFF ยอดเยี่ยมปี 2026</title>
+      <link>https://3dprintingindustry.com/news/the-best-desktop-fff-3d-printers-of-2026-the-3dpi-awards-shorlist-290181/</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/the-best-desktop-fff-3d-printers-of-2026-the-3dpi-awards-shorlist-290181/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:52:53 +0700</pubDate>
+      <description>&lt;p&gt;รางวัล 3D Printing Industry Awards ประจำปี 2026 ได้ประกาศรายชื่อ 10 เครื่องพิมพ์เดสก์ท็อป FFF สุดยอดแห่งปี ซึ่งสะท้อนถึงการแข่งขันในตลาดที่มุ่งเน้นระบบจัดการเส้นใยอัตโนมัติ ความคุ้มค่าของวัสดุ และการรองรับโพลิเมอร์ทางวิศวกรรม โดยมีรุ่นเด่นอย่าง Bambu Lab H2D ที่รวมหัวพิมพ์คู่เข้ากับการเลเซอร์และตัดชิ้นงานในเครื่องเดียว มีพื้นที่พิมพ์รวม 350x320x325 มิลลิเมตร และ Prusa Research CORE One+ ที่มาพร้อมระบบเปลี่ยนหัวพิมพ์อัตโนมัติ INDX รองรับการใช้วัสดุหลากหลายชนิดเพื่อยกระดับงานพิมพ์ระดับโปร&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/app/uploads/2026/11/2026-3DPI-Awards-Vote-Now.png" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/app/uploads/2026/11/2026-3DPI-Awards-Vote-Now.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3D Printing Industry] Johns Hopkins พัฒนาวิธีพิมพ์ 3 มิติกำแพงบางระดับ 27 ไมครอน</title>
+      <link>https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/</link>
+      <guid isPermaLink="false">https://3dprintingindustry.com/news/johns-hopkins-develops-3d-printing-method-for-27-micron-walls-290187/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:45:58 +0700</pubDate>
+      <description>&lt;p&gt;นักวิจัยจากมหาวิทยาลัย Johns Hopkins พัฒนากระบวนการพิมพ์ 3 มิติแบบ line-extrusion (LE3DP) ที่สามารถสร้างผนังบางเฉียบขนาด 27 ไมครอน พร้อมลดความขรุขระของพื้นผิวลงถึง 78% วิธีการนี้ใช้หัวฉีดพิเศษที่มีช่องทางจ่ายเรซินหลายช่องร่วมกับอ่างเจลหนืด (carbomer gel) เพื่อพยุงโครงสร้างวัสดุขณะพิมพ์ไม่ให้เสียรูป ทีมงานได้ทดลองสร้างโครงสร้างตาข่ายหกเหลี่ยมและรูปทรงเรขาคณิตที่เข้ากันได้ทั้งเรซินแข็งและยืดหยุ่น ช่วยก้าวข้ามข้อจำกัดเดิมในการพิมพ์ชิ้นงานโครงสร้างผนังบางที่มีอัตราส่วนความแข็งต่อน้ำหนักสูง&lt;/p&gt;&lt;p&gt;ที่มา: 3D Printing Industry&lt;/p&gt;</description>
+      <enclosure url="https://3dprintingindustry.com/app/uploads/2026/12/Line-Extrusion-Nozzle-Types-980x654-1.jpg" type="image/png" length="0" />
+      <media:content url="https://3dprintingindustry.com/app/uploads/2026/12/Line-Extrusion-Nozzle-Types-980x654-1.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Hackaday] ชุดสาธิตกลไก CoreXY พิมพ์ 3 มิติได้เอง</title>
+      <link>https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/</link>
+      <guid isPermaLink="false">https://hackaday.com/2026/12/09/printable-corexy-demo-shows-you-the-ropes/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:38 +0700</pubDate>
+      <description>&lt;p&gt;ผู้ใช้ชื่อ PeithonKing ออกแบบชุดสาธิตการเคลื่อนที่แบบ CoreXY สำหรับเครื่องพิมพ์ 3 มิติ เพื่อช่วยให้เข้าใจการทำงานของสายพานและรอกได้ง่ายขึ้น ชิ้นส่วนทั้งหมดสามารถพิมพ์ 3 มิติได้เองโดยไม่ต้องใช้ตลับลูกปืนจิ๋วหรือฮาร์ดแวร์เสริม ตัวเครื่องใช้ปุ่มหมุนสองปุ่มจำลองการเคลื่อนที่แทนมอเตอร์สเต็ปเปอร์ นอกจากนี้ยังเขียนสคริปต์ด้วย OpenSCAD เพื่อให้ผู้ใช้สามารถปรับแต่งและจำลองการเคลื่อนที่ผ่านหน้าจอ Customizer ได้ทันทีโดยไม่ต้องพิมพ์ชิ้นงานจริง ช่วยให้ผู้ที่สนใจระบบ CoreXY เห็นภาพการทำงานชัดเจนยิ่งขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Hackaday&lt;/p&gt;</description>
+      <enclosure url="https://hackaday.com/wp-content/uploads/2026/12/3dpxy_feat.jpg" type="image/png" length="0" />
+      <media:content url="https://hackaday.com/wp-content/uploads/2026/12/3dpxy_feat.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3Dnatives] เปิดโหวตสตาร์ทอัพยอดเยี่ยมด้านการพิมพ์ 3 มิติ ประจำปี 2026</title>
+      <link>https://www.3dnatives.com/en/3dnatives-startup-2026-10122026/</link>
+      <guid isPermaLink="false">https://www.3dnatives.com/en/3dnatives-startup-2026-10122026/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:01:34 +0700</pubDate>
+      <description>&lt;p&gt;เว็บไซต์ 3Dnatives จัดโครงการคัดเลือกและสัมภาษณ์สตาร์ทอัพที่มีนวัตกรรมโดดเด่นด้านการพิมพ์ 3 มิติและเทคโนโลยีการผลิตแบบเพิ่มเนื้อวัสดุในแต่ละเดือน สำหรับปี 2026 นี้ มีการนำเสนอผลงานที่น่าสนใจ เช่น การพิมพ์แบตเตอรี่ในรูปทรงเฉพาะตัวเพื่อให้เข้ากับพื้นที่ใช้งานต่างๆ และเปิดให้ผู้อ่านร่วมโหวตสตาร์ทอัพที่ชื่นชอบ ข้อมูลจากต้นทางระบุรายละเอียดจำกัดเพียงการเชิญชวนร่วมโหวตเท่านั้น&lt;/p&gt;&lt;p&gt;ที่มา: 3Dnatives&lt;/p&gt;</description>
+      <enclosure url="https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/startup-of-the-year.jpg" type="image/png" length="0" />
+      <media:content url="https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/startup-of-the-year.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Tom's Hardware] Lego เริ่มผลิตชิ้นส่วนพิมพ์ 3 มิติสำหรับใส่ในชุดตัวต่อ</title>
+      <link>https://www.tomshardware.com/3d-printing/lego-is-mass-producing-3d-printed-pieces-to-add-to-its-sets-next-offering-includes-nylon-3d-printed-functional-clock-piece-with-moving-hands</link>
+      <guid isPermaLink="false">https://www.tomshardware.com/3d-printing/lego-is-mass-producing-3d-printed-pieces-to-add-to-its-sets-next-offering-includes-nylon-3d-printed-functional-clock-piece-with-moving-hands</guid>
+      <pubDate>Thu, 10 Dec 2026 04:00:00 +0700</pubDate>
+      <description>&lt;p&gt;Lego เตรียมเพิ่มการใช้ชิ้นส่วนที่ผลิตด้วยเทคโนโลยีการพิมพ์ 3 มิติในชุดตัวต่ออย่างเป็นทางการ โดยล่าสุดเตรียมใส่ไว้ในชุด 11391 Clock Tower ซึ่งมีฟังก์ชันนาฬิกาเคลื่อนไหวได้จริงผ่านอัตราทดเกียร์ 1:12 ชิ้นส่วนเหล่านี้ผลิตด้วยเทคโนโลยี SLS โดยใช้วัสดุผงโพลิเมอร์ประเภท PA12 เพื่อให้ได้ชิ้นงานที่แข็งแรงทนทานและรับแรงได้ทุกทิศทาง ต่างจากการพิมพ์ FDM หรือ SLA ทั่วไปที่ไม่เหมาะกับชิ้นส่วนขนาดเล็กที่มีกลไกซับซ้อน นอกจากนี้ Lego ยังได้เปิดศูนย์นวัตกรรมการผลิต ณ เมืองบิลลุนด์ ประเทศเดนมาร์ก เพื่อพัฒนาระบบการพิมพ์ 3 มิติสำหรับผลิตชิ้นส่วนที่ซับซ้อนซึ่งไม่สามารถทำแม่พิมพ์ฉีดพลาสติกได้&lt;/p&gt;&lt;p&gt;ที่มา: Tom&amp;#x27;s Hardware&lt;/p&gt;</description>
+      <enclosure url="https://cdn.mos.cms.futurecdn.net/cUACGPKnNMwRv48RokTXwG-1920-80.png" type="image/png" length="0" />
+      <media:content url="https://cdn.mos.cms.futurecdn.net/cUACGPKnNMwRv48RokTXwG-1920-80.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Tom's Hardware] Anycubic Photon P1 ลดราคาพิเศษบน Amazon เหลือ 449.99 ดอลลาร์</title>
+      <link>https://www.tomshardware.com/3d-printing/save-usd340-on-this-anycubic-resin-3d-printer-now-at-its-lowest-ever-price-huge-43-percent-discount-on-this-prosumer-machine-packed-with-features-including-a-heated-vat-and-14k-screen-for-just-usd449-99</link>
+      <guid isPermaLink="false">https://www.tomshardware.com/3d-printing/save-usd340-on-this-anycubic-resin-3d-printer-now-at-its-lowest-ever-price-huge-43-percent-discount-on-this-prosumer-machine-packed-with-features-including-a-heated-vat-and-14k-screen-for-just-usd449-99</guid>
+      <pubDate>Wed, 09 Dec 2026 21:24:27 +0700</pubDate>
+      <description>&lt;p&gt;เครื่องพิมพ์เรซิน 3 มิติ Anycubic Photon P1 จัดโปรโมชันลดราคา 43 เปอร์เซ็นต์บน Amazon เหลือ 449.99 ดอลลาร์สหรัฐ ถือเป็นราคาต่ำที่สุดนับตั้งแต่เปิดตัว เครื่องรุ่นนี้มาพร้อมหน้าจอสัมผัสขนาด 4.5 นิ้ว พื้นที่พิมพ์ขนาด 223 คูณ 126 คูณ 230 มิลลิเมตร และจอ LCD โมโนโครมความละเอียด 14K ที่มีความแม่นยำ 34 ไมครอน จุดเด่นคือมีระบบถังเรซินแบบทำความร้อนได้สูงสุด 40 องศาเซลเซียสเหมาะกับสภาพอากาศหนาว และเทคโนโลยี Wave Release ช่วยลดแรงดึงระหว่างพิมพ์ลง 60 เปอร์เซ็นต์ นอกจากนี้ยังมีชุดอัปเกรดเสริมสำหรับพิมพ์สองสีหรือสองวัสดุพร้อมกันในราคาชุดละ 519.18 ดอลลาร์สหรัฐ&lt;/p&gt;&lt;p&gt;ที่มา: Tom&amp;#x27;s Hardware&lt;/p&gt;</description>
+      <enclosure url="https://cdn.mos.cms.futurecdn.net/wMcd4sZetiX4zJdqccuoiV-1920-80.png" type="image/png" length="0" />
+      <media:content url="https://cdn.mos.cms.futurecdn.net/wMcd4sZetiX4zJdqccuoiV-1920-80.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[3Dnatives] Hi3D เปิดตัว AI V3.0 Flash แปลงภาพเป็นโมเดลพิมพ์ 3 มิติใน 18 วินาที</title>
+      <link>https://www.3dnatives.com/en/hi3d-ai-v3-flash-printable-3d-models-09122026/</link>
+      <guid isPermaLink="false">https://www.3dnatives.com/en/hi3d-ai-v3-flash-printable-3d-models-09122026/</guid>
+      <pubDate>Wed, 09 Dec 2026 21:00:35 +0700</pubDate>
+      <description>&lt;p&gt;บทความกล่าวถึงความท้าทายในการใช้ปัญญาประดิษฐ์สร้างไฟล์ 3 มิติจากภาพถ่าย ซึ่งมักประสบปัญหาไฟล์ไม่พร้อมสำหรับการนำไปพิมพ์จริง ทาง Hi3D จึงได้พัฒนา AI รุ่นใหม่เพื่อแก้ไขปัญหานี้โดยเฉพาะ ข้อมูลจากต้นทางระบุรายละเอียดจำกัดเพียงการเกริ่นนำถึงการเปิดตัวเทคโนโลยีดังกล่าวเท่านั้น&lt;/p&gt;&lt;p&gt;ที่มา: 3Dnatives&lt;/p&gt;</description>
+      <enclosure url="https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Hi3D-AI-V3.0-Flash-Cover-1.jpg" type="image/png" length="0" />
+      <media:content url="https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Hi3D-AI-V3.0-Flash-Cover-1.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Bambu Lab Blog] USSA Design เปิดตัว VAULT ระบบจัดเก็บของในเวิร์กช็อปด้วยพิมพ์ 3 มิติ</title>
+      <link>https://blog.bambulab.com/start-small-how-ussa-design-created-a-3d-printed-storage-system-that-grows-with-the-workshop/</link>
+      <guid isPermaLink="false">https://blog.bambulab.com/start-small-how-ussa-design-created-a-3d-printed-storage-system-that-grows-with-the-workshop/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:32:28 +0700</pubDate>
+      <description>&lt;p&gt;USSA Design พัฒนา VAULT ระบบจัดเก็บอุปกรณ์งานช่างแบบโมดูลาร์ที่ผู้ใช้งานสามารถดาวน์โหลดไฟล์ไปพิมพ์ 3 มิติและขยายขนาดเพิ่มได้ตามต้องการ ทีมงานใช้เครื่องพิมพ์ Bambu Lab และซอฟต์แวร์ Bambu Studio ในการทำซ้ำและปรับปรุงต้นแบบอย่างรวดเร็ว ตัวชิ้นงานถูกออกแบบทิศทางการพิมพ์และค่า tolerance ให้ประกอบเข้ากันได้แบบ press-fit อย่างแน่นหนา แนวคิดนี้ช่วยให้คนทำเวิร์กช็อปสามารถค่อย ๆ พิมพ์กล่องหรือลิ้นชักเพิ่มทีละชิ้นตามความจำเป็นในการใช้งานโดยไม่ต้องจัดระเบียบครั้งใหญ่ทั้งหมดในรอบเดียว&lt;/p&gt;&lt;p&gt;ที่มา: Bambu Lab Blog&lt;/p&gt;</description>
+      <enclosure url="https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/CS-01.jpg" type="image/png" length="0" />
+      <media:content url="https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/CS-01.jpg" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

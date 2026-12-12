@@ -1,0 +1,166 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Reddit เทคภาษาไทย</title>
+    <link>https://www.reddit.com/r/technology/</link>
+    <description>สรุปโพสต์ยอดนิยมประจำวันจาก r/technology, r/gadgets, r/LocalLLaMA และ r/Android เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 12 Dec 2026 09:04:14 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/reddit.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[r/technology] ดีไซเนอร์เกม Big Walk เรียกร้องคว่ำบาตร Xbox บนเวที The Game Awards</title>
+      <link>https://www.reddit.com/r/technology/comments/1yi3qs0/big_walk_designer_tells_gamers_to_boycott_xbox/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1yi3qs0/big_walk_designer_tells_gamers_to_boycott_xbox/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:29:28 +0700</pubDate>
+      <description>&lt;p&gt;เจค สตราสเซอร์ โคฟาวเดอร์และดีไซเนอร์จาก House House ใช้เวทีงาน The Game Awards ช่วงรับรางวัลพูดรณรงค์ให้ฟรีปาเลสไตน์ พร้อมกระตุ้นให้เกมเมอร์ยกเลิกบริการ Game Pass และคว่ำบาตร Xbox ทีมพัฒนาเคยประกาศก่อนหน้านี้แล้วว่าจะไม่ลงเกม Big Walk บนแพลตฟอร์ม Xbox จนกว่าไมโครซอฟท์จะหยุดเกี่ยวข้องกับการถูกคว่ำบาตร เหตุการณ์นี้สร้างความประหลาดใจและเสียงเชียร์จากผู้ชมบางส่วนในงาน ขณะที่ความเห็นในกระทู้มองว่าเป็นการกระทำที่กล้าหาญและสมเหตุสมผล&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 11893 · 💬 2907&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/pd5iTiL6r7K69Fa8V2aRQAFQgtdey5Y1F2Q4nuQniGU.png?auto=webp&amp;s=808a32b977f2cab23b4561f79c0b4df3f5c10706" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/pd5iTiL6r7K69Fa8V2aRQAFQgtdey5Y1F2Q4nuQniGU.png?auto=webp&amp;s=808a32b977f2cab23b4561f79c0b4df3f5c10706" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] ช่องโหว่รุนแรงบน Windows ถูกแฮกเกอร์โจมตีเป็นวงกว้าง</title>
+      <link>https://www.reddit.com/r/technology/comments/1yi2mkz/critical_windows_vulnerability_is_under_mass/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1yi2mkz/critical_windows_vulnerability_is_under_mass/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:27:32 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้พูดถึงช่องโหว่ความปลอดภัยระดับวิกฤตใน Microsoft IIS ASP.NET บนระบบ Windows ที่กำลังถูกแฮกเกอร์ฉวยโอกาสโจมตีอย่างหนักทั่วโลก ข่าวระบุว่าช่องโหว่นี้มีความรุนแรงสูงสุดถึง 9.8 เต็ม 10 และถูกใช้เจาะระบบคลาวด์เพื่อขโมยข้อมูลหรือติดตั้งมัลแวร์ ทาง Microsoft ได้ออกแพตช์อัปเดตแล้ว แต่ผู้เชี่ยวชาญเตือนว่าระบบใดที่ยังไม่ได้อัปเดตควรถูกตีว่าโดนแฮกไปแล้วเรียบร้อย สมาชิกในชุมชนมองว่าเป็นสถานการณ์ที่อันตรายมากเพราะมีโค้ดโจมตีแบบสำเร็จรูปเผยแพร่สู่สาธารณะแล้ว&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 7597 · 💬 618&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/w8YCaglt01DVzOSDwYhVt9sHHykhGBPWLtI8lbzHhmo.jpeg?auto=webp&amp;s=df555e2577d23949dc945bf8072e3c53e8b713cf" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/w8YCaglt01DVzOSDwYhVt9sHHykhGBPWLtI8lbzHhmo.jpeg?auto=webp&amp;s=df555e2577d23949dc945bf8072e3c53e8b713cf" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] ผู้บริหาร Microsoft เตือน AI อาจป่วนระบบโครงสร้างพื้นฐาน</title>
+      <link>https://www.reddit.com/r/technology/comments/1yiopw6/microsoft_president_warns_ai_could_disrupt/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1yiopw6/microsoft_president_warns_ai_could_disrupt/</guid>
+      <pubDate>Sat, 12 Dec 2026 05:49:52 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้นำเสนอข่าวคำเตือนจากประธานบริษัท Microsoft เกี่ยวกับความเสี่ยงที่ปัญญาประดิษฐ์อาจเข้ามาสร้างความปั่นป่วนให้กับระบบโครงสร้างพื้นฐานสำคัญ เช่น อาหาร น้ำประปา และพลังงาน ภายในระยะเวลา 60 วันข้างหน้า เนื้อหาจากลิงก์ระบุเพียงสั้น ๆ ไม่มีรายละเอียดเชิงลึกเพิ่มเติมเนื่องจากข้อมูลมีจำกัด&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 6589 · 💬 1364&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[r/technology] แฮกเกอร์ทำพาสปอร์ตบุคคลสำคัญรั่วไหลบนอินเทอร์เน็ต</title>
+      <link>https://www.reddit.com/r/technology/comments/1yiap3y/hackers_post_harry_and_meghans_passports_online/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1yiap3y/hackers_post_harry_and_meghans_passports_online/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:48:27 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้พูดถึงเหตุการณ์แฮกเกอร์นำภาพหนังสือเดินทางของบุคคลสำคัญระดับโลก เช่น แฮร์รี่และเมแกน, บิล เกตส์, และแซม อัลต์แมน ไปโพสต์ประจานบนเว็บไซต์ ข้อมูลระบุว่าช่องโหว่นี้เกิดขึ้นจากระบบตรวจคนเข้าเมืองของประเทศไนจีเรียที่เปิดให้เข้าถึงข้อมูลคำขอพาสปอร์ตและวีซ่าจำนวนมาก โดยมีนักวิจัยด้านความปลอดภัยเป็นผู้พบช่องโหว่และแจ้งทางการสหรัฐฯ ให้ช่วยประสานงานแก้ไข สมาชิกในกระทู้ต่างพากันวิพากษ์วิจารณ์เรื่องการใช้คำนำหน้าชื่อในพาสปอร์ตของบุคคลชั้นสูงเหล่านี้ว่ามีความแปลกประหลาด&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 3836 · 💬 286&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/UrOfyi4mwQNelAc4heWPo3r1xmAlP5PrYMQvhfovkLE.jpeg?auto=webp&amp;s=55d0adbed614ced28bb7bc592bb50ce295a1c288" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/UrOfyi4mwQNelAc4heWPo3r1xmAlP5PrYMQvhfovkLE.jpeg?auto=webp&amp;s=55d0adbed614ced28bb7bc592bb50ce295a1c288" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] สมาชิกรัฐสภาสหรัฐฯ กล่าวหา Larry Ellison เรื่องการทุจริต</title>
+      <link>https://www.reddit.com/r/technology/comments/1yiegy5/republican_and_democrat_lawmakers_accuse_skydance/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1yiegy5/republican_and_democrat_lawmakers_accuse_skydance/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:37:59 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้รายงานข่าวสมาชิกรัฐสภาสหรัฐฯ ทั้งจากพรรครีพับลิกันและเดโมแครต ออกมากล่าวหา Larry Ellison มหาเศรษฐีเจ้าของบริษัท Skydance และผู้บริหาร Oracle ว่ามีความผิดฐานฉ้อโกงและบริหารงานผิดพลาด ประเด็นหลักมาจากระบบบันทึกสุขภาพทหารผ่านศึกที่บริษัท Oracle พัฒนาขึ้นมาแล้วประสบความล้มเหลวอย่างหนักจนทำให้มีผู้เสียชีวิต แถมยังมีค่าใช้จ่ายสูงเกินจริงและความสัมพันธ์อันดีกับนักการเมือง ความเห็นในกระทู้ส่วนใหญ่รุมวิจารณ์การทำงานของซอฟต์แวร์จากค่าย Oracle ว่ามีปัญหาเรื้อรังมานานหลายสิบปี&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 2983 · 💬 61&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[r/technology] ผลวิจัยชี้กระแสโซเชียลโจมตีลอนดอนส่วนใหญ่มาจากสหรัฐฯ</title>
+      <link>https://www.reddit.com/r/technology/comments/1yi06dp/half_of_london_has_fallen_content_on_social_media/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1yi06dp/half_of_london_has_fallen_content_on_social_media/</guid>
+      <pubDate>Fri, 11 Dec 2026 09:18:19 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้นำเสนอผลการศึกษาใหม่ที่พบว่าเกือบครึ่งหนึ่งของโพสต์ในโซเชียลมีเดียที่กล่าวหาว่ากรุงลอนดอนเต็มไปด้วยอาชญากรรมและความรุนแรง แท้จริงแล้วถูกโพสต์โดยบัญชีผู้ใช้ที่อยู่ในสหรัฐอเมริกา ข้อมูลระบุว่าเมืองหลวงของอังกฤษกำลังเผชิญกับข่าวปลอมและวาทกรรมบิดเบือนอย่างหนัก ทั้งที่สถิติอาชญากรรมจริง ๆ กำลังลดลง ทางการลอนดอนจึงเตรียมงบประมาณก้อนใหญ่เพื่อกู้ชื่อเสียงและการท่องเที่ยวกลับคืนมา ความเห็นในกระทู้เปรียบเทียบว่าเมืองใหญ่ในที่อื่น ๆ ก็มักจะเจอข่าวโจมตีลักษณะนี้จากคนต่างพื้นที่เช่นกัน&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 2503 · 💬 322&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/15EJBjrRt4osYMcVtG1QaLI5rxdzx_Ia9oNUo9SHHl4.jpeg?auto=webp&amp;s=58d8e13970b40364d7f19d5c46ee19c6cca729e7" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/15EJBjrRt4osYMcVtG1QaLI5rxdzx_Ia9oNUo9SHHl4.jpeg?auto=webp&amp;s=58d8e13970b40364d7f19d5c46ee19c6cca729e7" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] ธนาคารสหรัฐฯ 8 แห่งทำข้อมูลเลขประกันสังคมรั่วไหล</title>
+      <link>https://www.reddit.com/r/technology/comments/1yicddg/eight_us_banks_leaked_social_security_numbers_to/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1yicddg/eight_us_banks_leaked_social_security_numbers_to/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:08:13 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้พูดถึงรายงานข่าวที่ระบุว่าธนาคารขนาดใหญ่ของสหรัฐฯ 8 แห่ง ทำข้อมูลหมายเลขประกันสังคมของลูกค้าหลุดไปยังแพลตฟอร์มโซเชียลอย่าง Reddit และ X ปัญหาเกิดขึ้นจากการส่งข้อมูลให้แพลตฟอร์มโฆษณาเพื่อติดตามผู้ใช้งาน แม้ข้อมูลจะผ่านกระบวนการเข้ารหัสแบบ hash มาแล้วแต่ก็ยังสร้างความไม่พอใจให้กับผู้ใช้งานอย่างมาก ความเห็นในกระทู้เรียกร้องให้ผู้บริหารของบริษัทเหล่านี้ต้องได้รับโทษทางอาญาและควรมีกฎหมายแบนการซื้อขายข้อมูลส่วนบุคคลอย่างเด็ดขาด&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 2420 · 💬 124&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/G_0-mvB9PQllkEAciCmUH7pCnWrhyhOzV_SD3oXh8Go.jpeg?auto=webp&amp;s=0edd2c377bf68e6ea25a80f31d5a4c6138f43135" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/G_0-mvB9PQllkEAciCmUH7pCnWrhyhOzV_SD3oXh8Go.jpeg?auto=webp&amp;s=0edd2c377bf68e6ea25a80f31d5a4c6138f43135" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/technology] GitHub ยืนยันแฮกเกอร์เจาะระบบขโมยโค้ดและข้อมูลลูกค้า</title>
+      <link>https://www.reddit.com/r/technology/comments/1yifs5e/github_confirms_hackers_stole_4300_internal_repos/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/technology/comments/1yifs5e/github_confirms_hackers_stole_4300_internal_repos/</guid>
+      <pubDate>Fri, 11 Dec 2026 23:31:45 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้อ้างอิงลิงก์ข่าวการยืนยันจากแพลตฟอร์ม GitHub ว่าถูกแฮกเกอร์เจาะระบบและขโมย repository ภายในไปกว่า 4,300 รายการ รวมถึงข้อมูลของลูกค้าบางส่วนด้วย เนื้อหาจากต้นทางมีจำกัดจึงไม่มีรายละเอียดเชิงลึกเพิ่มเติมเกี่ยวกับวิธีการโจมตีหรือผลกระทบที่ชัดเจน&lt;/p&gt;&lt;p&gt;r/technology · ⬆ 2062 · 💬 74&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/vU_F9gXcmOMq9l7gA968CocBmHRcob8XEePWqg_aeF4.jpeg?auto=webp&amp;s=95e942ad75e24e77dcd7d5217c3ccf336969a6e0" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/vU_F9gXcmOMq9l7gA968CocBmHRcob8XEePWqg_aeF4.jpeg?auto=webp&amp;s=95e942ad75e24e77dcd7d5217c3ccf336969a6e0" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/gadgets] รถไมโครแวนติดระบบปั่นจักรยานทางเลือกใหม่ในเมืองใหญ่</title>
+      <link>https://www.reddit.com/r/gadgets/comments/1yiehod/slim_micro_van_powerpedals_its_way_through_city/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/gadgets/comments/1yiehod/slim_micro_van_powerpedals_its_way_through_city/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:38:51 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้แนะนำยานพาหนะส่งของรุ่นใหม่ชื่อ Pedal 4 จากบริษัท Minimal ในอังกฤษ ซึ่งผสมผสานระหว่างรถตู้ส่งของขนาดเล็กกับจักรยานไฟฟ้าเข้าด้วยกัน รถคันนี้มี 4 ล้อ บรรทุกของได้น้ำหนักมากและมีพื้นที่จุของเยอะ ช่วยแก้ปัญหาการจราจรติดขัดแถมยังมีต้นทุนการใช้งานถูกกว่ารถตู้ทั่วไปหลายเท่าตัว ผู้ใช้งานในกระทู้ถกเถียงกันว่ารถคันนี้แทบไม่มีประตูที่มิดชิดจึงอาจป้องกันฝนได้ไม่ดีนัก และมองว่ามันถูกออกแบบมาเพื่อหลบเลี่ยงข้อกฎหมายเกี่ยวกับยานพาหนะ&lt;/p&gt;&lt;p&gt;r/gadgets · ⬆ 78 · 💬 5&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/s4K8Aml9pFPCxC23M91n696VnebufCvddfyyLMItsy4.jpeg?auto=webp&amp;s=01b1e72fbf7057bd9c908f13f8fa43a32ea7a83e" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/s4K8Aml9pFPCxC23M91n696VnebufCvddfyyLMItsy4.jpeg?auto=webp&amp;s=01b1e72fbf7057bd9c908f13f8fa43a32ea7a83e" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/gadgets] ภาพหลุดหลอดไฟ IKEA รุ่น Spegelbankt และ Klolanke</title>
+      <link>https://www.reddit.com/r/gadgets/comments/1yiak0m/leaked_images_of_ikea_spegelbankt_and_klolanke/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/gadgets/comments/1yiak0m/leaked_images_of_ikea_spegelbankt_and_klolanke/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:40:42 +0700</pubDate>
+      <description>&lt;p&gt;มีภาพหลุดของผลิตภัณฑ์หลอดไฟรุ่นใหม่จาก IKEA ได้แก่ Spegelbankt และ Klolanke ปรากฏขึ้นบนโลกออนไลน์ ข้อมูลจากต้นทางมีจำกัดและยังไม่มีรายละเอียดทางเทคนิคหรือกำหนดการวางจำหน่ายที่ชัดเจน&lt;/p&gt;&lt;p&gt;r/gadgets · ⬆ 0 · 💬 5&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/hxczwVv18wTgnNne-U_ES55FTgIcgVNlgSjFN5_9D0U.jpeg?auto=webp&amp;s=a56f0742af2a83c0c2153a1390252f637da0501c" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/hxczwVv18wTgnNne-U_ES55FTgIcgVNlgSjFN5_9D0U.jpeg?auto=webp&amp;s=a56f0742af2a83c0c2153a1390252f637da0501c" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] กระแสความกังวลเรื่องการควบคุม AI แบบ open-source</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1yi9qw5/save_it/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1yi9qw5/save_it/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:56:55 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้แชร์ภาพและลิงก์ที่เกี่ยวข้องกับทิศทางของโมเดล AI แบบ open-weights ท่ามกลางกระแสการออกกฎหมายควบคุมในสหรัฐอเมริกา ผู้คนในกระทู้แสดงความเห็นว่าปัญหาการควบคุมนี้ดูเหมือนจะเกิดขึ้นเฉพาะกับประเทศสหรัฐฯ และนักการเมืองบางกลุ่มเท่านั้น ขณะที่คนส่วนใหญ่เชื่อว่าต่อให้มีมาตรการเข้มงวดแค่ไหน โมเดลโอเพนซอร์กก็ไม่มีวันตายและจะย้ายฐานไปยังแพลตฟอร์มทางเลือกอื่น ๆ นอกสหรัฐฯ แทน&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 1065 · 💬 209&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/al2lr6r56x6i1.jpeg?auto=webp&amp;s=7bbe03c81f41bf43000dc3b6553caea668349f96" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/al2lr6r56x6i1.jpeg?auto=webp&amp;s=7bbe03c81f41bf43000dc3b6553caea668349f96" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] อนาคตของโมเดล AI แบบ open-weights ภายใต้กฎหมายใหม่</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1yi8zs8/future_of_regulated_openweights/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1yi8zs8/future_of_regulated_openweights/</guid>
+      <pubDate>Fri, 11 Dec 2026 18:10:43 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้พูดถึงอนาคตของปัญญาประดิษฐ์แบบ open-weights โดยผู้โพสต์นำไปเปรียบเทียบกับยุคสมัยของการทำซอฟต์แวร์เถื่อนในอดีต หลังจากที่มีกระแสข่าวมาตรการควบคุมและร่างกฎหมายใหม่ ๆ ที่พยายามจำกัดการเข้าถึง AI พลังสูง เนื้อหาจากต้นทางมีจำกัดและเน้นเป็นการเปิดพื้นที่ให้สมาชิกเข้ามาพูดคุยแลกเปลี่ยนมุมมองกัน&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 957 · 💬 63&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/1lclkdk3yw6i1.png?auto=webp&amp;s=80f9199d7c0854f611b871f9873eeb551dad19bc" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/1lclkdk3yw6i1.png?auto=webp&amp;s=80f9199d7c0854f611b871f9873eeb551dad19bc" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] คู่มือรันโมเดล Qwen4-35B บนการ์ดจอ RTX 3060</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1yi5so0/guide_running_qwen435ba3b_at_up_to_195_toks/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1yi5so0/guide_running_qwen435ba3b_at_up_to_195_toks/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:36:57 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้แจกคู่มือและวิธีการตั้งค่าเพื่อรันโมเดลภาษาขนาดใหญ่อย่าง Qwen4-35B-A3B บนการ์ดจอระดับล่างอย่าง RTX 3060 (แรมการ์ดจอ 12GB และแรมเครื่อง 16GB) ให้สามารถทำงานได้ด้วยความเร็วสูง ผู้เขียนได้ทดสอบเปรียบเทียบการใช้ quant รูปแบบต่าง ๆ เช่น Unsloth และ GSQ เพื่อช่วยประหยัดแรมและเพิ่มความเร็วในการประมวลผล พร้อมทั้งแชร์คำสั่งและวิธีคอมไพล์ระบบด้วยตนเองสำหรับผู้ที่สนใจนำไปทำตาม&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 373 · 💬 88&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/ZHV6YWZidzF3djZpMQlwUm-TRKjXBUiPm3Ole8J5AhcRsWCf3ThoMtEZRA4Y.png?format=pjpg&amp;auto=webp&amp;s=314ca71489d66a3a32aa9cfff02205211b324597" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/ZHV6YWZidzF3djZpMQlwUm-TRKjXBUiPm3Ole8J5AhcRsWCf3ThoMtEZRA4Y.png?format=pjpg&amp;auto=webp&amp;s=314ca71489d66a3a32aa9cfff02205211b324597" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] ร่างกฎหมายใหม่จ่อคุมเข้มการดาวน์โหลดและอัปโหลด AI</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1yichxu/pending_legislation_download_while_you_can/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1yichxu/pending_legislation_download_while_you_can/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:13:58 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เตือนภัยเกี่ยวกับร่างกฎหมายใหม่สองฉบับในสหรัฐฯ ได้แก่ TRACE Act และ SAFE AI Act ที่เตรียมบังคับให้แพลตฟอร์มอย่าง Hugging Face และ GitHub ต้องลงทะเบียนตัวตนของผู้ใช้งานที่ดาวน์โหลดหรืออัปโหลดโมเดล AI ขั้นสูง พร้อมกำหนดโทษปรับที่สูงมาก รวมถึงการจำกัดการปล่อยโมเดลและเพิ่มความรับผิดชอบทางกฎหมายแก่ผู้สร้าง สมาชิกในกระทู้ต่างพากันประชดประชันว่ามาตรการเหล่านี้จะยิ่งทำให้สหรัฐฯ ล้าหลังและเปิดช่องให้ฝ่ายตรงข้ามเข้าถึงเทคโนโลยีได้ง่ายกว่าเดิม&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 315 · 💬 143&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] เปิดตัว open-cascade ระบบโทรเสียง AI ทางเลือกใหม่แบบ local</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1yide9i/gemma431bpersonavoice_opencascade_opensource/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1yide9i/gemma431bpersonavoice_opencascade_opensource/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:53:05 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้นำเสนอ open-cascade ซึ่งเป็นระบบโทรเสียง speech-to-speech แบบโอเพนซอร์สที่รันบนฮาร์ดแวร์ส่วนตัวได้ 100% โดยไม่พึ่งพาคลาวด์หรือ API จากภายนอก ในการทดสอบแบบปิดตาพบว่าผู้เข้าร่วมทดสอบส่วนใหญ่เลือกใช้งานระบบนี้มากกว่า OpenAI GPT-Live เนื่องจากให้เสียงและความเป็นธรรมชาติที่เหมือนมนุษย์มากกว่า ผู้อ่านในกระทู้ส่วนใหญ่ชื่นชมความก้าวหน้าของโมเดล Gemma และมีการถกเถียงกันทางเทคนิคว่าระบบนี้ควรถูกเรียกว่า speech-to-speech แท้จริงหรือไม่ เพราะเบื้องหลังยังคงผ่านกระบวนการแปลงเสียงเป็นข้อความ ข้อความเป้นข้อความ และข้อความ เป็นเสียง&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 311 · 💬 38&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/cmVycml6N3IweTZpMQYNa36HO59KmfQ1OXw8CxntgIJbaG5MAspQjLF1jpNs.png?format=pjpg&amp;auto=webp&amp;s=532e6d4cabfbed0050ea86c84db7a5cd43577829" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/cmVycml6N3IweTZpMQYNa36HO59KmfQ1OXw8CxntgIJbaG5MAspQjLF1jpNs.png?format=pjpg&amp;auto=webp&amp;s=532e6d4cabfbed0050ea86c84db7a5cd43577829" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] จุดเริ่มต้นความเสื่อมถอยของโครงการ Pi</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1yi2kql/pi_enshittification_begins/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1yi2kql/pi_enshittification_begins/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:24:44 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นกระทู้สั้นที่พูดถึงประเด็นการเปลี่ยนแปลงของโปรเจกต์ Pi โดยมีลิงก์เชื่อมโยงไปยังภาพหน้าจอหรือความเปลี่ยนแปลงที่ผู้ใช้สังเกตเห็น ข้อมูลจากต้นทางมีจำกัดมากและไม่มีเนื้อหาบรรยายรายละเอียดเพิ่มเติม นอกเหนือจากหัวข้อที่สื่อถึงความกังวลใจต่อทิศทางของโครงการดังกล่าว&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 240 · 💬 81&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] OpenFace คลังถาวรสำหรับโมเดลและชุดข้อมูล AI แบบโอเพนซอร์ส</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1yin14v/openface_the_permanent_archive_for_opensource_ai/</guid>
+      <pubDate>Sat, 12 Dec 2026 04:32:02 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้นำเสนอ OpenFace ซึ่งเป็นโครงการเก็บรักษาโมเดลและชุดข้อมูล AI โอเพนซอร์สแบบกระจายศูนย์ผ่าน BitTorrent v2 และ HTTP WebSeeds โดยไม่มีการจัดเก็บข้อมูลไว้ที่ส่วนกลางและไม่มีกำแพง paywall ระบบจะช่วยตรวจสอบความถูกต้องด้วย SHA-256 และเปิดให้ทุกคนสามารถเป็นอาสาสมัครช่วยสำรองข้อมูลหรือแชร์พื้นที่ดิสก์เพื่อป้องกันการสูญหายของไฟล์สำคัญ โครงการนี้เน้นการทำงานผ่าน CLI และรองรับการเข้าถึงผ่านเครือข่าย Tor เพื่อความปลอดภัยและเป็นอิสระ&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 206 · 💬 32&lt;/p&gt;</description>
+      <enclosure url="https://external-preview.redd.it/OrB677cOeiWwHtEl7RE7sQR8udIdQaF14SH7GGv-nN4.png?auto=webp&amp;s=0b53c1607a90b3a4a5bf921107d00457ab61379a" type="image/png" length="0" />
+      <media:content url="https://external-preview.redd.it/OrB677cOeiWwHtEl7RE7sQR8udIdQaF14SH7GGv-nN4.png?auto=webp&amp;s=0b53c1607a90b3a4a5bf921107d00457ab61379a" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/LocalLLaMA] ปล่อยโมเดล Qwen4-35B-A3B-Unbound v1.3 แก้ปัญหาคำตอบว่างเปล่า</title>
+      <link>https://www.reddit.com/r/LocalLLaMA/comments/1yic15z/qwen435ba3bunbound_v13_is_out_no_more_empty/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLaMA/comments/1yic15z/qwen435ba3bunbound_v13_is_out_no_more_empty/</guid>
+      <pubDate>Fri, 11 Dec 2026 20:54:05 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้ประกาศการปล่อยโมเดล Qwen4-35B-A3B-Unbound v1.3 ที่มุ่งเน้นปรับปรุงแก้ไขปัญหาจากเวอร์ชันก่อนหน้า เช่น ลดอัตราการปฏิเสธคำตอบให้น้อยลง ปรับปรุงการสวมบทบาท RP และแก้ปัญหาการรั่วไหลของภาษาอังกฤษในภาษารัสเซีย ทีมผู้พัฒนาแนะนำวิธีแก้ปัญหาคำตอบว่างเปล่าเมื่อตั้งค่า effort ต่ำด้วยการกำหนด reasoning-budget ในเครื่องมือใช้งาน ส่วนผู้ใช้ MLX จำเป็นต้องดาวน์โหลดไฟล์น้ำหนักโมเดลใหม่ทั้งหมดเนื่องจากโครงสร้างชาร์ดมีการเปลี่ยนแปลง ความเห็นในกระทู้มีผู้ใช้งานเข้ามาร่วมแสดงความขอบคุณสำหรับการแก้ไขปัญหาภาษารัสเซียและพูดคุยถึงความเร็วในการออกเวอร์ชันใหม่ ๆ&lt;/p&gt;&lt;p&gt;r/LocalLLaMA · ⬆ 203 · 💬 76&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/9lu1k7oskx6i1.png?width=140&amp;height=78&amp;auto=webp&amp;s=7391fac84596de7642f171d9a2db21074fbefa73" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/9lu1k7oskx6i1.png?width=140&amp;height=78&amp;auto=webp&amp;s=7391fac84596de7642f171d9a2db21074fbefa73" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

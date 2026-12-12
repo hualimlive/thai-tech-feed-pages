@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>GitHub Trending ภาษาไทย</title>
+    <link>https://github.com/trending</link>
+    <description>สรุป repo ที่กำลังมาแรงบน GitHub วันนี้ เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 12 Dec 2026 08:59:02 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/github.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[JavaScript] context-mode — ปลั๊กอินช่วยลดการใช้ Context Window ของ AI Coding Agent</title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <guid isPermaLink="false">https://github.com/mksglu/context-mode#2026-12-12</guid>
+      <pubDate>Wed, 09 Dec 2026 19:45:48 +0700</pubDate>
+      <description>&lt;p&gt;Context Mode เป็นปลั๊กอินท้องถิ่นสำหรับ AI Coding Agent ที่ทำหน้าที่คั่นข้อมูลผลลัพธ์จากเครื่องมือไม่ให้ล้นเข้าไปในหน้าต่าง Context ของโมเดล โดยจะรันใน Sandbox และจัดเก็บบันทึกไว้ในฐานข้อมูล SQLite บนเครื่องของผู้ใช้เท่านั้น ช่วยประหยัดพื้นที่ข้อมูลได้ถึง 99 เปอร์เซ็นต์และไม่มีการส่งข้อมูลทางไกลกลับไปข้างนอก เหมาะสำหรับนักพัฒนาที่ใช้งานเครื่องมือ AI อย่าง Claude Code หรือ Gemini CLI เป็นประจำ ตัวปลั๊กอินเปิดให้ใช้งานฟรีตลอดชีพและทำงานแบบออฟไลน์ได้หลังจากติดตั้งเสร็จ&lt;/p&gt;&lt;p&gt;ภาษา: JavaScript · ⭐ +468 วันนี้ · mksglu/context-mode&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/mksglu-context-mode-55771da7c4.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/mksglu-context-mode-55771da7c4.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[JavaScript] security-audit-skill — ระบบตรวจสอบความปลอดภัยโค้ดด้วย AI สำหรับ Coding Agent</title>
+      <link>https://github.com/cloudflare/security-audit-skill</link>
+      <guid isPermaLink="false">https://github.com/cloudflare/security-audit-skill#2026-12-12</guid>
+      <pubDate>Fri, 11 Dec 2026 19:43:06 +0700</pubDate>
+      <description>&lt;p&gt;นี่คือ skill สำหรับ coding agent ที่เปลี่ยนผู้ช่วย AI ของคุณให้กลายเป็นผู้ตรวจสอบความปลอดภัยระดับโค้ดเบส แก้ปัญหาเรื่องช่องโหว่และข้อผิดพลาดในโปรเจกต์ซอฟต์แวร์โดยใช้ระบบแยก agent ทำงานร่วมกันหลายขั้นตอน จุดเด่นคือสามารถสร้างรายงานช่องโหว่พร้อมแนวทางแก้ไขได้อย่างแม่นยำโดยไม่ต้องรันโค้ดจริง เหมาะสำหรับนักพัฒนาและทีมวิศวกรรมที่ใช้ coding agent เช่น Claude Code หรือ OpenCode ทั้งนี้ การรันแต่ละครั้งต้องใช้เวลาและมีต้นทุนการประมวลผลตามขนาดของโค้ดเบส&lt;/p&gt;&lt;p&gt;ภาษา: JavaScript · ⭐ +462 วันนี้ · cloudflare/security-audit-skill&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/cloudflare-security-audit-skill-17360b8081.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/cloudflare-security-audit-skill-17360b8081.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] LangBot — แพลตฟอร์มสร้างและจัดการบอทแชท AI ระดับองค์กร</title>
+      <link>https://github.com/langbot-app/LangBot</link>
+      <guid isPermaLink="false">https://github.com/langbot-app/LangBot#2026-12-12</guid>
+      <pubDate>Wed, 09 Dec 2026 19:43:48 +0700</pubDate>
+      <description>&lt;p&gt;LangBot เป็นแพลตฟอร์มโอเพนซอร์สระดับโปรดักชันสำหรับการสร้าง บันทึก และพัฒนาบอทสนทนาอัจฉริยะที่เชื่อมต่อกับแอปพลิเคชันแชทหลากหลายแพลตฟอร์ม ระบบช่วยแก้ปัญหาในการเชื่อมโยงโมเดลภาษาขนาดใหญ่เข้ากับช่องทางสื่อสาร เช่น Discord, Telegram, LINE และ WeChat ได้อย่างง่ายดาย มีจุดเด่นด้านระบบจัดการเวิร์กโฟลว์ด้วยภาพ ระบบปลั๊กอินเสริม และระบบ RAG ในตัว เหมาะสำหรับนักพัฒนาและองค์กรที่ต้องการปรับใช้บอท AI หลายแพลตฟอร์มพร้อมกัน ตัวระบบสามารถติดตั้งใช้งานได้ผ่าน Docker หรือผ่านบริการคลาวด์ของแพลตฟอร์ม&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +1,556 วันนี้ · langbot-app/LangBot&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/langbot-app-LangBot-a1c280439b.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/langbot-app-LangBot-a1c280439b.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[TypeScript] worldmonitor — worldmonitor: แดชบอร์ดข้อมูลข่าวกรองและสถานการณ์โลกแบบเรียลไทม์</title>
+      <link>https://github.com/koala73/worldmonitor</link>
+      <guid isPermaLink="false">https://github.com/koala73/worldmonitor#2026-12-12</guid>
+      <pubDate>Thu, 10 Dec 2026 19:42:55 +0700</pubDate>
+      <description>&lt;p&gt;โครงการนี้คือแดชบอร์ดข้อมูลข่าวกรองระดับโลกแบบโอเพนซอร์สที่รวบรวมข่าวสาร การเมือง ความขัดแย้ง และตลาดการเงินไว้ในที่เดียว ช่วยแก้ปัญหาการติดตามสถานการณ์โลกที่กระจัดกระจายด้วยการใช้ AI สรุปข้อมูลสำคัญ จุดเด่นคือรองรับการแสดงผลแผนที่ 3 มิติ มีระบบประเมินความเสี่ยงระดับประเทศ และสามารถใช้งานผ่านเว็บไซต์ แอปเดสก์ท็อป หรือคอมมานด์ไลน์โดยไม่ต้องใช้ API key เหมาะสำหรับนักวิเคราะห์และผู้สนใจข่าวสารรอบโลก ข้อควรรู้คือทุกช่องทางใช้งานพัฒนาจากโค้ดเบสเดียวกันและมีความเสถียรพร้อมใช้งาน&lt;/p&gt;&lt;p&gt;ภาษา: TypeScript · ⭐ +675 วันนี้ · koala73/worldmonitor&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/koala73-worldmonitor-12790be219.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/koala73-worldmonitor-12790be219.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] khazix-skills — ชุดคำสั่ง AI Skill สารพัดประโยชน์สำหรับ 40+ Agent</title>
+      <link>https://github.com/KKKKhazix/khazix-skills</link>
+      <guid isPermaLink="false">https://github.com/KKKKhazix/khazix-skills#2026-12-12</guid>
+      <pubDate>Fri, 11 Dec 2026 19:40:06 +0700</pubDate>
+      <description>&lt;p&gt;นี่คือชุดคำสั่ง AI Skills แบบโอเพนซอร์สที่รวบรวมฟังก์ชันการทำงานหลากหลาย เช่น การให้ AI หลายรุ่นร่วมมือกันทำงาน การจัดระเบียบเป้าหมาย และการสแกนดิสก์ แก้ปัญหาความจำกัดในการทำงานเดี่ยว ๆ ของ AI ทั่วไปเพื่อให้ช่วยงานได้จริงในชีวิตประจำวัน จุดเด่นคือรองรับ agent หลากหลายค่ายกว่า 40 แบบ เช่น Claude Code และ Codex เหมาะกับนักพัฒนาและผู้ใช้ที่ต้องการเพิ่มความสามารถให้ AI ส่วนตัว ข้อควรรู้คือตัว agent จำเป็นต้องมีสิทธิ์ในการอ่านเขียนไฟล์และเข้าถึงอินเทอร์เน็ตจึงจะใช้งานได้เต็มประสิทธิภาพ&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +178 วันนี้ · KKKKhazix/khazix-skills&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/KKKKhazix-khazix-skills-566f9b5b9b.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/KKKKhazix-khazix-skills-566f9b5b9b.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] hindsight — ระบบหน่วยความจำ AI ที่เรียนรู้ได้จริง ไม่ใช่แค่จำ</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <guid isPermaLink="false">https://github.com/hindsightai/hindsight#2026-12-12</guid>
+      <pubDate>Wed, 09 Dec 2026 19:47:48 +0700</pubDate>
+      <description>&lt;p&gt;Hindsight คือระบบหน่วยความจำสำหรับ AI Agent ที่ถูกออกแบบมาให้สามารถเรียนรู้และพัฒนาตัวเองได้ตามกาลเวลา แทนที่จะเป็นเพียงการบันทึกประวัติการสนทนาแบบเดิม ช่วยแก้ปัญหาข้อจำกัดของเทคนิค RAG และ Knowledge Graph เพื่อประสิทธิภาพขั้นสูงในงานระยะยาว ตัวระบบรองรับการใช้งานร่วมกับ LLM มากกว่า 25 รายการ และสามารถเชื่อมต่อผ่าน Docker หรือ Kubernetes ได้ เหมาะสำหรับนักพัฒนาและองค์กรที่ต้องการสร้าง Agent อัจฉริยะ ทั้งนี้โครงการนี้ใช้สัญญาอนุญาตแบบ MIT และมีคลาวด์ให้บริการสำหรับผู้ที่ต้องการความสะดวก&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +1,279 วันนี้ · hindsightai/hindsight&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/hindsightai-hindsight-89c2323ee8.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/hindsightai-hindsight-89c2323ee8.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] sf-skills — sf-skills: รวมคอลเลกชันสกิลและปลั๊กอิน AI สำหรับ Salesforce</title>
+      <link>https://github.com/forcedotcom/sf-skills</link>
+      <guid isPermaLink="false">https://github.com/forcedotcom/sf-skills#2026-12-12</guid>
+      <pubDate>Thu, 10 Dec 2026 19:47:55 +0700</pubDate>
+      <description>&lt;p&gt;โครงการนี้คือคลังเก็บสกิล ปลั๊กอิน และแอปตัวอย่างจาก Salesforce ที่ออกแบบมาสำหรับ Agentforce Vibes และเครื่องมือ AI ทั่วไป ช่วยให้นักพัฒนาสร้างแอปพลิเคชันบนแพลตฟอร์ม Salesforce ได้รวดเร็วยิ่งขึ้นผ่านคำสั่งภาษาธรรมชาติ จุดเด่นคือรองรับเครื่องมือหลากหลายเช่น Claude Code และ Codex CLI พร้อมชุดคำสั่งอัตโนมัติสำหรับการพัฒนาแอป เหมาะสำหรับนักพัฒนาที่ทำงานกับระบบ Salesforce แต่อาจต้องระวังเรื่องการเปลี่ยนแปลงโครงสร้างบ่อยครั้งเนื่องจากยังอยู่ในช่วงพัฒนาเริ่มต้น&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +213 วันนี้ · forcedotcom/sf-skills&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/forcedotcom-sf-skills-0bee896c1d.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/forcedotcom-sf-skills-0bee896c1d.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[TypeScript] minimax-code — MiniMax Code: เครื่องมือเขียนโค้ดด้วย AI เน้นประหยัดต้นทุนและโทเค็น</title>
+      <link>https://github.com/MiniMax-AI/minimax-code</link>
+      <guid isPermaLink="false">https://github.com/MiniMax-AI/minimax-code#2026-12-12</guid>
+      <pubDate>Thu, 10 Dec 2026 19:41:55 +0700</pubDate>
+      <description>&lt;p&gt;โครงการนี้คือเครื่องมือช่วยเขียนโค้ดผ่าน AI (Agentic coding harness) ที่มาพร้อมรันไทม์ในตัวและรองรับการใช้งานผ่านเทอร์มินัลหรือ SDK ต่างๆ ช่วยแก้ปัญหาเรื่องค่าใช้จ่ายโทเค็นที่สูงและการใช้เวลาดูแลมากเกินความจำเป็นในการพัฒนาซอฟต์แวร์ จุดเด่นคือช่วยประหยัดการใช้โทเค็นได้มากกว่าวิธีทั่วไป มีระบบจัดการงานคู่ขนาน และรองรับโมเดลหลากหลายผ่านการเชื่อมต่อ API ยอดนิยม เหมาะสำหรับนักพัฒนาซอฟต์แวร์ที่ต้องการเพิ่มความเร็วในการเขียนโค้ดพร้อมควบคุมต้นทุน โครงการนี้เปิดให้ใช้งานภายใต้ใบอนุญาต MIT&lt;/p&gt;&lt;p&gt;ภาษา: TypeScript · ⭐ +413 วันนี้ · MiniMax-AI/minimax-code&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/MiniMax-AI-minimax-code-3c7ee119df.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/MiniMax-AI-minimax-code-3c7ee119df.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] PraisonAI — เฟรมเวิร์กสร้าง Private AI Agent สำหรับทำงานออฟไลน์</title>
+      <link>https://github.com/MervinPraison/PraisonAI</link>
+      <guid isPermaLink="false">https://github.com/MervinPraison/PraisonAI#2026-12-12</guid>
+      <pubDate>Fri, 11 Dec 2026 19:36:06 +0700</pubDate>
+      <description>&lt;p&gt;นี่คือ Python agent framework สำหรับสร้างและรัน AI agent บนเครื่องคอมพิวเตอร์ส่วนตัวแบบออฟไลน์ 100% แก้ปัญหาเรื่องความเป็นส่วนตัวของข้อมูลสำหรับองค์กรที่มีความปลอดภัยสูง เช่น ธนาคารหรือโรงพยาบาล จุดเด่นคือรองรับการทำงานร่วมกับโมเดลโลคัลผ่าน Ollama การเชื่อมต่อแชทบอทหลายแพลตฟอร์ม และมีเครื่องมือครบครันทั้ง CLI และแดชบอร์ด เหมาะสำหรับทีมงานที่ต้องการความปลอดภัยของข้อมูลสูงสุดหรือผู้ที่อยากรัน AI บนเครื่องตัวเอง ข้อควรรู้คือต้องดาวน์โหลดโมเดลมาไว้ในเครื่องล่วงหน้าก่อนตัดการเชื่อมต่ออินเทอร์เน็ต&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +24 วันนี้ · MervinPraison/PraisonAI&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/MervinPraison-PraisonAI-5f89df2ff0.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/MervinPraison-PraisonAI-5f89df2ff0.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[JavaScript] ponytail — ปลั๊กอิน AI ลดโค้ดส่วนเกินและตรวจสอบความปลอดภัย</title>
+      <link>https://github.com/DietrichGebert/ponytail</link>
+      <guid isPermaLink="false">https://github.com/DietrichGebert/ponytail#2026-12-12</guid>
+      <pubDate>Fri, 11 Dec 2026 19:35:06 +0700</pubDate>
+      <description>&lt;p&gt;นี่คือปลั๊กอินสำหรับ Claude Code ที่ช่วยให้ AI คิดและเขียนโค้ดอย่างกระชับที่สุดเท่าที่จำเป็น แก้ปัญหา AI ชอบเขียนโค้ดฟุ่มเฟือยหรือติดตั้งไลบรารีเกินความจำเป็น จุดเด่นคือช่วยลดจำนวนโค้ด เวลา และต้นทุนโทเค็นลงได้อย่างมาก พร้อมทั้งยังคงรักษามาตรฐานความปลอดภัยและการทดสอบไว้อย่างครบถ้วน เหมาะสำหรับนักพัฒนาที่ใช้ Claude Code และต้องการโค้ดที่สะอาดเรียบร้อย ข้อควรรู้คือฟีเจอร์นี้รองรับการทำงานบน Claude Code เวอร์ชันที่กำหนดเท่านั้น&lt;/p&gt;&lt;p&gt;ภาษา: JavaScript · ⭐ +643 วันนี้ · DietrichGebert/ponytail&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/DietrichGebert-ponytail-811c73b977.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/DietrichGebert-ponytail-811c73b977.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Go] router — ระบบจัดเส้นทางโมเดล AI อัจฉริยะสำหรับงานโค้ด</title>
+      <link>https://github.com/weave-os/router</link>
+      <guid isPermaLink="false">https://github.com/weave-os/router#2026-12-12</guid>
+      <pubDate>Fri, 11 Dec 2026 19:34:06 +0700</pubDate>
+      <description>&lt;p&gt;นี่คือพร็อกซีเราเตอร์ที่ทำหน้าที่เลือกโมเดล AI ที่เหมาะสมที่สุดสำหรับแต่ละคำขอ API ภายในเวลาอันรวดเร็ว แก้ปัญหาต้นทุนการเรียกใช้โมเดล AI ที่สูงเกินไปในงานพัฒนาซอฟต์แวร์ จุดเด่นคือช่วยลดค่าใช้จ่ายลงได้มากโดยยังคงประสิทธิภาพการทำงานผ่านเครื่องมือต่าง ๆ เช่น Claude Code และ Cursor เหมาะกับนักพัฒนาและองค์กรที่ต้องการประหยัดค่าใช้จ่ายในการเรียกใช้ LLM ข้อควรรู้คือสามารถเลือกใช้บริการโฮสต์สำเร็จรูปหรือติดตั้งใช้งานบนเซิร์ฟเวอร์ของตนเองก็ได้&lt;/p&gt;&lt;p&gt;ภาษา: Go · ⭐ +33 วันนี้ · weave-os/router&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/weave-os-router-78217d16ae.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/weave-os-router-78217d16ae.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Lua] PathOfBuilding-PoE2 — โปรแกรมวางแผนตัวละครออฟไลน์สำหรับ Path of Exile 2</title>
+      <link>https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2</link>
+      <guid isPermaLink="false">https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2#2026-12-12</guid>
+      <pubDate>Fri, 11 Dec 2026 19:33:06 +0700</pubDate>
+      <description>&lt;p&gt;นี่คือเครื่องมือแบบออฟไลน์สำหรับวางแผนการสร้างตัวละครในเกม Path of Exile 2 แก้ปัญหาความยุ่งยากในการคำนวณสบถ สกิล และไอเทมภายในเกมด้วยตนเอง จุดเด่นคือสามารถคำนวณค่าความเสียหายและการป้องกันได้อย่างแม่นยำ รองรับผังสกิลติดตัว ระบบไอเทม และจำลองการคราฟต์ไอเทมได้ในตัว เหมาะสำหรับผู้เล่นเกม Path of Exile 2 ทุกระดับที่ต้องการวางแผนพัฒนาตัวละครอย่างละเอียด ข้อควรรู้คือโปรแกรมนี้ทำงานแบบออฟไลน์และรองรับการอัปเดตอัตโนมัติ&lt;/p&gt;&lt;p&gt;ภาษา: Lua · ⭐ +17 วันนี้ · PathOfBuildingCommunity/PathOfBuilding-PoE2&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/PathOfBuildingCommunity-PathOfBuilding-PoE2-48d4d83b7b.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/PathOfBuildingCommunity-PathOfBuilding-PoE2-48d4d83b7b.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[CSS] ai-money-maker-handbook — คู่มือรวมแนวทางและไอเดียทำธุรกิจเสริมด้วย AI</title>
+      <link>https://github.com/XiaomingX/ai-money-maker-handbook</link>
+      <guid isPermaLink="false">https://github.com/XiaomingX/ai-money-maker-handbook#2026-12-12</guid>
+      <pubDate>Wed, 09 Dec 2026 19:40:48 +0700</pubDate>
+      <description>&lt;p&gt;ai-money-maker-handbook คือแหล่งรวมข้อมูลและแนวทางการสร้างรายได้เสริมด้วยปัญญาประดิษฐ์ในหลากหลายรูปแบบ เนื้อหาครอบคลุมตั้งแต่การทำคอนเทนต์ดึงดูดทราฟฟิก การสร้างเครื่องมือและปลั๊กอิน ไปจนถึงการพัฒนาซอฟต์แวร์เฉพาะทางและการทำตลาดต่างประเทศ เหมาะสำหรับโปรแกรมเมอร์และผู้สนใจที่ต้องการเริ่มต้นสร้างรายได้เสริมหรือทำธุรกิจในยุค AI ข้อมูลภายในรวบรวมมาจากกรณีศึกษาและบทความแนะนำจากคอมมูนิตี้ ซึ่งผู้อ่านควรศึกษาและเลือกปรับใช้ให้เหมาะสมกับความสามารถของตนเอง&lt;/p&gt;&lt;p&gt;ภาษา: CSS · ⭐ +1,312 วันนี้ · XiaomingX/ai-money-maker-handbook&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/XiaomingX-ai-money-maker-handbook-e688f0312c.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/XiaomingX-ai-money-maker-handbook-e688f0312c.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Rust] gpui — gpui: UI Framework ภาษา Rust เร่งความเร็วด้วย GPU</title>
+      <link>https://github.com/zed-industries/gpui</link>
+      <guid isPermaLink="false">https://github.com/zed-industries/gpui#2026-12-12</guid>
+      <pubDate>Thu, 10 Dec 2026 19:43:55 +0700</pubDate>
+      <description>&lt;p&gt;โครงการนี้คือ UI framework ภาษา Rust ที่ขับเคลื่อนด้วย GPU จากทีมผู้สร้าง Zed และ Delta สำหรับสร้างแอปพลิเคชันประสิทธิภาพสูง แก้ปัญหาการแสดงผลกราฟิกที่ล่าช้าโดยวาดภาพกราฟิกโดยตรงผ่าน API ของแต่ละแพลตฟอร์มที่ 120 เฟรมต่อวินาที จุดเด่นคือโครงสร้างใช้งานง่ายคล้าย Tailwind CSS และจัดการสถานะได้ชัดเจนแบบ React โดยไม่ต้องพึ่งพา Virtual DOM เหมาะสำหรับนักพัฒนาภาษา Rust ที่ต้องการสร้างแอปเดสก์ท็อปหรือเว็บแอปที่รวดเร็ว ข้อควรรู้คือโครงการยังอยู่ในสถานะก่อนเวอร์ชัน 1.0 และอาจมีการเปลี่ยนแปลง API ได้&lt;/p&gt;&lt;p&gt;ภาษา: Rust · ⭐ +1,080 วันนี้ · zed-industries/gpui&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/zed-industries-gpui-89d059bcae.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/zed-industries-gpui-89d059bcae.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Swift] xtool — เครื่องมือคอมไพล์และพัฒนาแอป iOS ข้ามแพลตฟอร์ม</title>
+      <link>https://github.com/xtool-org/xtool</link>
+      <guid isPermaLink="false">https://github.com/xtool-org/xtool#2026-12-12</guid>
+      <pubDate>Fri, 11 Dec 2026 19:30:06 +0700</pubDate>
+      <description>&lt;p&gt;นี่คือเครื่องมือโอเพนซอร์สที่ใช้ทดแทน Xcode เพื่อสร้างและจัดการแอปพลิเคชัน iOS ด้วย SwiftPM บนระบบปฏิบัติการ Linux, Windows และ macOS แก้ปัญหาข้อจำกัดที่นักพัฒนาจำเป็นต้องใช้เครื่อง Mac เท่านั้นในการพัฒนาแอป iOS จุดเด่นคือรองรับการคอมไพล์ จัดการการเซ็นชื่อแอป และเชื่อมต่อกับ Apple Developer Services ได้จากหลายแพลตฟอร์ม เหมาะสำหรับนักพัฒนา Swift ที่ต้องการความยืดหยุ่นในการทำงานนอกระบบ macOS ข้อควรรู้คือตัวซอฟต์แวร์ยังอยู่ในช่วงเบต้า&lt;/p&gt;&lt;p&gt;ภาษา: Swift · ⭐ +530 วันนี้ · xtool-org/xtool&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/xtool-org-xtool-745642ae61.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/xtool-org-xtool-745642ae61.png" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>
