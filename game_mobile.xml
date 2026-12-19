@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>ข่าวเกมมือถือ (Android) ภาษาไทย</title>
+    <link>https://www.pocketgamer.com/</link>
+    <description>สรุปข่าวเกมมือถือ เน้น Android จาก Pocket Gamer, MobileGamer.biz และเว็บข่าว Android เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 19 Dec 2026 12:26:06 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/game_mobile.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Android Central] ลือ Samsung ซุ่มพัฒนาแว่น XR จอสี เปิดตัวปี 2027</title>
+      <link>https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface</link>
+      <guid isPermaLink="false">https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface</guid>
+      <pubDate>Sat, 19 Dec 2026 01:53:02 +0700</pubDate>
+      <description>&lt;p&gt;รายงานข่าวระบุว่า Samsung กำลังพัฒนาแว่นตาอัจฉริยะรุ่นใหม่ที่มาพร้อมจอแสดงผลแบบสี รองรับแพลตฟอร์ม Android XR เพื่อแข่งขันกับ Meta แว่นตารุ่นนี้ใช้ชื่อโค้ดเนมว่า Project Haean คาดว่าจะมีราคาอยู่ระหว่างรุ่นประหยัดและชุดหูฟังราคาแพง หน้าจออาจใช้เทคโนโลยี OLED หรือ LED ขนาดบางเฉียบไม่เกิน 0.2 นิ้ว และอาจเปิดตัวอย่างเป็นทางการในช่วงเดือนตุลาคมปี 2027 โดยเน้นแสดงผลข้อความ การแจ้งเตือน และไอคอนต่างๆ&lt;/p&gt;&lt;p&gt;ที่มา: Android Central&lt;/p&gt;</description>
+      <enclosure url="https://cdn.mos.cms.futurecdn.net/FRMcVUUKg4KCKqgSgcAFwQ-1920-80.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.mos.cms.futurecdn.net/FRMcVUUKg4KCKqgSgcAFwQ-1920-80.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Pocket Gamer] สรุปข่าวเกมมือถือและอีเวนต์เด่นประจำสัปดาห์</title>
+      <link>https://www.pocketgamer.com/the-wrapp/113/</link>
+      <guid isPermaLink="false">https://www.pocketgamer.com/the-wrapp/113/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 +0700</pubDate>
+      <description>&lt;p&gt;ทีมงาน Pocket Gamer เผยแพร่บทความพูดถึงเกมมือถือที่กำลังเล่นในช่วงสุดสัปดาห์นี้ มีประเด็นน่าสนใจจากหลายเกม เช่น Pokémon Trading Card Game Pocket และการกลับมาของ Clone Pokémon ใน Pokémon Go นอกจากนี้ยังพูดถึงเกมใหม่แนวผจญภัยเซลล์อย่าง Pathogenic รวมถึงการแข่งขันอีสปอร์ต Mobile Legends: Bang Bang รายละเอียดเชิงลึกของแต่ละเกมมีจำกัดตามข้อมูลจากต้นทาง&lt;/p&gt;&lt;p&gt;ที่มา: Pocket Gamer&lt;/p&gt;</description>
+      <enclosure url="https://media.pocketgamer.com/artwork/na-36724-1797609599/the-wrapp-113.jpg" type="image/png" length="0" />
+      <media:content url="https://media.pocketgamer.com/artwork/na-36724-1797609599/the-wrapp-113.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] Android 18 เตรียมเพิ่มฟีเจอร์ปรับแต่งจอยเกม</title>
+      <link>https://www.androidauthority.com/android-18-thumbstick-sensitivity-deadzone-controls-3748334/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/android-18-thumbstick-sensitivity-deadzone-controls-3748334/</guid>
+      <pubDate>Fri, 18 Dec 2026 23:56:25 +0700</pubDate>
+      <description>&lt;p&gt;กูเกิลกำลังพัฒนาฟีเจอร์ใหม่ใน Android 18 Beta 2 ที่ช่วยให้ผู้เล่นปรับแต่งจอยเกมได้ละเอียดยิ่งขึ้น ผู้ใช้สามารถปรับความไวและเดดโซนของอนาล็อกสติ๊กซ้ายและขวาได้อย่างอิสระ พร้อมมีกราฟแสดงผลแบบเรียลไทม์และการสลับแกนควบคุมเพื่อความสะดวกในการเล่นเกม ฟีเจอร์นี้เป็นส่วนหนึ่งของการรองรับโปรไฟล์คอนโทรลเลอร์หลายรูปแบบที่กำลังจะมาถึงในอนาคต แต่ฟีเจอร์ดังกล่าวยังอยู่ในระหว่างการพัฒนาและอาจยังไม่ปล่อยให้ใช้งานทันที&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2022/06/GameSir-X3-controller-with-Genshin-Impact.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2022/06/GameSir-X3-controller-with-Genshin-Impact.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Pocket Gamer] Arknights จับมือ My Little Pony จัดอีเวนต์สุดพิเศษ</title>
+      <link>https://www.pocketgamer.com/arknights/my-little-pony-collaboration/</link>
+      <guid isPermaLink="false">https://www.pocketgamer.com/arknights/my-little-pony-collaboration/</guid>
+      <pubDate>Fri, 18 Dec 2026 23:04:00 +0700</pubDate>
+      <description>&lt;p&gt;เกมมือถือ Arknights จาก Yostar และ Hypergryph ร่วมมือกับแฟรนไชส์ My Little Pony จาก Hasbro จัดอีเวนต์คอลลาบอเรชันแบบจำกัดเวลาจนถึงวันที่ 27 ธันวาคมนี้ ผู้เล่นจะได้พบกับชุดคอสตูมใหม่ของตัวละคร Narantuya, Lin และ Blemishine ในธีมตัวละครยอดฮิตอย่าง Applejack, Twilight Sparkle และ Fluttershy นอกจากนี้ยังมีของรางวัลล็อกอินจำกัดเวลา เช่น เฟอร์นิเจอร์ และแพ็กเกจไอเทมพิเศษในร้านค้า ช่วยเพิ่มสีสันและความแปลกใหม่ให้กับผู้เล่นในช่วงเทศกาลนี้&lt;/p&gt;&lt;p&gt;ที่มา: Pocket Gamer&lt;/p&gt;</description>
+      <enclosure url="https://media.pocketgamer.com/artwork/na-31007-1797609548/my-little-pony-arknights-keyart.jpg" type="image/png" length="0" />
+      <media:content url="https://media.pocketgamer.com/artwork/na-31007-1797609548/my-little-pony-arknights-keyart.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Pocket Gamer] Chainsaw Man Devil Crush เปิดให้ลงทะเบียนล่วงหน้า</title>
+      <link>https://www.pocketgamer.com/chainsaw-man-devil-crush/pre-registration-now-open/</link>
+      <guid isPermaLink="false">https://www.pocketgamer.com/chainsaw-man-devil-crush/pre-registration-now-open/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:51:00 +0700</pubDate>
+      <description>&lt;p&gt;บริษัท CyberAgent เปิดให้ลงทะเบียนล่วงหน้าสำหรับ Chainsaw Man Devil Crush เกมมือถือแนวพัซเซิลจับคู่ RPG ที่ดึงตัวละครจากมังงะแอ็กชันชื่อดังมาโลดแล่นบนหน้าจอ โดยตัวเกมเตรียมเปิดให้บริการทั้งบนระบบ iOS และ Android ผู้เล่นจะได้จับคู่เพชรเพื่อทำคอมโบและปราบปีศาจตามแบบฉบับของเรื่อง แม้ความรุนแรงและเลือดสาดจะถูกลดทอนลงไปบ้างเพื่อให้เข้ากับรูปแบบเกมมือถือ แต่ก็นับว่าเป็นอีกหนึ่งเกมที่แฟน ๆ ตั้งตารอคอย&lt;/p&gt;&lt;p&gt;ที่มา: Pocket Gamer&lt;/p&gt;</description>
+      <enclosure url="https://media.pocketgamer.com/artwork/na-38987-1797608251/chainsaw-man-devil-crush-keyart.jpg" type="image/png" length="0" />
+      <media:content url="https://media.pocketgamer.com/artwork/na-38987-1797608251/chainsaw-man-devil-crush-keyart.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Pocket Gamer] Monster Hunter Outlanders ปล่อยซีซั่น 1 รับวันคริสต์มาส</title>
+      <link>https://www.pocketgamer.com/monster-hunter-outlanders/season-one-this-christmas/</link>
+      <guid isPermaLink="false">https://www.pocketgamer.com/monster-hunter-outlanders/season-one-this-christmas/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:43:00 +0700</pubDate>
+      <description>&lt;p&gt;TiMi Studio Group เตรียมปล่อยซีซั่น 1 ของเกม Monster Hunter Outlanders ในวันที่ 25 ธันวาคมนี้ โดยมีการเพิ่มแมพแมกมาเลคและตัวละครนักผจญภัยใหม่อย่าง Yumia และ Thornwind เข้ามาช่วยผู้เล่นรับมือกับความท้าทายใหม่ ๆ นอกจากนี้ยังมีตัวละคร Vitrana และอีเวนต์ล่ามังกร Teostra ช่วงปลายเดือนมกราคมถึงกุมภาพันธ์ ถือเป็นของขวัญชิ้นใหญ่ส่งท้ายปีสำหรับแฟนเกมแอ็กชัน RPG บนมือถือ&lt;/p&gt;&lt;p&gt;ที่มา: Pocket Gamer&lt;/p&gt;</description>
+      <enclosure url="https://media.pocketgamer.com/artwork/na-36903-1797606910/monster-hunter-outlanders-magma-lake-keyvis.jpg" type="image/png" length="0" />
+      <media:content url="https://media.pocketgamer.com/artwork/na-36903-1797606910/monster-hunter-outlanders-magma-lake-keyvis.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Pocket Gamer] Black Desert Mobile อัปเดตคลาสใหม่ Agent พร้อมแผนปี 2027</title>
+      <link>https://www.pocketgamer.com/black-desert-mobile/agent-class-and-2027-roadmap/</link>
+      <guid isPermaLink="false">https://www.pocketgamer.com/black-desert-mobile/agent-class-and-2027-roadmap/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:33:00 +0700</pubDate>
+      <description>&lt;p&gt;Pearl Abyss อัปเดตคลาสใหม่ Agent แนวสายลับมือพระกาฬที่ใช้ปืนพกและเคียววิญญาณเข้าต่อสู้ ทั้งยังมีกำหนดอัปเดตพื้นที่ใหม่ Ulukita, ไอเทมเกรด Genesis และโหมด PvE แข่งขัน Shadow of Black Sands ในวันที่ 29 ธันวาคมนี้ พร้อมกันนี้ยังมีการเผยโรดแมปปี 2027 ที่อัดแน่นด้วยดันเจี้ยนใหม่และการปรับปรุงโลกเปิดขนาดใหญ่ เพื่อให้ผู้เล่น MMORPG ได้สนุกกันอย่างต่อเนื่องในช่วงวันหยุดยาว&lt;/p&gt;&lt;p&gt;ที่มา: Pocket Gamer&lt;/p&gt;</description>
+      <enclosure url="https://media.pocketgamer.com/artwork/na-28866-1797605867/black-desert-mobile-agent.jpg" type="image/png" length="0" />
+      <media:content url="https://media.pocketgamer.com/artwork/na-28866-1797605867/black-desert-mobile-agent.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Pocket Gamer] รวมข่าวอัปเดตเกมกาชาชื่อดังช่วงเทศกาล</title>
+      <link>https://www.pocketgamer.com/weve-gacha-covered/december-18th-2026/</link>
+      <guid isPermaLink="false">https://www.pocketgamer.com/weve-gacha-covered/december-18th-2026/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:10:00 +0700</pubDate>
+      <description>&lt;p&gt;สรุปอัปเดตเกมกาชาแนวหน้าหลายเกมในช่วงเทศกาลนี้ เริ่มจาก Wizardry Variants Daphne เพิ่มอาชีพมั้งค์และตัวละคร Shamati ถึงวันที่ 13 มกราคม ส่วน Azur Lane จัดอีเวนต์ To You, My Hero เพิ่ม 6 ชิปเกิร์ลและสโกนชุดแฟชั่นถึงวันที่ 6 มกราคม ด้าน Raven2 มีการจัดแข่งทัวร์นาเมนต์ 1v1 พร้อมแจกไอเทมซัพพอร์ต และ Solo Leveling: Arise เพิ่มฮังก์เตอร์ใหม่ Dark Element Striker นามว่า Choi Jong-In พร้อมโหมดท้าทายใหม่อย่าง Clash of Memories&lt;/p&gt;&lt;p&gt;ที่มา: Pocket Gamer&lt;/p&gt;</description>
+      <enclosure url="https://media.pocketgamer.com/artwork/na-38509-1797596794/gacha-roundup-121820.jpg" type="image/png" length="0" />
+      <media:content url="https://media.pocketgamer.com/artwork/na-38509-1797596794/gacha-roundup-121820.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Pocket Gamer] Angry Birds Friends จัดอีเวนต์ภาพยนตร์ใหม่เล่นเป็น Glider</title>
+      <link>https://www.pocketgamer.com/angry-birds-friends/glider-event-angry-birds-movie-3/</link>
+      <guid isPermaLink="false">https://www.pocketgamer.com/angry-birds-friends/glider-event-angry-birds-movie-3/</guid>
+      <pubDate>Fri, 18 Dec 2026 21:42:00 +0700</pubDate>
+      <description>&lt;p&gt;ค่าย Rovio จัดอีเวนต์พิเศษ Glider&amp;#x27;s Training ในเกม Angry Birds Friends ตั้งแต่วันที่ 17 ถึง 30 ธันวาคมนี้ เพื่อโปรโมทภาพยนตร์ Angry Birds Movie 3 ผู้เล่นจะได้ควบคุมตัวละครใหม่ Glider ลูกชายของ Red และ Silver ผ่านการฝึกคาราเต้กับ Chuck และจะมีทัวร์นาเมนต์ Island Chaos ตามมาในช่วงกลางเดือนมกราคม ถือเป็นอีกหนึ่งกิจกรรมที่ช่วยสร้างความสนุกสนานและคอนเทนต์ใหม่ ๆ ให้กับแฟนเกมในช่วงปลายปี&lt;/p&gt;&lt;p&gt;ที่มา: Pocket Gamer&lt;/p&gt;</description>
+      <enclosure url="https://media.pocketgamer.com/artwork/na-20862-1797596107/angry-birds-friends-gliders-training.jpg" type="image/png" length="0" />
+      <media:content url="https://media.pocketgamer.com/artwork/na-20862-1797596107/angry-birds-friends-gliders-training.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Pocket Gamer] Diablo Immortal ปล่อยอัปเดตใหญ่ Rule in Flames สงครามเดือด</title>
+      <link>https://www.pocketgamer.com/diablo-immortal/rule-in-flames-update/</link>
+      <guid isPermaLink="false">https://www.pocketgamer.com/diablo-immortal/rule-in-flames-update/</guid>
+      <pubDate>Fri, 18 Dec 2026 21:02:00 +0700</pubDate>
+      <description>&lt;p&gt;เกม Diablo Immortal ส่งท้ายเนื้อเรื่อง Nation in Agony ด้วยอัปเดตใหญ่ Rule in Flames ให้ผู้เล่นเลือกฝ่ายระหว่างปีศาจ Drognan และ Kashya พร้อมเผชิญหน้ากับบอสใหม่ 3 ตัวใน Helliquary ได้แก่ Duriel, Andariel และ Azbugul อัปเดตนี้ยังเพิ่มเพดานเลเวลสูงสุดถึง 2099 พร้อมเปิดโหมด Inferno 16-18 และศึกชิงปราสาท Shadow War แบบ 25v25 เพื่อมอบประสบการณ์แอ็กชันแฮกแอนด์สแลชสุดมันส์ในช่วงวันหยุด&lt;/p&gt;&lt;p&gt;ที่มา: Pocket Gamer&lt;/p&gt;</description>
+      <enclosure url="https://media.pocketgamer.com/artwork/na-30029-1797599176/diablo-immortal-helliquary.jpg" type="image/png" length="0" />
+      <media:content url="https://media.pocketgamer.com/artwork/na-30029-1797599176/diablo-immortal-helliquary.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] Machlator แอปเล่นเกม Mac บน Android ไม่ต้องจำลองระบบ</title>
+      <link>https://www.androidauthority.com/machlator-mac-apple-silicon-games-android-3748059/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/machlator-mac-apple-silicon-games-android-3748059/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:15:21 +0700</pubDate>
+      <description>&lt;p&gt;นักพัฒนาปล่อยแอป Machlator บน GitHub ที่ช่วยให้ผู้เล่นสามารถรันเกมของ Apple Silicon Mac บนอุปกรณ์ Android ได้โดยตรงโดยไม่ต้องแปลงคำสั่ง CPU ทำให้เล่นเกมอย่าง Cyberpunk 2077 และ Control ได้อย่างมีประสิทธิภาพโดยเครื่องไม่ร้อนจัด สเปกที่ต้องการคืออุปกรณ์ 64-bit ที่ใช้ Android 12 ขึ้นไป, ชิป Snapdragon พร้อม GPU Adreno 700 หรือ 800 series และแรม 12GB ขึ้นไปสำหรับเกมหนักๆ หรือ 8GB สำหรับเกมเบา ๆ แม้ไลบรารีเกมยังมีจำกัดแต่ก็นับว่าเป็นทางเลือกที่น่าสนใจ&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2026/12/Machlator-app-on-Odin-2-Portal-scaled.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2026/12/Machlator-app-on-Odin-2-Portal-scaled.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[MobileGamer.biz] สรุปเกมมือถือออกใหม่และข่าวสารน่าสนใจประจำสัปดาห์</title>
+      <link>https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/</link>
+      <guid isPermaLink="false">https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:09:25 +0700</pubDate>
+      <description>&lt;p&gt;อัปเดตข่าวสารเกมใหม่ประจำสัปดาห์ เริ่มจาก Minecraft Dungeons เปิดให้เล่นบน iOS ราคา 6.99 ดอลลาร์แล้ว, เกม Open World RPG Ananta เปิดลงทะเบียนล่วงหน้าและจะเปิดตัว 15 มกราคมนี้, ซีรีส์ RPG ในตำนาน Suikoden เตรียมลงมือถือครั้งแรก, Demon Slayer: Kimetsu no Yaiba เตรียมมีเกมมือถือต้นฉบับในปี 2027 นอกจากนี้ยังมีเกมพัซเซิลและเกมการ์ดกลยุทธ์จากหลากหลายสตูดิโอที่ตบเท้าเปิดให้บริการทั่วโลกทั้งบน iOS และ Android&lt;/p&gt;&lt;p&gt;ที่มา: MobileGamer.biz&lt;/p&gt;</description>
+      <enclosure url="https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/new-game-digest-2.jpg?fit=1200%2C552&amp;ssl=1" type="image/png" length="0" />
+      <media:content url="https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/new-game-digest-2.jpg?fit=1200%2C552&amp;ssl=1" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] Android 18 ซ่อนฟีเจอร์แปลงจอยเกมเป็นเคอร์เซอร์เมาส์</title>
+      <link>https://www.androidauthority.com/android-18-gamepad-mouse-cursor-controls-teardown-3748138/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/android-18-gamepad-mouse-cursor-controls-teardown-3748138/</guid>
+      <pubDate>Fri, 18 Dec 2026 18:22:55 +0700</pubDate>
+      <description>&lt;p&gt;กูเกิลกำลังพัฒนาฟีเจอร์ใหม่ใน Android 18 Beta 2 ซึ่งเปลี่ยนชื่อจาก Gamepad mouse เป็น Cursor mode ช่วยให้ผู้ใช้สามารถควบคุมเคอร์เซอร์บนหน้าจอด้วยจอยเกมได้โดยการกดปุ่ม Select ค้างไว้ 5 เทอม ฟีเจอร์นี้ช่วยแก้ปัญหาการใช้งานอินเทอร์เฟซบน Android หรือแอปที่ยังไม่รองรับจอยเกมแบบเนทีฟ รวมถึงช่วยอำนวยความสะดวกในด้านการเข้าถึงสำหรับผู้ที่ไม่สะดวกใช้หน้าจอสัมผัส แม้ระบบจะยังไม่เปิดใช้งานจริงในขณะนี้แต่ก็นับว่าเป็นความคืบหน้าที่น่าสนใจ&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2024/07/Playstation-controller.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2024/07/Playstation-controller.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Pocket Tactics] แนะนำเกม Co-op สุดสนุกสำหรับเล่นช่วงวันหยุดยาว</title>
+      <link>https://www.pockettactics.com/g2a-coop-games</link>
+      <guid isPermaLink="false">https://www.pockettactics.com/g2a-coop-games</guid>
+      <pubDate>Fri, 18 Dec 2026 17:52:11 +0700</pubDate>
+      <description>&lt;p&gt;บทความแนะนำเกม Co-op ยอดฮิตสำหรับเล่นร่วมกับครอบครัวและเพื่อนฝูงในช่วงเทศกาลวันหยุด โดยสามารถหาซื้อเกมเหล่านี้ได้ในราคาพิเศษผ่าน G2A.COM แพลตฟอร์มตลาดดิจิทัลที่น่าเชื่อถือ เกมแนะนำได้แก่ It Takes Two เกมผจญภัยรางวัล Game of the Year ที่ต้องร่วมมือกันแก้ปัญหาความสัมพันธ์, Overcooked 2 เกมทำอาหารสุดป่วนที่รองรับผู้เล่นสูงสุด 4 คน และ R.E.P.O. เกมเอาชีวิตรอดแนวสยองขวัญที่ต้องช่วยกันเก็บของและหนีจากมอนสเตอร์ เหมาะกับการสร้างความสัมพันธ์และเสียงหัวเราะในช่วงวันหยุดนี้&lt;/p&gt;&lt;p&gt;ที่มา: Pocket Tactics&lt;/p&gt;</description>
+      <enclosure url="https://www.pockettactics.com/wp-content/sites/pockettactics/2026/12/g2a-coop-games-header.jpeg" type="image/png" length="0" />
+      <media:content url="https://www.pockettactics.com/wp-content/sites/pockettactics/2026/12/g2a-coop-games-header.jpeg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] หูฟังเกมมิ่ง Logitech Astro A50 X ลดราคา 25%</title>
+      <link>https://www.androidauthority.com/logitech-g-astro-a50-x-deal-3747722/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/logitech-g-astro-a50-x-deal-3747722/</guid>
+      <pubDate>Thu, 17 Dec 2026 22:20:07 +0700</pubDate>
+      <description>&lt;p&gt;หูฟังเกมมิ่งไร้สาย Logitech G Astro A50 X จัดโปรโมชั่นลดราคาเหลือ 299.99 ดอลลาร์สหรัฐฯ บน Amazon ซึ่งลดลงจากราคาปกติ 399.99 ดอลลาร์สหรัฐฯ จุดเด่นคือมาพร้อมฐานเชื่อมต่อ HDMI ที่รองรับทั้ง PlayStation, Xbox และ PC ในชุดเดียว ช่วยให้สลับเครื่องเล่นได้ง่ายด้วยปุ่ม PLAYSYNC บนตัวหูฟัง มอบพลังเสียงผ่านไดรเวอร์ Graphene ขนาด 40 มม. พร้อมแบตเตอรี่ใช้งานยาวนาน 24 ชั่วโมง เหมาะสำหรับเกมเมอร์ที่มีคอนโซลหลายเครื่อง&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2020/04/Astro-A50-mic-out-e1586964391788.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2020/04/Astro-A50-mic-out-e1586964391788.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[MobileGamer.biz] เอกสารเผยนักลงทุนโกยเงินจากดีลขายหุ้น Dream Games</title>
+      <link>https://mobilegamer.biz/uk-filings-reveal-vc-payday-from-2-4bn-dream-games-stake-sale/</link>
+      <guid isPermaLink="false">https://mobilegamer.biz/uk-filings-reveal-vc-payday-from-2-4bn-dream-games-stake-sale/</guid>
+      <pubDate>Thu, 17 Dec 2026 22:03:49 +0700</pubDate>
+      <description>&lt;p&gt;เอกสารอย่างเป็นทางการในสหราชอาณาจักรเปิดเผยรายละเอียดการจ่ายเงินให้แก่กลุ่มนักลงทุนหลังจากบริษัทลงทุน CVC เข้าซื้อหุ้นมูลค่า 2.4 พันล้านดอลลาร์สหรัฐฯ ของ Dream Games ผู้พัฒนาเกม Royal Match ส่งผลให้บริษัทโฮลดิ้งในสหราชอาณาจักรเข้าสู่กระบวนการชำระบัญชี นักลงทุนรายแรกๆ เช่น Makers Fund และ Index Ventures ได้รับผลตอบแทนสูงหลายเท่าตัวจากการลงทุนเริ่มต้น ในขณะที่เหล่าผู้ก่อตั้ง Dream Games ยังคงสัดส่วนการถือหุ้นและควบคุมบริษัทอยู่&lt;/p&gt;&lt;p&gt;ที่มา: MobileGamer.biz&lt;/p&gt;</description>
+      <enclosure url="https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2023/01/Rotal-Match-Dream-Games.jpg?fit=1200%2C504&amp;ssl=1" type="image/png" length="0" />
+      <media:content url="https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2023/01/Rotal-Match-Dream-Games.jpg?fit=1200%2C504&amp;ssl=1" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[MobileGamer.biz] พอดแคสต์ mobilegamer.biz อัปเดตข่าวธุรกิจเกมมือถือ</title>
+      <link>https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/</link>
+      <guid isPermaLink="false">https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/</guid>
+      <pubDate>Thu, 17 Dec 2026 18:00:00 +0700</pubDate>
+      <description>&lt;p&gt;รายการพอดแคสต์รายสัปดาห์จาก mobilegamer.biz ดำเนินรายการโดยบรรณาธิการ Neil Long นำเสนอสรุปข่าวสารสำคัญในวงการธุรกิจเกมมือถือภายในเวลาไม่ถึง 20 นาที เนื้อหาครอบคลุมประเด็นร้อน เช่น การรวมทีมพัฒนาเกม การลงทุนครั้งใหม่ของ Scopely และการขายกิจการของ Stillfront ผู้สนใจสามารถรับฟังผ่านช่องทางต่างๆ เช่น Apple Podcasts, Spotify หรือรับชมแบบวิดีโอบน YouTube ได้ทันที&lt;/p&gt;&lt;p&gt;ที่มา: MobileGamer.biz&lt;/p&gt;</description>
+      <enclosure url="https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/01/mobilegamerbiz-digest-podcast-e1790855796601.png?fit=1200%2C376&amp;ssl=1" type="image/png" length="0" />
+      <media:content url="https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/01/mobilegamerbiz-digest-podcast-e1790855796601.png?fit=1200%2C376&amp;ssl=1" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

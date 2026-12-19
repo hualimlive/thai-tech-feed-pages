@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Reddit 3D Print และงานปั้นภาษาไทย</title>
+    <link>https://www.reddit.com/r/functionalprint/</link>
+    <description>สรุปโพสต์ยอดนิยมจาก r/functionalprint, r/PrintedMinis, r/ZBrush และ r/NomadSculpting เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 19 Dec 2026 12:26:34 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/reddit3d.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[r/functionalprint] ที่วางแปรงสีฟันพิมพ์ 3 มิติจาก PLA และ TPU รองรับทุกขนาด</title>
+      <link>https://www.reddit.com/r/functionalprint/comments/1yn60mo/a_3dprinted_toothbrush_mount_made_of_pla_and_tpu/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/functionalprint/comments/1yn60mo/a_3dprinted_toothbrush_mount_made_of_pla_and_tpu/</guid>
+      <pubDate>Thu, 17 Dec 2026 22:55:37 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นการนำเสนอผลงานที่วางแปรงสีฟันและยาสีฟันที่ออกแบบมาให้ใช้งานได้จริง ตัวชิ้นงานพิมพ์ด้วยวัสดุ PLA และ TPU มีความยืดหยุ่นและแข็งแรงทนทาน ผู้สร้างทำออกมาหลายความยาวเพื่อให้เข้ากับแปรงและยาสีฟันทุกรูปแบบ ข้อมูลจากต้นทางมีจำกัดแต่แสดงให้เห็นถึงประโยชน์ของงานพิมพ์ 3 มิติในชีวิตประจำวัน คนในกระทู้มองว่าเป็นไอเดียที่เรียบง่ายและใช้งานได้ดี&lt;/p&gt;&lt;p&gt;r/functionalprint · ⬆ 1 · 💬 0&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/yxbqr74c658i1.jpeg?width=140&amp;height=140&amp;crop=1%3A1%2Csmart&amp;auto=webp&amp;s=46ac2c11e345fa0bcaa2fa10233627f631897965" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/yxbqr74c658i1.jpeg?width=140&amp;height=140&amp;crop=1%3A1%2Csmart&amp;auto=webp&amp;s=46ac2c11e345fa0bcaa2fa10233627f631897965" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/PrintedMinis] ตามหามินิโมเดลแนวแฟนตาซีสุดแปลกตาสำหรับใช้วาดสี</title>
+      <link>https://www.reddit.com/r/PrintedMinis/comments/1yn95sq/looking_for_something_interesting_to_paint/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/PrintedMinis/comments/1yn95sq/looking_for_something_interesting_to_paint/</guid>
+      <pubDate>Fri, 18 Dec 2026 01:02:02 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นคำถามจากผู้ใช้งานที่กำลังมองหามินิโมเดลแนวแฟนตาซีที่มีความแปลกตาเพื่อนำมาฝึกระบายสี เจ้าของโพสต์ระบุว่าไม่ต้องการโมเดลที่เป็นกองทัพแต่เน้นชิ้นงานเดี่ยว ๆ ที่น่าสนใจ มีการแนบตัวอย่างภาพโมเดลที่ต้องการมาด้วยเพื่อให้คนอื่นช่วยแนะนำแหล่งดาวน์โหลดหรือซื้อไฟล์ ข้อมูลจากต้นทางมีจำกัดและเน้นการขอคำแนะนำจากคอมมูนิตี้&lt;/p&gt;&lt;p&gt;r/PrintedMinis · ⬆ 1 · 💬 0&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[r/PrintedMinis] อวดผลงานระบายสีมินิฟิกเกอร์และการเตรียมโปรเจกต์เรืออับปาง</title>
+      <link>https://www.reddit.com/r/PrintedMinis/comments/1yn68n1/another_one_painting_minifigs_is_pretty_fun/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/PrintedMinis/comments/1yn68n1/another_one_painting_minifigs_is_pretty_fun/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:04:15 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นการโชว์ผลงานการระบายสีมินิฟิกเกอร์ที่ผู้พิมพ์สนุกสนานกับการทำเป็นอย่างมาก เจ้าของโพสต์ระบุว่าเหลือชิ้นสุดท้ายก่อนที่จะเริ่มโปรเจกต์พิมพ์และระบายสีซากเรือสำเภาโบราณที่กำลังจะมาถึง ข้อมูลจากต้นทางมีจำกัดเน้นการแชร์ความคืบหน้าของงานอดิเรก คนในกลุ่มชื่นชอบผลงานการลงสีและติดตามผลงานชิ้นต่อไป&lt;/p&gt;&lt;p&gt;r/PrintedMinis · ⬆ 1 · 💬 0&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/apgu7up3858i1.jpeg?auto=webp&amp;s=898a071cf7beee82b57d43144be225c8a37b18a0" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/apgu7up3858i1.jpeg?auto=webp&amp;s=898a071cf7beee82b57d43144be225c8a37b18a0" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/ZBrush] แปลงโฉมตัวละคร Lucia จาก GTA VI เป็นงานสไตล์ 3D Art</title>
+      <link>https://www.reddit.com/r/ZBrush/comments/1ymytwk/lucia/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/ZBrush/comments/1ymytwk/lucia/</guid>
+      <pubDate>Thu, 17 Dec 2026 16:41:48 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นผลงานปั้นโมเดล 3 มิติของตัวละคร Lucia จากเกม GTA VI ในสไตล์ศิลปะแบบ stylized ผู้สร้างระบุว่าสนุกกับการปั้นโครงหน้าและรายละเอียดองค์รวมของตัวละคร ข้อมูลจากต้นทางมีภาพตัวอย่างให้ชมหลายมุมมอง ความเห็นในกระทู้ชื่นชมว่าเก็บเอกลักษณ์ของตัวละครได้ดีมากและอยากให้ทำออกมาเป็นฟิกเกอร์จริง ๆ รวมทั้งมีการแซวเรื่องการไปโผล่ในเกม Fortnite ด้วย&lt;/p&gt;&lt;p&gt;r/ZBrush · ⬆ 137 · 💬 3&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/443yeysob38i1.png?width=140&amp;height=140&amp;crop=1%3A1%2Csmart&amp;auto=webp&amp;s=b922ea9f8a596c5c8d3b54ce91dc8dd659c3acf6" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/443yeysob38i1.png?width=140&amp;height=140&amp;crop=1%3A1%2Csmart&amp;auto=webp&amp;s=b922ea9f8a596c5c8d3b54ce91dc8dd659c3acf6" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/ZBrush] โชว์ผลงานปั้น Spider Queen พร้อมแจกวิดีโอสอนฟรี</title>
+      <link>https://www.reddit.com/r/ZBrush/comments/1ymzl64/spider_queen_sculpted/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/ZBrush/comments/1ymzl64/spider_queen_sculpted/</guid>
+      <pubDate>Thu, 17 Dec 2026 17:31:23 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นการแชร์ผลงานการปั้นโมเดลราชินีแมงมุมด้วยโปรแกรม ZBrush เจ้าของโพสต์ได้เข้ามาแบ่งปันเบื้องหลังการทำงานผ่านความเห็นยอดนิยม โดยระบุว่ามีการบันทึกวิดีโอขั้นตอนการปั้นตั้งแต่การขึ้นฟอร์มจนถึงเก็บรายละเอียดแบบเต็มรูปแบบ ผู้ที่สนใจสามารถเข้าไปดูได้ฟรีผ่านหน้า Patreon ของผู้สร้างโดยไม่ต้องเสียเงิน เหมาะสำหรับคนที่กำลังเรียนรู้ ZBrush และการจัดสัดส่วนสิ่งมีชีวิต&lt;/p&gt;&lt;p&gt;r/ZBrush · ⬆ 45 · 💬 3&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/ztaemdckk38i1.jpeg?width=140&amp;height=84&amp;auto=webp&amp;s=6a794b2e1c26e8c13862d4cc069eb645fa5c308f" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/ztaemdckk38i1.jpeg?width=140&amp;height=84&amp;auto=webp&amp;s=6a794b2e1c26e8c13862d4cc069eb645fa5c308f" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/ZBrush] ปรัญหาบั๊กเส้นยึกยือใน ZBrush ที่ยังหาทางแก้ไม่ตก</title>
+      <link>https://www.reddit.com/r/ZBrush/comments/1yn5rb7/shoelaces_effect_bug/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/ZBrush/comments/1yn5rb7/shoelaces_effect_bug/</guid>
+      <pubDate>Thu, 17 Dec 2026 22:44:56 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นกระทู้สอบถามปัญหาทางเทคนิคเกี่ยวกับบั๊กเส้นยึกยือคล้ายเชือกผูกรองเท้าในโปรแกรม ZBrush ผู้ใช้งานระบุว่าได้ลองเปลี่ยนเมาส์ปากกาหลายรุ่นทั้ง XP-Pen และ Wacom รวมถึงทดลองถอนอัปเดต Windows และเปลี่ยนไดรเวอร์แล้วแต่ก็ยังไม่หาย แม้ว่าโปรแกรมอื่นอย่าง Photoshop จะแก้ไขได้ด้วยปลั๊กอิน Lazy Nezumi แต่ใน ZBrush ยังคงพบปัญหาอยู่ ข้อมูลจากต้นทางแสดงถึงความอึดอัดของศิลปิน และมีผู้เข้ามาแลกเปลี่ยนข้อมูลเพื่อหาทางแก้ไข&lt;/p&gt;&lt;p&gt;r/ZBrush · ⬆ 1 · 💬 0&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/w7entoqmz48i1.png?width=140&amp;height=87&amp;auto=webp&amp;s=7fda39d988a6fb13ac1bfa8a0c32b0b3852a7e2d" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/w7entoqmz48i1.png?width=140&amp;height=87&amp;auto=webp&amp;s=7fda39d988a6fb13ac1bfa8a0c32b0b3852a7e2d" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/ZBrush] มือใหม่หัดปั้นคนครั้งแรกใน ZBrush ขอคำแนะนำเพื่อพัฒนาฝีมือ</title>
+      <link>https://www.reddit.com/r/ZBrush/comments/1ymxqy6/my_first_time_scultping_a_human_in_zbrush_any/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/ZBrush/comments/1ymxqy6/my_first_time_scultping_a_human_in_zbrush_any/</guid>
+      <pubDate>Thu, 17 Dec 2026 15:28:13 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นคำถามจากนักศึกษาที่เพิ่งเริ่มเรียนรู้การปั้นโมเดลมนุษย์ในโปรแกรม ZBrush เป็นครั้งแรกในมหาวิทยาลัย เจ้าของโพสต์กำลังฝึกฝนและต้องการคำแนะนำจากผู้มีประสบการณ์เพื่อพัฒนาทักษะให้เก่งขึ้น ข้อมูลจากต้นทางมีจำกัดเนื่องจากเป็นงานระหว่างทำเพื่อการฝึกซ้อม คนในคอมมูนิตี้มักจะเข้ามาให้กำลังใจและแนะนำเคล็ดลับพื้นฐานเกี่ยวกับการจัดสัดส่วน&lt;/p&gt;&lt;p&gt;r/ZBrush · ⬆ 1 · 💬 0&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/p8zz8wmgy28i1.png?width=140&amp;height=140&amp;crop=1%3A1%2Csmart&amp;auto=webp&amp;s=e859f53b471d20f7e6d9010bd1834829fb151a9a" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/p8zz8wmgy28i1.png?width=140&amp;height=140&amp;crop=1%3A1%2Csmart&amp;auto=webp&amp;s=e859f53b471d20f7e6d9010bd1834829fb151a9a" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[r/NomadSculpting] ฝึกปั้นส่วนหัวและช่วงบนของผู้หญิงแบบไม่มีคอนเซปต์</title>
+      <link>https://www.reddit.com/r/NomadSculpting/comments/1yn2o0t/female_bust_practice/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/NomadSculpting/comments/1yn2o0t/female_bust_practice/</guid>
+      <pubDate>Thu, 17 Dec 2026 20:27:58 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นการโชว์ผลงานการปั้นโมเดลส่วนหัวและช่วงบนของผู้หญิงเพื่อฝึกฝนฝีมือ โดยผู้สร้างระบุว่าเป็นการปั้นแบบอิสระไม่มีต้นแบบหรือคอนเซปต์ล่วงหน้า ข้อมูลจากต้นทางมีภาพผลงานที่กำลังฝึกซ้อมให้ชม ความเห็นในกระทู้ชื่นชมความสวยงามของชิ้นงานโดยเฉพาะส่วนของเส้นผม และมีคนเข้ามาสอบถามขอคลิปวิดีโอเร่งเวลาเพื่อศึกษาขั้นตอนการทำผมด้วย&lt;/p&gt;&lt;p&gt;r/NomadSculpting · ⬆ 42 · 💬 4&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/s6k79tqaf48i1.png?width=140&amp;height=140&amp;crop=1%3A1%2Csmart&amp;auto=webp&amp;s=1e69273e6a5f89b26f01be46b123f1dd6313195a" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/s6k79tqaf48i1.png?width=140&amp;height=140&amp;crop=1%3A1%2Csmart&amp;auto=webp&amp;s=1e69273e6a5f89b26f01be46b123f1dd6313195a" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

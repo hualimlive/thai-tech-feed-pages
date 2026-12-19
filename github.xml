@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>GitHub Trending ภาษาไทย</title>
+    <link>https://github.com/trending</link>
+    <description>สรุป repo ที่กำลังมาแรงบน GitHub วันนี้ เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 19 Dec 2026 12:23:23 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/github.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Shell] skills — Skills for Real Engineers: ชุดทักษะวิศวกรรมสำหรับ AI Coding Agent</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="false">https://github.com/mattpocock/skills#2026-12-19</guid>
+      <pubDate>Wed, 16 Dec 2026 11:56:47 +0700</pubDate>
+      <description>&lt;p&gt;Skills for Real Engineers คือชุดคำสั่งและทักษะสำหรับ coding agent ที่ผู้สร้างใช้งานจริงในการพัฒนาซอฟต์แวร์ เพื่อแก้ปัญหาที่ AI มักทำงานไม่ตรงความต้องการหรือไม่เข้าใจบริบทที่แท้จริง จุดเด่นคือช่วยให้ AI ตั้งคำถามและเจาะลึกรายละเอียดงานกับผู้พัฒนาก่อนเริ่มเขียนโค้ด ทำให้ลดความผิดพลาดและสื่อสารได้ตรงจุด เหมาะสำหรับโปรแกรมเมอร์ที่ใช้งานเครื่องมืออย่าง Claude Code หรือ Codex และต้องการให้ AI ทำงานได้อย่างมีประสิทธิภาพมากขึ้น สามารถติดตั้งและอัปเดตไฟล์เข้าไปในโปรเจกต์ได้อย่างรวดเร็ว&lt;/p&gt;&lt;p&gt;ภาษา: Shell · ⭐ +1,243 วันนี้ · mattpocock/skills&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/mattpocock-skills-6ef6a81d18.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/mattpocock-skills-6ef6a81d18.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[TypeScript] cinetic — สร้างภาพยนตร์เปิดตัวและโมชั่นกราฟิกจากโค้ดผ่าน AI</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid isPermaLink="false">https://github.com/Leonxlnx/cinetic#2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 23:48:46 +0700</pubDate>
+      <description>&lt;p&gt;Cinetic คือเครื่องมือโมชั่นกราฟิกสำหรับ coding agent ที่ช่วยสร้างวิดีโอเปิดตัวผลิตภัณฑ์หรือเดโมฟีเจอร์จากโค้ด เครื่องมือนี้ช่วยเขียนบท ทำแอนิเมชัน ตัดต่อกับเสียงเพลง และส่งออกไฟล์วิดีโอพร้อมซอร์สโค้ดให้ปรับแต่งได้ทันที จุดเด่นคือทำงานอัตโนมัติผ่านคำสั่งง่ายๆ และได้ไฟล์ความละเอียดสูงพร้อมใช้งาน เหมาะสำหรับนักพัฒนาที่ต้องการทำวิดีโอพรีเซนต์งานอย่างรวดเร็วโดยไม่ต้องใช้โปรแกรมตัดต่อซับซ้อน ทั้งนี้ต้องใช้งานร่วมกับ coding agent ที่รองรับเช่น Claude Code หรือ Codex&lt;/p&gt;&lt;p&gt;ภาษา: TypeScript · ⭐ +677 วันนี้ · Leonxlnx/cinetic&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/Leonxlnx-cinetic-9e63294192.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/Leonxlnx-cinetic-9e63294192.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[JavaScript] plugins — OpenAI Plugins: คลังรวมตัวอย่างปลั๊กอินสำหรับ Codex</title>
+      <link>https://github.com/openai/plugins</link>
+      <guid isPermaLink="false">https://github.com/openai/plugins#2026-12-19</guid>
+      <pubDate>Wed, 16 Dec 2026 11:54:47 +0700</pubDate>
+      <description>&lt;p&gt;OpenAI Plugins เป็นที่รวบรวมตัวอย่างปลั๊กอินสำหรับระบบ Codex โดยมีไฟล์การตั้งค่าและส่วนประกอบเสริมครบถ้วนภายในแต่ละโฟลเดอร์ ปลั๊กอินเหล่านี้ช่วยเพิ่มความสามารถในการทำงานร่วมกับเครื่องมือภายนอก เช่น การออกแบบ UI การจัดการความรู้ และการพัฒนาแอปพลิเคชัน จุดเด่นคือมีตัวอย่างที่หลากหลายครอบคลุมทั้งเว็บและโมบายล์แอป เหมาะสำหรับนักพัฒนาที่ต้องการศึกษาหรือสร้างปลั๊กอินเพิ่มเติมสำหรับใช้งานบนแพลตฟอร์ม Codex&lt;/p&gt;&lt;p&gt;ภาษา: JavaScript · ⭐ +1,136 วันนี้ · openai/plugins&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/openai-plugins-d319eba04d.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/openai-plugins-d319eba04d.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[C] php-src — ตัวแปลภาษา PHP หลักสำหรับพัฒนาเว็บแอปพลิเคชัน</title>
+      <link>https://github.com/php/php-src</link>
+      <guid isPermaLink="false">https://github.com/php/php-src#2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 23:46:46 +0700</pubDate>
+      <description>&lt;p&gt;php-src คือซอร์สโค้ดของ PHP Interpreter ซึ่งเป็นภาษาโปรแกรมมิ่งแบบสคริปต์ยอดนิยมที่ออกแบบมาสำหรับการพัฒนาเว็บ ซอฟต์แวร์นี้ทำหน้าที่ประมวลผลโค้ด PHP ทั้งหมดตั้งแต่บล็อกส่วนตัวไปจนถึงเว็บไซต์ขนาดใหญ่ระดับโลก จุดเด่นคือมีความเร็วสูง ยืดหยุ่น และใช้งานได้จริง เหมาะสำหรับนักพัฒนาเว็บและผู้ดูแลระบบเซิร์ฟเวอร์ ข้อควรรู้คือการคอมไพล์จากซอร์สโค้ดต้องใช้เครื่องมือเสริม เช่น autoconf และ bison รวมถึงสามารถทดสอบระบบด้วยชุดทดสอบภายในก่อนติดตั้งจริงได้&lt;/p&gt;&lt;p&gt;ภาษา: C · ⭐ +24 วันนี้ · php/php-src&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/php-php-src-69ad7d63a1.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/php-php-src-69ad7d63a1.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] gemini-skills — คลังข้อมูลเสริมทักษะสำหรับการพัฒนาแอปด้วย Gemini API</title>
+      <link>https://github.com/google-gemini/gemini-skills</link>
+      <guid isPermaLink="false">https://github.com/google-gemini/gemini-skills#2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 00:11:34 +0700</pubDate>
+      <description>&lt;p&gt;คลังข้อมูลชุดนี้เป็นชุดทักษะเสริมสำหรับ LLM เพื่อช่วยลดช่องว่างด้านความรู้ที่โมเดลอาจตามไม่ทันเนื่องจากเทคโนโลยีเปลี่ยนแปลงเร็ว ช่วยแก้ปัญหาการสร้างโค้ดหรือใช้ API ที่ไม่อัปเดตโดยเพิ่มบริบทที่ถูกต้องให้กับ agent ของคุณ จุดเด่นคือช่วยยกระดับความแม่นยำในการสร้างโค้ดตามแนวทางปฏิบัติที่ดีที่สุดได้สูงขึ้นอย่างมาก เหมาะสำหรับนักพัฒนาซอฟต์แวร์ที่สร้างแอปพลิเคชันด้วย Gemini API ทั้งบน Python และ TypeScript ข้อควรรู้คือข้อมูลจากต้นทางมีรายละเอียดเกี่ยวกับโมเดลและ SDK หลากหลายเวอร์ชันที่ต้องเลือกใช้ให้ตรงกับงาน&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +718 วันนี้ · google-gemini/gemini-skills&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/google-gemini-gemini-skills-4daf8da327.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/google-gemini-gemini-skills-4daf8da327.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] openpilot — ระบบปฏิบัติการหุ่นยนต์และช่วยขับขี่รถยนต์ openpilot</title>
+      <link>https://github.com/commaai/openpilot</link>
+      <guid isPermaLink="false">https://github.com/commaai/openpilot#2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 00:08:34 +0700</pubDate>
+      <description>&lt;p&gt;โปรเจกต์นี้คือระบบปฏิบัติการสำหรับงานหุ่นยนต์ที่นำมาใช้เป็นระบบช่วยเหลือผู้ขับขี่รถยนต์ ช่วยแก้ปัญหาและอัปเกรดความสามารถในการขับขี่อัตโนมัติให้กับรถยนต์รุ่นที่รองรับมากกว่าสามร้อยรุ่น จุดเด่นคือมีโค้ดความปลอดภัยที่เข้มงวดและรองรับการทดสอบอย่างต่อเนื่อง เหมาะสำหรับผู้ใช้งานรถยนต์ที่รองรับและนักพัฒนาที่สนใจระบบขับเคลื่อนอัตโนมัติ ข้อควรรู้คือการใช้งานต้องอาศัยอุปกรณ์ฮาร์ดแวร์เฉพาะอย่าง comma four และชุดสายไฟเชื่อมต่อกับรถยนต์&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +719 วันนี้ · commaai/openpilot&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/commaai-openpilot-75e4c49657.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/commaai-openpilot-75e4c49657.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HTML] claude-code-best-practice — รวมแนวปฏิบัติและเครื่องมือขั้นสูงสำหรับ Claude Code</title>
+      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+      <guid isPermaLink="false">https://github.com/shanraisshan/claude-code-best-practice#2026-12-19</guid>
+      <pubDate>Thu, 17 Dec 2026 03:16:52 +0700</pubDate>
+      <description>&lt;p&gt;คลังข้อมูลที่รวบรวมแนวปฏิบัติและคำสั่งเสริมสำหรับการใช้งาน Claude Code ในระดับโปรเจกต์ใหญ่ แก้ปัญหาเรื่องการจัดการเวิร์กโฟลว์และการตั้งค่าระบบเอเจนต์ให้มีประสิทธิภาพสูงสุด จุดเด่นคือมีชุดคำสั่ง ย่อยของเอเจนต์ และระบบหน่วยความจำอัตโนมัติ เหมาะสำหรับนักพัฒนาที่ต้องการยกระดับการเขียนโค้ดด้วย AI ไปอีกขั้น เป็นโปรเจกต์รวมแนวทางที่อัปเดตตามการใช้งานจริงจากผู้พัฒนา&lt;/p&gt;&lt;p&gt;ภาษา: HTML · ⭐ +1,184 วันนี้ · shanraisshan/claude-code-best-practice&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/shanraisshan-claude-code-best-practice-2ee009de68.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/shanraisshan-claude-code-best-practice-2ee009de68.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Shell] superpowers — เฟรมเวิร์กทักษะและกระบวนการพัฒนาซอฟต์แวร์สำหรับ AI agent</title>
+      <link>https://github.com/obra/superpowers</link>
+      <guid isPermaLink="false">https://github.com/obra/superpowers#2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 00:04:34 +0700</pubDate>
+      <description>&lt;p&gt;โปรเจกต์นี้เป็นชุดกระบวนการพัฒนาซอฟต์แวร์และทักษะสำหรับ coding agent เพื่อช่วยควบคุมการทำงานของ AI ให้มีระเบียบ ช่วยแก้ปัญหาการเขียนโค้ดสะเปะสะปะโดยการวางแผน ออกแบบสเปก และทดสอบตามหลักการ TDD ก่อนลงมือทำ จุดเด่นคือทำให้ agent สามารถทำงานแบบอัตโนมัติได้อย่างมีทิศทางโดยไม่ต้องคอยป้อนคำสั่งซ้ำๆ เหมาะสำหรับนักพัฒนาซอฟต์แวร์ที่ใช้งานเครื่องมือ coding agent หลากหลายแพลตฟอร์ม ข้อควรรู้คือวิธีการติดตั้งจะแตกต่างกันไปตามแต่ละเครื่องมือที่ใช้งาน&lt;/p&gt;&lt;p&gt;ภาษา: Shell · ⭐ +712 วันนี้ · obra/superpowers&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/obra-superpowers-1e49a71d3f.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/obra-superpowers-1e49a71d3f.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Java] unitycatalog — แค็ตตาล็อกกลางแบบเปิดสำหรับจัดการข้อมูลและ AI</title>
+      <link>https://github.com/unitycatalog/unitycatalog</link>
+      <guid isPermaLink="false">https://github.com/unitycatalog/unitycatalog#2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 23:41:46 +0700</pubDate>
+      <description>&lt;p&gt;Unity Catalog คือแพลตฟอร์มกลางแบบ Open Source สำหรับบริหารจัดการธรรมาภิบาลและความปลอดภัยของข้อมูล ข้อมูลเชิงโครงสร้าง และสินทรัพย์ AI ทั้งหมดในที่เดียว เครื่องมือนี้แก้ปัญหาความกระจัดกระจายในการจัดเก็บและควบคุมความปลอดภัยของข้อมูล จุดเด่นคือรองรับหลากหลายฟอร์แมตเช่น Delta Lake และ Apache Iceberg รวมถึงเชื่อมต่อกับเอ็นจิ้นประมวลผลและเครื่องมือ AI ชั้นนำมากมาย เหมาะสำหรับองค์กรและนักพัฒนาที่ต้องการจัดการข้อมูลและโมเดล AI ขนาดใหญ่ ข้อควรรู้คือโปรเจกต์นี้อยู่ภายใต้ LF AI &amp;amp; Data Foundation และกำลังพัฒนาฟีเจอร์ Unity Ontology เพิ่มเติม&lt;/p&gt;&lt;p&gt;ภาษา: Java · ⭐ +68 วันนี้ · unitycatalog/unitycatalog&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/unitycatalog-unitycatalog-debf4d8ec4.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/unitycatalog-unitycatalog-debf4d8ec4.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Rust] anarlog — แอปจดโน้ตการประชุมด้วย AI แบบโลคัลและความเป็นส่วนตัวสูง</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid isPermaLink="false">https://github.com/fastrepl/anarlog#2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 23:40:46 +0700</pubDate>
+      <description>&lt;p&gt;anarlog คือแอปพลิเคชันจดโน้ตการประชุมที่ทำงานบนเครื่องของผู้ใช้เป็นหลักโดยไม่ต้องส่งบอทเข้าร่วมห้องประชุม ซอฟต์แวร์นี้แก้ปัญหาเรื่องความเป็นส่วนตัวและความปลอดภัยของข้อมูลการประชุมสำคัญ จุดเด่นคือบันทึกเสียงและถอดเสียงบนเครื่อง เก็บข้อมูลไว้ใน SQLite ท้องถิ่น และให้ผู้ใช้เลือกใช้ API ของตัวเองได้ เหมาะสำหรับผู้ที่ต้องประชุมออนไลน์บ่อยและต้องการรักษาความลับของข้อมูล ข้อควรรู้คือระบบถอดเสียงแบบเรียลไทม์รองรับบน Mac ที่ใช้ Apple Silicon เป็นหลัก ส่วน Windows และ Linux อยู่ในช่วงเบต้า&lt;/p&gt;&lt;p&gt;ภาษา: Rust · ⭐ +24 วันนี้ · fastrepl/anarlog&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/fastrepl-anarlog-ab58c1d0d8.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/fastrepl-anarlog-ab58c1d0d8.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Go] trivy — Trivy: สแกนเนอร์ตรวจสอบความปลอดภัยครอบคลุมทุกระบบ</title>
+      <link>https://github.com/aquasecurity/trivy</link>
+      <guid isPermaLink="false">https://github.com/aquasecurity/trivy#2026-12-19</guid>
+      <pubDate>Thu, 17 Dec 2026 03:09:52 +0700</pubDate>
+      <description>&lt;p&gt;เครื่องมือสแกนความปลอดภัยอเนกประสงค์ที่ช่วยค้นหาช่องโหว่ ซอฟต์แวร์ต้องสงสัย ข้อมูลลับหลุด และการตั้งค่าที่ไม่ถูกต้อง แก้ปัญหาความเสี่ยงด้านความปลอดภัยในคอนเทนเนอร์ คลาวด์ และโค้ดรีโปสทอรี จุดเด่นคือรองรับการสแกนหลากหลายแพลตฟอร์มและภาษาโปรแกรมยอดนิยม เหมาะสำหรับทีมพัฒนาและผู้ดูแลระบบที่ต้องการตรวจสอบช่องโหว่ความปลอดภัยอัตโนมัติ โดยมีรุ่นทดลองใช้งานและช่องทางติดตั้งหลากหลาย&lt;/p&gt;&lt;p&gt;ภาษา: Go · ⭐ +323 วันนี้ · aquasecurity/trivy&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/aquasecurity-trivy-1ace8a1b18.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/aquasecurity-trivy-1ace8a1b18.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] vllm-ascend — ปลั๊กอินฮาร์ดแวร์เพื่อรัน vLLM บนชิป Huawei Ascend</title>
+      <link>https://github.com/vllm-project/vllm-ascend</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm-ascend#2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 23:38:46 +0700</pubDate>
+      <description>&lt;p&gt;vllm-ascend คือปลั๊กอินฮาร์ดแวร์ที่ดูแลโดยคอมมูนิตี้สำหรับรันเฟรมเวิร์ก vLLM บนชิปประมวลผล Huawei Ascend NPU ได้อย่างราบรื่น เครื่องมือนี้แก้ปัญหาความเข้ากันได้ระหว่างซอฟต์แวร์ประมวลผล LLM และฮาร์ดแวร์เฉพาะทาง จุดเด่นคือใช้สถาปัตยกรรมแบบแยกส่วนฮาร์ดแวร์ ทำให้โมเดลโอเพนซอร์สยอดนิยมและโมเดล Multimodal ทำงานบน Ascend ได้อย่างมีประสิทธิภาพ เหมาะสำหรับนักพัฒนาและองค์กรที่ใช้งานโครงสร้างพื้นฐาน AI ของ Huawei ข้อควรรู้คือมีการปล่อยเวอร์ชันอัปเดตและคอมมูนิตี้คอยสนับสนุนอย่างต่อเนื่องผ่าน GitHub&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +22 วันนี้ · vllm-project/vllm-ascend&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/vllm-project-vllm-ascend-bdd4706615.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/vllm-project-vllm-ascend-bdd4706615.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] physicsnemo — เฟรมเวิร์ก PyTorch สำหรับสร้างและฝึกโมเดลฟิสิกส์ AI</title>
+      <link>https://github.com/NVIDIA/physicsnemo</link>
+      <guid isPermaLink="false">https://github.com/NVIDIA/physicsnemo#2026-12-19</guid>
+      <pubDate>Fri, 18 Dec 2026 23:37:46 +0700</pubDate>
+      <description>&lt;p&gt;PhysicsNeMo คือโอเพนซอร์สเฟรมเวิร์กบน PyTorch สำหรับงานวิทยาศาสตร์ วิศวกรรมศาสตร์ และการเรียนรู้ของเครื่องจักรด้านฟิสิกส์ เครื่องมือนี้ช่วยให้นักวิจัยสามารถสร้าง ฝึกฝน และขยายขนาดโมเดล AI ที่จำลองความจริงทางฟิสิกส์ได้ จุดเด่นคือออกแบบมาเพื่อรองรับข้อมูลเชิงวิทยาศาสตร์ เช่น กริด เมช และกราฟ พร้อมระบบประมวลผลแบบกระจายที่ช่วยแบ่งข้อมูลความละเอียดสูงข้ามการ์ดจอหลายใบได้ เหมาะสำหรับนักวิทยาศาสตร์ วิศวกร และนักวิจัยที่พัฒนาโมเดลจำลองสภาพอากาศ อากาศพลศาสตร์ และโครงสร้างต่างๆ ข้อควรรู้คือต้องใช้งานร่วมกับระบบสิ่งแวดล้อม CUDA และมีความรู้ด้าน PyTorch เป็นพื้นฐาน&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +38 วันนี้ · NVIDIA/physicsnemo&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/NVIDIA-physicsnemo-147822e980.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/NVIDIA-physicsnemo-147822e980.png" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

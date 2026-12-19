@@ -1,0 +1,131 @@
+{
+ "version": 1,
+ "source": "reddit3d",
+ "title": "Reddit 3D Print และงานปั้นภาษาไทย",
+ "description": "สรุปโพสต์ยอดนิยมจาก r/functionalprint, r/PrintedMinis, r/ZBrush และ r/NomadSculpting เป็นภาษาไทย",
+ "updated": "2026-12-19T12:26:34+07:00",
+ "groups": [
+  {
+   "id": "functionalprint",
+   "label": "r/functionalprint"
+  },
+  {
+   "id": "printedminis",
+   "label": "r/PrintedMinis"
+  },
+  {
+   "id": "zbrush",
+   "label": "r/ZBrush"
+  },
+  {
+   "id": "nomadsculpting",
+   "label": "r/NomadSculpting"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.reddit.com/r/functionalprint/comments/1yn60mo/a_3dprinted_toothbrush_mount_made_of_pla_and_tpu/",
+   "url": "https://www.reddit.com/r/functionalprint/comments/1yn60mo/a_3dprinted_toothbrush_mount_made_of_pla_and_tpu/",
+   "name": "r/functionalprint",
+   "badge": "r/functionalprint",
+   "group": "functionalprint",
+   "headline": "ที่วางแปรงสีฟันพิมพ์ 3 มิติจาก PLA และ TPU รองรับทุกขนาด",
+   "summary": "โพสต์นี้เป็นการนำเสนอผลงานที่วางแปรงสีฟันและยาสีฟันที่ออกแบบมาให้ใช้งานได้จริง ตัวชิ้นงานพิมพ์ด้วยวัสดุ PLA และ TPU มีความยืดหยุ่นและแข็งแรงทนทาน ผู้สร้างทำออกมาหลายความยาวเพื่อให้เข้ากับแปรงและยาสีฟันทุกรูปแบบ ข้อมูลจากต้นทางมีจำกัดแต่แสดงให้เห็นถึงประโยชน์ของงานพิมพ์ 3 มิติในชีวิตประจำวัน คนในกระทู้มองว่าเป็นไอเดียที่เรียบง่ายและใช้งานได้ดี",
+   "meta": "r/functionalprint · ⬆ 1 · 💬 0",
+   "image": "https://preview.redd.it/yxbqr74c658i1.jpeg?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=46ac2c11e345fa0bcaa2fa10233627f631897965",
+   "published": "2026-12-17T22:55:37+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/PrintedMinis/comments/1yn95sq/looking_for_something_interesting_to_paint/",
+   "url": "https://www.reddit.com/r/PrintedMinis/comments/1yn95sq/looking_for_something_interesting_to_paint/",
+   "name": "r/PrintedMinis",
+   "badge": "r/PrintedMinis",
+   "group": "printedminis",
+   "headline": "ตามหามินิโมเดลแนวแฟนตาซีสุดแปลกตาสำหรับใช้วาดสี",
+   "summary": "โพสต์นี้เป็นคำถามจากผู้ใช้งานที่กำลังมองหามินิโมเดลแนวแฟนตาซีที่มีความแปลกตาเพื่อนำมาฝึกระบายสี เจ้าของโพสต์ระบุว่าไม่ต้องการโมเดลที่เป็นกองทัพแต่เน้นชิ้นงานเดี่ยว ๆ ที่น่าสนใจ มีการแนบตัวอย่างภาพโมเดลที่ต้องการมาด้วยเพื่อให้คนอื่นช่วยแนะนำแหล่งดาวน์โหลดหรือซื้อไฟล์ ข้อมูลจากต้นทางมีจำกัดและเน้นการขอคำแนะนำจากคอมมูนิตี้",
+   "meta": "r/PrintedMinis · ⬆ 1 · 💬 0",
+   "image": "",
+   "published": "2026-12-18T01:02:02+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/PrintedMinis/comments/1yn68n1/another_one_painting_minifigs_is_pretty_fun/",
+   "url": "https://www.reddit.com/r/PrintedMinis/comments/1yn68n1/another_one_painting_minifigs_is_pretty_fun/",
+   "name": "r/PrintedMinis",
+   "badge": "r/PrintedMinis",
+   "group": "printedminis",
+   "headline": "อวดผลงานระบายสีมินิฟิกเกอร์และการเตรียมโปรเจกต์เรืออับปาง",
+   "summary": "โพสต์นี้เป็นการโชว์ผลงานการระบายสีมินิฟิกเกอร์ที่ผู้พิมพ์สนุกสนานกับการทำเป็นอย่างมาก เจ้าของโพสต์ระบุว่าเหลือชิ้นสุดท้ายก่อนที่จะเริ่มโปรเจกต์พิมพ์และระบายสีซากเรือสำเภาโบราณที่กำลังจะมาถึง ข้อมูลจากต้นทางมีจำกัดเน้นการแชร์ความคืบหน้าของงานอดิเรก คนในกลุ่มชื่นชอบผลงานการลงสีและติดตามผลงานชิ้นต่อไป",
+   "meta": "r/PrintedMinis · ⬆ 1 · 💬 0",
+   "image": "https://preview.redd.it/apgu7up3858i1.jpeg?auto=webp&s=898a071cf7beee82b57d43144be225c8a37b18a0",
+   "published": "2026-12-17T23:04:15+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/ZBrush/comments/1ymytwk/lucia/",
+   "url": "https://www.reddit.com/r/ZBrush/comments/1ymytwk/lucia/",
+   "name": "r/ZBrush",
+   "badge": "r/ZBrush",
+   "group": "zbrush",
+   "headline": "แปลงโฉมตัวละคร Lucia จาก GTA VI เป็นงานสไตล์ 3D Art",
+   "summary": "โพสต์นี้เป็นผลงานปั้นโมเดล 3 มิติของตัวละคร Lucia จากเกม GTA VI ในสไตล์ศิลปะแบบ stylized ผู้สร้างระบุว่าสนุกกับการปั้นโครงหน้าและรายละเอียดองค์รวมของตัวละคร ข้อมูลจากต้นทางมีภาพตัวอย่างให้ชมหลายมุมมอง ความเห็นในกระทู้ชื่นชมว่าเก็บเอกลักษณ์ของตัวละครได้ดีมากและอยากให้ทำออกมาเป็นฟิกเกอร์จริง ๆ รวมทั้งมีการแซวเรื่องการไปโผล่ในเกม Fortnite ด้วย",
+   "meta": "r/ZBrush · ⬆ 137 · 💬 3",
+   "image": "https://preview.redd.it/443yeysob38i1.png?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=b922ea9f8a596c5c8d3b54ce91dc8dd659c3acf6",
+   "published": "2026-12-17T16:41:48+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/ZBrush/comments/1ymzl64/spider_queen_sculpted/",
+   "url": "https://www.reddit.com/r/ZBrush/comments/1ymzl64/spider_queen_sculpted/",
+   "name": "r/ZBrush",
+   "badge": "r/ZBrush",
+   "group": "zbrush",
+   "headline": "โชว์ผลงานปั้น Spider Queen พร้อมแจกวิดีโอสอนฟรี",
+   "summary": "โพสต์นี้เป็นการแชร์ผลงานการปั้นโมเดลราชินีแมงมุมด้วยโปรแกรม ZBrush เจ้าของโพสต์ได้เข้ามาแบ่งปันเบื้องหลังการทำงานผ่านความเห็นยอดนิยม โดยระบุว่ามีการบันทึกวิดีโอขั้นตอนการปั้นตั้งแต่การขึ้นฟอร์มจนถึงเก็บรายละเอียดแบบเต็มรูปแบบ ผู้ที่สนใจสามารถเข้าไปดูได้ฟรีผ่านหน้า Patreon ของผู้สร้างโดยไม่ต้องเสียเงิน เหมาะสำหรับคนที่กำลังเรียนรู้ ZBrush และการจัดสัดส่วนสิ่งมีชีวิต",
+   "meta": "r/ZBrush · ⬆ 45 · 💬 3",
+   "image": "https://preview.redd.it/ztaemdckk38i1.jpeg?width=140&height=84&auto=webp&s=6a794b2e1c26e8c13862d4cc069eb645fa5c308f",
+   "published": "2026-12-17T17:31:23+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/ZBrush/comments/1yn5rb7/shoelaces_effect_bug/",
+   "url": "https://www.reddit.com/r/ZBrush/comments/1yn5rb7/shoelaces_effect_bug/",
+   "name": "r/ZBrush",
+   "badge": "r/ZBrush",
+   "group": "zbrush",
+   "headline": "ปรัญหาบั๊กเส้นยึกยือใน ZBrush ที่ยังหาทางแก้ไม่ตก",
+   "summary": "โพสต์นี้เป็นกระทู้สอบถามปัญหาทางเทคนิคเกี่ยวกับบั๊กเส้นยึกยือคล้ายเชือกผูกรองเท้าในโปรแกรม ZBrush ผู้ใช้งานระบุว่าได้ลองเปลี่ยนเมาส์ปากกาหลายรุ่นทั้ง XP-Pen และ Wacom รวมถึงทดลองถอนอัปเดต Windows และเปลี่ยนไดรเวอร์แล้วแต่ก็ยังไม่หาย แม้ว่าโปรแกรมอื่นอย่าง Photoshop จะแก้ไขได้ด้วยปลั๊กอิน Lazy Nezumi แต่ใน ZBrush ยังคงพบปัญหาอยู่ ข้อมูลจากต้นทางแสดงถึงความอึดอัดของศิลปิน และมีผู้เข้ามาแลกเปลี่ยนข้อมูลเพื่อหาทางแก้ไข",
+   "meta": "r/ZBrush · ⬆ 1 · 💬 0",
+   "image": "https://preview.redd.it/w7entoqmz48i1.png?width=140&height=87&auto=webp&s=7fda39d988a6fb13ac1bfa8a0c32b0b3852a7e2d",
+   "published": "2026-12-17T22:44:56+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/ZBrush/comments/1ymxqy6/my_first_time_scultping_a_human_in_zbrush_any/",
+   "url": "https://www.reddit.com/r/ZBrush/comments/1ymxqy6/my_first_time_scultping_a_human_in_zbrush_any/",
+   "name": "r/ZBrush",
+   "badge": "r/ZBrush",
+   "group": "zbrush",
+   "headline": "มือใหม่หัดปั้นคนครั้งแรกใน ZBrush ขอคำแนะนำเพื่อพัฒนาฝีมือ",
+   "summary": "โพสต์นี้เป็นคำถามจากนักศึกษาที่เพิ่งเริ่มเรียนรู้การปั้นโมเดลมนุษย์ในโปรแกรม ZBrush เป็นครั้งแรกในมหาวิทยาลัย เจ้าของโพสต์กำลังฝึกฝนและต้องการคำแนะนำจากผู้มีประสบการณ์เพื่อพัฒนาทักษะให้เก่งขึ้น ข้อมูลจากต้นทางมีจำกัดเนื่องจากเป็นงานระหว่างทำเพื่อการฝึกซ้อม คนในคอมมูนิตี้มักจะเข้ามาให้กำลังใจและแนะนำเคล็ดลับพื้นฐานเกี่ยวกับการจัดสัดส่วน",
+   "meta": "r/ZBrush · ⬆ 1 · 💬 0",
+   "image": "https://preview.redd.it/p8zz8wmgy28i1.png?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=e859f53b471d20f7e6d9010bd1834829fb151a9a",
+   "published": "2026-12-17T15:28:13+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/NomadSculpting/comments/1yn2o0t/female_bust_practice/",
+   "url": "https://www.reddit.com/r/NomadSculpting/comments/1yn2o0t/female_bust_practice/",
+   "name": "r/NomadSculpting",
+   "badge": "r/NomadSculpting",
+   "group": "nomadsculpting",
+   "headline": "ฝึกปั้นส่วนหัวและช่วงบนของผู้หญิงแบบไม่มีคอนเซปต์",
+   "summary": "โพสต์นี้เป็นการโชว์ผลงานการปั้นโมเดลส่วนหัวและช่วงบนของผู้หญิงเพื่อฝึกฝนฝีมือ โดยผู้สร้างระบุว่าเป็นการปั้นแบบอิสระไม่มีต้นแบบหรือคอนเซปต์ล่วงหน้า ข้อมูลจากต้นทางมีภาพผลงานที่กำลังฝึกซ้อมให้ชม ความเห็นในกระทู้ชื่นชมความสวยงามของชิ้นงานโดยเฉพาะส่วนของเส้นผม และมีคนเข้ามาสอบถามขอคลิปวิดีโอเร่งเวลาเพื่อศึกษาขั้นตอนการทำผมด้วย",
+   "meta": "r/NomadSculpting · ⬆ 42 · 💬 4",
+   "image": "https://preview.redd.it/s6k79tqaf48i1.png?width=140&height=140&crop=1%3A1%2Csmart&auto=webp&s=1e69273e6a5f89b26f01be46b123f1dd6313195a",
+   "published": "2026-12-17T20:27:58+07:00",
+   "translated": true
+  }
+ ]
+}

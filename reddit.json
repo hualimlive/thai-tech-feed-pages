@@ -1,0 +1,209 @@
+{
+ "version": 1,
+ "source": "reddit",
+ "title": "Reddit เทคภาษาไทย",
+ "description": "สรุปโพสต์ยอดนิยมประจำวันจาก r/technology, r/gadgets, r/LocalLLaMA และ r/Android เป็นภาษาไทย",
+ "updated": "2026-12-19T12:24:59+07:00",
+ "groups": [
+  {
+   "id": "technology",
+   "label": "r/technology"
+  },
+  {
+   "id": "gadgets",
+   "label": "r/gadgets"
+  },
+  {
+   "id": "localllama",
+   "label": "r/LocalLLaMA"
+  },
+  {
+   "id": "android",
+   "label": "r/Android"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.reddit.com/r/technology/comments/1yn0dkm/tiktok_has_been_fined_1900000000_by_the_eu_for/",
+   "url": "https://www.reddit.com/r/technology/comments/1yn0dkm/tiktok_has_been_fined_1900000000_by_the_eu_for/",
+   "name": "r/technology",
+   "badge": "r/technology",
+   "group": "technology",
+   "headline": "TikTok โดนสหภาพยุโรปปรับเงินก้อนโตข้อหาออกแบบฟีเจอร์เสพติด",
+   "summary": "TikTok ถูกสหภาพยุโรปสั่งปรับเงินมูลค่า 1,900 ล้านยูโร เนื่องจากมีระบบการออกแบบฟีเจอร์ที่เข้าข่ายทำให้ผู้ใช้งานเสพติดหน้าจอ รูปแบบการปัดฟีดวิดีโอสั้นแบบรัว ๆ ถูกเปรียบเปรยว่าเหมือนกระบวนการดัดนิสัยชวนอึดอัดที่ออกแบบมาเพื่อสร้างพฤติกรรมเสพติดโดยเฉพาะ ผู้ใช้งานในกระทู้ส่วนใหญ่แสดงความเห็นด้วยและพากันแซวติดตลกว่าแพลตฟอร์มอื่น ๆ อย่าง Google หรือ Meta ก็ควรโดนมาตรการลักษณะนี้เช่นกัน",
+   "meta": "r/technology · ⬆ 14731 · 💬 1117",
+   "image": "https://external-preview.redd.it/Oj59qYu2KzOiU4TYpDHJnSht7_RsBxU5_DepwKfcjP8.jpeg?auto=webp&s=835cd33a435cfcb09f0ad89b0c72fecdda957343",
+   "published": "2026-12-17T18:21:42+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/technology/comments/1yn15f5/google_search_now_forces_you_to_log_in_after_3/",
+   "url": "https://www.reddit.com/r/technology/comments/1yn15f5/google_search_now_forces_you_to_log_in_after_3/",
+   "name": "r/technology",
+   "badge": "r/technology",
+   "group": "technology",
+   "headline": "Google Search บังคับให้ผู้ใช้งานต้องล็อกอินหลังดูผลลัพธ์ 3 หน้า",
+   "summary": "Google ยืนยันว่าได้เริ่มบังคับให้ผู้ใช้งานต้องลงชื่อเข้าใช้บัญชี Google หากต้องการเปิดดูหน้าผลการค้นหาหน้าที 4 เป็นต้นไปบนคอมพิวเตอร์เดสก์ท็อป โดยทางบริษัทชี้แจงว่ามาตรการนี้ทำไปเพื่อป้องกันปัญหาฟอร์มสแปม การละเมิด และระบบดูดข้อมูลอัตโนมัติ การเปลี่ยนแปลงนี้ส่งผลให้ผู้ใช้ที่ไม่ต้องการล็อกอินหรือใช้โหมดไม่ระบุตัวตนไม่สามารถค้นหาข้อมูลต่อเนื่องได้ลึกเหมือนเคย ผู้ใช้งานในกระทู้แสดงความไม่พอใจอย่างมากและหันไปใช้บริการเครื่องมือค้นหาอื่นแทน",
+   "meta": "r/technology · ⬆ 1366 · 💬 183",
+   "image": "https://external-preview.redd.it/OoNf3RE9g5g0UKK5suUIalA2jllrN9fOATymuOENVrE.jpeg?auto=webp&s=683e87011806cad59b5f609435b90d098a9aaee4",
+   "published": "2026-12-17T19:08:18+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/technology/comments/1ymuufh/south_korean_who_reported_semiconductor_tech_leak/",
+   "url": "https://www.reddit.com/r/technology/comments/1ymuufh/south_korean_who_reported_semiconductor_tech_leak/",
+   "name": "r/technology",
+   "badge": "r/technology",
+   "group": "technology",
+   "headline": "ชาวเกาหลีใต้ผู้แจ้งเบาะแสเทคโนโลยีเซมิคอนดักเตอร์รั่วไหลถูกจำคุกในจีน",
+   "summary": "วิศวกรผู้เชี่ยวชาญชาวเกาหลีใต้ที่ทำงานอยู่ในบริษัทเซมิคอนดักเตอร์ของจีน ตรวจพบการรั่วไหลของเทคโนโลยีชิปเกาหลีใต้และได้ส่งมอบหลักฐานให้แก่หน่วยข่าวกรองของเกาหลีใต้ แต่สุดท้ายเขากลับถูกศาลจีนตัดสินลงโทษจำคุกเป็นเวลา 8 ปี ในขณะที่วิศวกรผู้ขโมยเทคโนโลยีตัวจริงกลับได้รับโทษจำคุกเพียง 5 ปี ข้อมูลจากต้นทางและผู้คนในกระทู้ระบุถึงความอยุติธรรมของคดีนี้ พร้อมทั้งสะท้อนมุมมองว่าจีนกำลังเร่งดำเนินคดีและเพ่งเล็งบุคลากรจากหลากหลายประเทศอย่างเข้มงวด",
+   "meta": "r/technology · ⬆ 1065 · 💬 89",
+   "image": "https://external-preview.redd.it/4fZ2bChkradUALz0LoCbzyucZmMq4OeoJEgaFi8vZ_8.png?auto=webp&s=2b0094b3bfbc9737aa437a0500542ce376a8f727",
+   "published": "2026-12-17T12:27:20+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/technology/comments/1yn1ggd/americas_largest_power_grid_operator_may_cut/",
+   "url": "https://www.reddit.com/r/technology/comments/1yn1ggd/americas_largest_power_grid_operator_may_cut/",
+   "name": "r/technology",
+   "badge": "r/technology",
+   "group": "technology",
+   "headline": "ผู้ดูแลระบบไฟฟ้าสหรัฐฯ อาจตัดไฟศูนย์ข้อมูลเพื่อป้องกันไฟดับทั่วภูมิภาค",
+   "summary": "PJM ผู้ดูแลระบบส่งไฟฟ้าขนาดใหญ่ที่สุดในสหรัฐอเมริกา ออกคำเตือนว่าอาจจำเป็นต้องตัดกระแสไฟฟ้าที่จ่ายไปยังศูนย์ข้อมูลในช่วงวันที่อากาศร้อนจัดของฤดูร้อนหน้า เพื่อป้องกันไม่ให้เกิดเหตุการณ์ไฟฟ้าดับเป็นวงกว้างในเขตมหานครวอชิงตัน ดี.ซี. เนื่องจากศูนย์ข้อมูลจำนวนมากในย่านนอร์เทิร์นเวอร์จิเนียใช้พลังงานไฟฟ้ามหศาลจนเกินขีดความสามารถของโรงไฟฟ้าในพื้นที่ ความเคลื่อนไหวนี้ทำให้เกิดเสียงวิพากษ์วิจารณ์ในกระทู้ว่าโครงสร้างพื้นฐานด้านพลังงานของประเทศมีความเปราะบาง และอาจผลักดันให้ศูนย์ข้อมูลหันไปสร้างโรงไฟฟ้าพลังงานฟอสซิลใช้เองเพื่อความมั่นคง",
+   "meta": "r/technology · ⬆ 999 · 💬 69",
+   "image": "https://external-preview.redd.it/4O70tpIG6k_dUHaBYOqMHLvwgSa_733JzFw92Qdvdc0.jpeg?auto=webp&s=1a513e2595623d2c704e3083fa9cc12e92b8be44",
+   "published": "2026-12-17T19:25:16+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/gadgets/comments/1yn4k50/sawwielding_forestry_drone_cleaves_trees_from/",
+   "url": "https://www.reddit.com/r/gadgets/comments/1yn4k50/sawwielding_forestry_drone_cleaves_trees_from/",
+   "name": "r/gadgets",
+   "badge": "r/gadgets",
+   "group": "gadgets",
+   "headline": "บริษัทสวีเดนพัฒนาโดรนติดเลื่อยไฟฟ้าสำหรับตัดแต่งต้นไม้จากมุมสูง",
+   "summary": "บริษัท AirForestry จากประเทศสวีเดนได้พัฒนาโดรนยกของขนาดหนักที่ติดตั้งเครื่องมือตัดแต่งกิ่งไม้และลำต้น เพื่อใช้ในการจัดการป่าไม้ทดแทนเครื่องจักรขนาดใหญ่แบบเดิม วิธีการนี้ช่วยแก้ปัญหาเรื่องเครื่องจักรหนักที่มักสร้างความเสียหายต่อหน้าดิน รากไม้ และสัตว์ป่า รวมถึงช่วยลดการปล่อยก๊าซคาร์บอนเพราะระบบการทำงานใช้พลังงานไฟฟ้าและควบคุมด้วย AI โดยโดรนจะบินไปคลุมเหนือต้นไม้เป้าหมายเพื่อตัดแต่งกิ่งโดยที่ตัวเครื่องไม่ต้องสัมผัสพื้นดินเลย",
+   "meta": "r/gadgets · ⬆ 70 · 💬 34",
+   "image": "https://external-preview.redd.it/mij2qM0TfSNGA2D4zkMBOudPKoVsxaoSTxRHym_LG0w.jpeg?auto=webp&s=33164c2f2cc2c53581bf7c69b82197b45fa4c965",
+   "published": "2026-12-17T21:54:47+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/gadgets/comments/1yn7333/kindle_click_review_the_best_pageturner_remote/",
+   "url": "https://www.reddit.com/r/gadgets/comments/1yn7333/kindle_click_review_the_best_pageturner_remote/",
+   "name": "r/gadgets",
+   "badge": "r/gadgets",
+   "group": "gadgets",
+   "headline": "รีวิว Kindle Click รีโมทพลิกหน้าจอสำหรับเครื่องอ่านอีบุ๊ก Kindle",
+   "summary": "บทความนี้เป็นการรีวิวอุปกรณ์เสริม Kindle Click ซึ่งเป็นรีโมทคอนโทรลสำหรับช่วยพลิกหน้าจอของเครื่องอ่านหนังสืออิเล็กทรอนิกส์ Kindle เพื่ออำนวยความสะดวกให้ผู้ใช้งานสามารถอ่านหนังสือได้โดยไม่ต้องเอื้อมมือมาสัมผัสหน้าจอบ่อยครั้ง ข้อมูลจากต้นทางมีจำกัดเนื่องจากเป็นลิงก์บทความรีวิวสินค้าโดยตรง",
+   "meta": "r/gadgets · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/4yl_bWgwzNl9DCdS6Gi6p-0mDVni5sfuPSV9guuKaPA.jpeg?auto=webp&s=d357623e8752cb7404cd74c44e885b3941ffccc8",
+   "published": "2026-12-17T23:38:29+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/LocalLLaMA/comments/1yn4xut/mistral_nemochonk_95ba7b_422ba24b/",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn4xut/mistral_nemochonk_95ba7b_422ba24b/",
+   "name": "r/LocalLLaMA",
+   "badge": "r/LocalLLaMA",
+   "group": "localllama",
+   "headline": "Mistral AI ปล่อยโมเดลใหม่ในชื่อ Mistral NemoChonk",
+   "summary": "มีรายงานการพบโมเดลปัญญาประดิษฐ์รุ่นใหม่จาก Mistral AI ในชื่อ Mistral NemoChonk ขนาด 95B และ 422B ซึ่งมาพร้อมไฟล์ข้อมูลกำกับและน้ำหนักโมเดลที่ถูกปล่อยออกมาบนโลกออนไลน์ ข้อมูลจากต้นทางยังมีจำกัดเนื่องจากเป็นการประกาศผ่านโพสต์และทวีตที่เพิ่งถูกกู้คืนกลับมา ผู้ใช้งานในกระทู้ความเห็นต่างตื่นเต้นและคาดหวังว่าขนาดพารามิเตอร์ดังกล่าวจะกลายเป็นขนาดที่เหมาะสมลงตัวสำหรับการรันโมเดลบนฮาร์ดแวร์ภายในเครื่องส่วนตัว",
+   "meta": "r/LocalLLaMA · ⬆ 534 · 💬 120",
+   "image": "https://preview.redd.it/2dbgdm0gy48i1.png?auto=webp&s=1c6e74b7d17855d80ae7eeb78eadaab3b1329f8a",
+   "published": "2026-12-17T22:10:25+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/LocalLLaMA/comments/1yn5gq1/llamacpp_build_failed_on_airgapped_host/",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn5gq1/llamacpp_build_failed_on_airgapped_host/",
+   "name": "r/LocalLLaMA",
+   "badge": "r/LocalLLaMA",
+   "group": "localllama",
+   "headline": "การคอมไพล์ llama.cpp บนเครื่องที่ไม่มีอินเทอร์เน็ตประสบปัญหาผิดพลาด",
+   "summary": "ผู้ใช้งานพบปัญหาการคอมไพล์ซอร์สโค้ดของ llama.cpp บนโฮสต์ที่ไม่มีการเชื่อมต่ออินเทอร์เน็ต เนื่องจากโค้ดชุดล่าสุดมีความพยายามดาวน์โหลดไลบรารีภายนอกอย่าง shaderc และไฟล์ dependencies แบบอัตโนมัติระหว่างกระบวนการบิวด์โดยไม่มีสวิตช์คำสั่งให้ปิดใช้งาน เหตุการณ์นี้ทำให้กลุ่มผู้ใช้ที่เน้นเรื่องความปลอดภัยและความเป็นส่วนตัวรู้สึกผิดหวัง เนื่องจากมองว่าการดึงข้อมูลจากภายนอกโดยไม่แจ้งล่วงหน้าขัดต่อแนวปฏิบัติที่ดีด้านความปลอดภัย ถึงแม้จะมีคู่มือให้สร้างไลบรารีดังกล่าวเองแบบออฟไลน์ได้ก็ตาม",
+   "meta": "r/LocalLLaMA · ⬆ 92 · 💬 26",
+   "image": "https://external-preview.redd.it/agimFVW8_z2oUSUS0ya0QCHEQgvDtG6maf30Gypv_SE.png?auto=webp&s=76258fdb7ea8179adadb65ed8d504cc48da9c57b",
+   "published": "2026-12-17T22:32:47+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/LocalLLaMA/comments/1yn0bf1/qwen4_35b_a3b_made_this_black_hole_render_with/",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn0bf1/qwen4_35b_a3b_made_this_black_hole_render_with/",
+   "name": "r/LocalLLaMA",
+   "badge": "r/LocalLLaMA",
+   "group": "localllama",
+   "headline": "การใช้ LLM ช่วยเขียนโค้ดเรนเดอร์ภาพหลุมดำด้วย three.js",
+   "summary": "ผู้ใช้งานกระทู้แชร์ผลงานการใช้โมเดล Qwen4 35B ร่วมกับฮาร์ดแวร์การ์ดจอสมรรถนะสูง เพื่อเขียนโค้ดเรนเดอร์ภาพจำลองหลุมดำผ่านไลบรารี three.js สำเร็จโดยใช้เวลาทำความเข้าใจและปรับแต่งอยู่เกือบสองวันเต็ม ฟีเจอร์กราฟิกที่สร้างขึ้นประกอบด้วยจานพอกพูนมวลแบบสามมิติ การทำ raymarching และเอฟเฟกต์แสงต่าง ๆ ผู้ในกระทู้แสดงความทึ่งที่โมเดลขนาดเล็กสามารถเขียนโค้ดกราฟิกซับซ้อนและควบคุมองค์ประกอบภาพออกมาได้ดีเยี่ยม",
+   "meta": "r/LocalLLaMA · ⬆ 83 · 💬 29",
+   "image": "https://external-preview.redd.it/aTRtNmxmcjdzMzhpMdjpfgjMzqnJHkjOxk1oLF39nFIuC6XSTHNUI_Fi5ne0.png?format=pjpg&auto=webp&s=065c3521b66a73f17dce9d0625d2204be92e4371",
+   "published": "2026-12-17T18:17:51+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/LocalLLaMA/comments/1yn3o90/common_add_moecachefit_to_pick_the_moe_cache/",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn3o90/common_add_moecachefit_to_pick_the_moe_cache/",
+   "name": "r/LocalLLaMA",
+   "badge": "r/LocalLLaMA",
+   "group": "localllama",
+   "headline": "llama.cpp เพิ่มพารามิเตอร์ moe-cache-fit ช่วยปรับแต่งแคช MoE อัตโนมัติ",
+   "summary": "การอัปเดตพูลรีเควสต์ใหม่ใน llama.cpp ได้เพิ่มตัวเลือกคำสั่ง --moe-cache-fit ซึ่งช่วยคำนวณและเลือกค่าพารามิเตอร์แคชสำหรับโมเดลประเภท MoE ให้เหมาะสมโดยอัตโนมัติ ช่วยลดความยุ่งยากในการที่ผู้ใช้ต้องมานั่งจูนค่าคอนฟิกด้วยตัวเองทีละตัว ฟีเจอร์นี้ช่วยเพิ่มประสิทธิภาพและความเร็วในการประมวลผลสำหรับผู้ใช้งานฮาร์ดแวร์ที่จำกัด แม้ว่าประสิทธิภาพการช่วยประมวลผลผ่านหน่วยความจำซีพียูจะแตกต่างกันไปตามสเปกเครื่องแต่ละรุ่นก็ตาม",
+   "meta": "r/LocalLLaMA · ⬆ 76 · 💬 10",
+   "image": "https://external-preview.redd.it/OfrSdrUG6bbk7rQSsXq4ZeSNO9tUVoRkTylgl3oeLz4.png?auto=webp&s=b0eccf16265fa52794b039d3eb52b4531db0352d",
+   "published": "2026-12-17T21:15:22+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/Android/comments/1yn4fma/new_study_finds_samsung_galaxy_watch_helped/",
+   "url": "https://www.reddit.com/r/Android/comments/1yn4fma/new_study_finds_samsung_galaxy_watch_helped/",
+   "name": "r/Android",
+   "badge": "r/Android",
+   "group": "android",
+   "headline": "ผลการศึกษาเผย Samsung Galaxy Watch ช่วยตรวจจับภาวะหยุดหายใจขณะหลับได้",
+   "summary": "งานวิจัยทางคลินิกที่สนับสนุนโดย Samsung และนำโดย Stanford Medicine พบว่าฟีเจอร์ตรวจจับภาวะหยุดหายใจขณะหลับใน Samsung Galaxy Watch สามารถช่วยตรวจพบสัญญาณของภาวะดังกล่าวในระดับปานกลางถึงรุนแรงได้ถูกต้องถึง 94% ของผู้เข้าร่วมการทดลอง การศึกษานี้จัดทำขึ้นเพื่อยืนยันว่าสมาร์ตวอทช์ในชีวิตประจำวันสามารถใช้เป็นเครื่องมือคัดกรองเบื้องต้นที่เข้าถึงได้ง่าย ช่วยลดอุปสรรคด้านค่าใช้จ่ายและความยุ่งยากในการต้องไปตรวจการนอนหลับที่โรงพยาบาล",
+   "meta": "r/Android · ⬆ 33 · 💬 2",
+   "image": "https://external-preview.redd.it/0JtEnWx2jp21QpT2dfBoDF9BVL3hZbRg2wRudmqot3M.jpeg?auto=webp&s=20b517103d4822e9a1a6678c3aceab87130c5a5e",
+   "published": "2026-12-17T21:49:08+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/Android/comments/1yn8zi5/lawnchair_launcher_heads_up_some_of_you_may_have/",
+   "url": "https://www.reddit.com/r/Android/comments/1yn8zi5/lawnchair_launcher_heads_up_some_of_you_may_have/",
+   "name": "r/Android",
+   "badge": "r/Android",
+   "group": "android",
+   "headline": "Lawnchair ยืนยัน Google Feed ใช้งานไม่ได้ เกิดจากความตั้งใจของ Google",
+   "summary": "ทีมพัฒนา Launcher ชื่อดัง Lawnchair ออกมาแจ้งเตือนผู้ใช้งานว่าฟีเจอร์ Google Feed หยุดทำงานลงอย่างกะทันหัน ซึ่งทางทีมงานได้ตรวจสอบและยืนยันแล้วว่าเป็นความเคลื่อนไหวที่ตั้งใจทำขึ้นโดยฝั่ง Google เอง ข้อมูลจากต้นทางมีข้อจำกัดเนื่องจากลิงก์อ้างอิงชี้ไปยังแพลตฟอร์มโซเชียลมีเดียที่ต้องเปิดใช้งาน JavaScript ทำให้ไม่สามารถดึงรายละเอียดเชิงลึกเพิ่มเติมจากประกาศฉบับเต็มได้ทันที",
+   "meta": "r/Android · ⬆ 1 · 💬 1",
+   "image": "",
+   "published": "2026-12-18T00:55:31+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/Android/comments/1yn8rni/the_redmagic_12_pro_supports_osaifukeitai_felica/",
+   "url": "https://www.reddit.com/r/Android/comments/1yn8rni/the_redmagic_12_pro_supports_osaifukeitai_felica/",
+   "name": "r/Android",
+   "badge": "r/Android",
+   "group": "android",
+   "headline": "สมาร์ทโฟน REDMAGIC 12 Pro รองรับระบบ Osaifu-Keitai FeliCa",
+   "summary": "มีการประกาศยืนยันว่าสมาร์ทโฟนรุ่น REDMAGIC 12 Pro รองรับการใช้งาน Osaifu-Keitai หรือเทคโนโลยี FeliCa ซึ่งเป็นระบบกระเป๋าเงินดิจิทัลและ NFC ที่นิยมใช้งานอย่างแพร่หลายในประเทศญี่ปุ่น ข้อมูลจากต้นทางมีจำกัดมากและเป็นเพียงการประกาศสั้น ๆ ผ่านทางโซเชียลมีเดีย จึงไม่มีรายละเอียดทางเทคนิคอื่น ๆ เพิ่มเติมในโพสต์นี้",
+   "meta": "r/Android · ⬆ 1 · 💬 1",
+   "image": "",
+   "published": "2026-12-18T00:46:31+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/Android/comments/1yn81en/exclusive_heres_the_galaxy_xcover8_pro_scan/",
+   "url": "https://www.reddit.com/r/Android/comments/1yn81en/exclusive_heres_the_galaxy_xcover8_pro_scan/",
+   "name": "r/Android",
+   "badge": "r/Android",
+   "group": "android",
+   "headline": "เผยภาพแรก Samsung Galaxy XCover8 Pro Scan สมาร์ทโฟนสายลุยพร้อมเครื่องสแกน",
+   "summary": "หลุดภาพและรายละเอียดของสมาร์ทโฟนรุ่นใหม่ Samsung Galaxy XCover 8 Pro Scan ที่ออกแบบมาเพื่อการใช้งานภาคสนามในคลังสินค้าและงานโลจิสติกส์โดยเฉพาะ ตัวเครื่องมีความทนทานสูงตามแบบฉบับตระกูล XCover มาพร้อมฟีเจอร์เครื่องสแกนบาร์โค้ดและระบบอ่าน RFID ในตัว ช่วยลดความจำเป็นในการพกพาอุปกรณ์แยกชิ้นและเพิ่มความสะดวกให้พนักงานหน้างาน นอกจากนี้ยังมีแบตเตอรี่ความจุ 5000mAh ที่สามารถถอดเปลี่ยนได้ทันทีโดยไม่ต้องปิดเครื่อง ข้อมูลจากต้นทางระบุว่าอุปกรณ์นี้มุ่งเจาะกลุ่มธุรกิจค้าปลีกและการขนส่งโดยเฉพาะ",
+   "meta": "r/Android · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/yX_DcAurjHaF9LZUt5BeWjRdJmeuPAon90DbdIZo9zs.jpeg?auto=webp&s=6ca3219f93ee484deacdc7092197f56705185845",
+   "published": "2026-12-18T00:17:01+07:00",
+   "translated": true
+  }
+ ]
+}

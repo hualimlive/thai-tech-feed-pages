@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "source": "reddot",
+ "title": "Red Dot Design Award ภาษาไทย",
+ "description": "สรุปข่าวรางวัลออกแบบ Red Dot ผลงานที่ได้รางวัล และบทสัมภาษณ์นักออกแบบ เป็นภาษาไทย",
+ "updated": "2026-12-19T12:26:39+07:00",
+ "groups": [
+  {
+   "id": "reddot",
+   "label": "Red Dot"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.red-dot.org/magazine/red-dot-year-in-review-2026",
+   "url": "https://www.red-dot.org/magazine/red-dot-year-in-review-2026",
+   "name": "Red Dot",
+   "badge": "Red Dot",
+   "group": "reddot",
+   "headline": "สรุปภาพรวมและผลงานเด่นจากเวที Red Dot Award ประจำปี 2026",
+   "summary": "บทความนี้สรุปภาพรวมการประกวดออกแบบระดับโลก Red Dot Award ประจำปี 2026 ที่มีการตัดสินผลงานจาก 61 ประเทศทั่วโลกโดยคณะกรรมการผู้เชี่ยวชาญจาก 19 ประเทศ งานประกาศรางวัลจัดขึ้นที่ Aalto Theater ในเมือง Essen ประเทศเยอรมนี เพื่อมอบรางวัลให้กับผลงานและนักออกแบบในหลายสาขา ไฮไลต์สำคัญคือการมอบรางวัลเกียรติยศ Red Dot: Design Team of the Year 2026 ให้แก่ Epson Design จากผลงานที่ผสานความแม่นยำทางเทคโนโลยีเข้ากับการออกแบบที่เน้นมนุษย์เป็นศูนย์กลาง ภายใต้ปรัชญา Sho-Sho-Sei ของญี่ปุ่นที่เน้นความกะทัดรัดและมีประสิทธิภาพสูง การตัดสินในปีนี้เน้นการประเมินจากดีไซน์ ฟังก์ชัน คุณค่าในการใช้งาน และระดับของนวัตกรรม",
+   "meta": "",
+   "image": "https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261216_Jahresrueckblick_2026/Header_11.png",
+   "published": "2026-12-18T20:19:47+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.red-dot.org/magazine/jewel",
+   "url": "https://www.red-dot.org/magazine/jewel",
+   "name": "Red Dot",
+   "badge": "Red Dot",
+   "group": "reddot",
+   "headline": "บรรจุภัณฑ์ไวน์สะท้อนความหรูหราที่คว้ารางวัล Red Dot",
+   "summary": "บทความนี้พูดถึงผลงานออกแบบบรรจุภัณฑ์และขวดไวน์รุ่นฉลองครบรอบของแบรนด์ Tenuta Ulisse จากอิตาลี โดยสตูดิโอ Spazio Di Paolo เป็นผู้สร้างสรรค์ผลงานชิ้นนี้ จุดเด่นอยู่ที่กล่องของขวัญที่พิมพ์นูน ขวดแก้วสลักลาย และกำไลข้อมือเคลือบทองคำแท้ที่ถอดออกมาสวมใส่เป็นเครื่องประดับได้จริง ผลงานชิ้นนี้ได้รับรางวัล Red Dot: Grand Prix ในเวที Red Dot Award: Brands & Communication Design 2026 การออกแบบเน้นสร้างประสบการณ์ความหรูหราที่เชื่อมโยงความทรงจำและอารมณ์ความรู้สึกของผู้ใช้งานเข้ากับตัวแบรนด์",
+   "meta": "",
+   "image": "https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261214_Jewel_Ein_Design_das_zum_Erinnern_einlaedt/Header_Jewel.png",
+   "published": "2026-12-18T14:28:06+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.red-dot.org/magazine/red-dot-in-japan-design-als-dialog",
+   "url": "https://www.red-dot.org/magazine/red-dot-in-japan-design-als-dialog",
+   "name": "Red Dot",
+   "badge": "Red Dot",
+   "group": "reddot",
+   "headline": "งาน Red Dot Winners Reception ฉลองความสำเร็จดีไซน์ญี่ปุ่น",
+   "summary": "งานเลี้ยงรับรอง Red Dot Winners Reception ณ กรุงโตเกียว จัดขึ้นเพื่อสานต่อความสัมพันธ์และการแลกเปลี่ยนระหว่างเวที Red Dot กับวงการออกแบบในประเทศญี่ปุ่น บทความกล่าวถึงแนวคิดการออกแบบของญี่ปุ่นที่เน้นความชัดเจน ความแม่นยำ และการใช้วัสดุอย่างใส่ใจ ซึ่งสะท้อนผ่านทีมออกแบบชั้นนำอย่าง Epson Design ที่ได้รับรางวัล Red Dot: Design Team of the Year ประจำปี 2026 งานนี้จัดร่วมกันโดย Japan Industrial Design Association (JIDA) และผู้บริหารระดับสูงของ Red Dot โดยมีตัวแทนจากบริษัทญี่ปุ่นชื่อดังเข้าร่วมงานเป็นจำนวนมาก พร้อมทั้งกล่าวถึงเกียรติยศ Red Dot: Personality Prize ที่เคยมอบให้กับ Hiroshi Ishibashi ในปี 2023 เพื่อยกย่องบทบาทการส่งเสริมงานดีไซน์",
+   "meta": "",
+   "image": "https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261214_Japan_Dinner/Header5.png",
+   "published": "2026-12-17T17:19:54+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.red-dot.org/magazine/worlds-best-communication-design-at-the-red-dot-design-museum-essen",
+   "url": "https://www.red-dot.org/magazine/worlds-best-communication-design-at-the-red-dot-design-museum-essen",
+   "name": "Red Dot",
+   "badge": "Red Dot",
+   "group": "reddot",
+   "headline": "นิทรรศการ World’s Best Communication Design ที่ Essen",
+   "summary": "พิพิธภัณฑ์ Red Dot Design Museum Essen จัดนิทรรศการพิเศษ World’s Best Communication Design โดยรวบรวมผลงานที่ชนะรางวัลจากเวที Red Dot Award: Brands & Communication Design 2026 มาจัดแสดง ไฮไลต์สำคัญคือผลงาน Soft Faces ซึ่งเป็นอินเทอร์แอกทีฟติดตั้งที่พัฒนาร่วมกันระหว่าง Elastique. และ Fatboy โดยใช้บีนแบ็กขนาดใหญ่เป็นพื้นผิวฉายภาพเคลื่อนไหวของผู้ชม งานนี้ยังมีการเปิดตัวหนังสือ International Yearbook Brands & Communication Design 2026/2027 ที่ออกแบบปกเป็นวัตถุเชิงพื้นที่สะท้อนความสัมพันธ์ระหว่างมนุษย์และเทคโนโลยี ผู้เข้าร่วมงานประกอบด้วยตัวแทนนักออกแบบและคณะกรรมการตัดสินจากหลากหลายโครงการที่ได้รับรางวัล",
+   "meta": "",
+   "image": "https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261215_Worlds_best_Communication_Design_Vernissage/Header2.png",
+   "published": "2026-12-17T17:19:09+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.red-dot.org/magazine/polestar-5",
+   "url": "https://www.red-dot.org/magazine/polestar-5",
+   "name": "Red Dot",
+   "badge": "Red Dot",
+   "group": "reddot",
+   "headline": "เว็บไซต์รถยนต์ Polestar 5 คว้ารางวัล Red Dot",
+   "summary": "บทความนี้พูดถึงการออกแบบเว็บไซต์นำรถยนต์ไฟฟ้า Polestar 5 ของค่ายรถยนต์สัญชาติสวีเดน Polestar โดยทีมออกแบบดิจิทัล จุดเด่นคือการใช้ลูกเล่นการเลื่อนหน้าจอเพื่อเปิดเผยรายละเอียด ตัวรถ แสง เงา และข้อมูลทางเทคนิคทีละส่วนอย่างเป็นระบบ ผลงานชิ้นนี้ได้รับรางวัล Red Dot: Grand Prix ในเวที Red Dot Award: Brands & Communication Design 2026 ดีไซเนอร์ระบุว่าการออกแบบนี้ช่วยควบคุมจังหวะการมองเห็นและสร้างการเล่าเรื่องด้วยภาพที่ผสมผสานอารมณ์ความรู้สึกเข้ากับความชัดเจนของข้อมูลผลิตภัณฑ์ได้อย่างลงตัว",
+   "meta": "",
+   "image": "https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261215_Polestar_5/Header_Polestar.png",
+   "published": "2026-12-17T16:38:18+07:00",
+   "translated": true
+  }
+ ]
+}

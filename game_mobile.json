@@ -1,0 +1,256 @@
+{
+ "version": 1,
+ "source": "game_mobile",
+ "title": "ข่าวเกมมือถือ (Android) ภาษาไทย",
+ "description": "สรุปข่าวเกมมือถือ เน้น Android จาก Pocket Gamer, MobileGamer.biz และเว็บข่าว Android เป็นภาษาไทย",
+ "updated": "2026-12-19T12:26:06+07:00",
+ "groups": [
+  {
+   "id": "pocketgamer",
+   "label": "Pocket Gamer"
+  },
+  {
+   "id": "mobilegamer",
+   "label": "MobileGamer.biz"
+  },
+  {
+   "id": "androidpolice",
+   "label": "Android Police"
+  },
+  {
+   "id": "androidauthority",
+   "label": "Android Authority"
+  },
+  {
+   "id": "androidcentral",
+   "label": "Android Central"
+  },
+  {
+   "id": "pockettactics",
+   "label": "Pocket Tactics"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface",
+   "url": "https://www.androidcentral.com/gaming/virtual-reality/samsungs-color-display-smart-glasses-rumored-for-2027-pricing-theories-surface",
+   "name": "Android Central",
+   "badge": "Android Central",
+   "group": "androidcentral",
+   "headline": "ลือ Samsung ซุ่มพัฒนาแว่น XR จอสี เปิดตัวปี 2027",
+   "summary": "รายงานข่าวระบุว่า Samsung กำลังพัฒนาแว่นตาอัจฉริยะรุ่นใหม่ที่มาพร้อมจอแสดงผลแบบสี รองรับแพลตฟอร์ม Android XR เพื่อแข่งขันกับ Meta แว่นตารุ่นนี้ใช้ชื่อโค้ดเนมว่า Project Haean คาดว่าจะมีราคาอยู่ระหว่างรุ่นประหยัดและชุดหูฟังราคาแพง หน้าจออาจใช้เทคโนโลยี OLED หรือ LED ขนาดบางเฉียบไม่เกิน 0.2 นิ้ว และอาจเปิดตัวอย่างเป็นทางการในช่วงเดือนตุลาคมปี 2027 โดยเน้นแสดงผลข้อความ การแจ้งเตือน และไอคอนต่างๆ",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/FRMcVUUKg4KCKqgSgcAFwQ-1920-80.jpg",
+   "published": "2026-12-19T01:53:02+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/the-wrapp/113/",
+   "url": "https://www.pocketgamer.com/the-wrapp/113/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "สรุปข่าวเกมมือถือและอีเวนต์เด่นประจำสัปดาห์",
+   "summary": "ทีมงาน Pocket Gamer เผยแพร่บทความพูดถึงเกมมือถือที่กำลังเล่นในช่วงสุดสัปดาห์นี้ มีประเด็นน่าสนใจจากหลายเกม เช่น Pokémon Trading Card Game Pocket และการกลับมาของ Clone Pokémon ใน Pokémon Go นอกจากนี้ยังพูดถึงเกมใหม่แนวผจญภัยเซลล์อย่าง Pathogenic รวมถึงการแข่งขันอีสปอร์ต Mobile Legends: Bang Bang รายละเอียดเชิงลึกของแต่ละเกมมีจำกัดตามข้อมูลจากต้นทาง",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-36724-1797609599/the-wrapp-113.jpg",
+   "published": "2026-12-19T01:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.androidauthority.com/android-18-thumbstick-sensitivity-deadzone-controls-3748334/",
+   "url": "https://www.androidauthority.com/android-18-thumbstick-sensitivity-deadzone-controls-3748334/",
+   "name": "Android Authority",
+   "badge": "Android Authority",
+   "group": "androidauthority",
+   "headline": "Android 18 เตรียมเพิ่มฟีเจอร์ปรับแต่งจอยเกม",
+   "summary": "กูเกิลกำลังพัฒนาฟีเจอร์ใหม่ใน Android 18 Beta 2 ที่ช่วยให้ผู้เล่นปรับแต่งจอยเกมได้ละเอียดยิ่งขึ้น ผู้ใช้สามารถปรับความไวและเดดโซนของอนาล็อกสติ๊กซ้ายและขวาได้อย่างอิสระ พร้อมมีกราฟแสดงผลแบบเรียลไทม์และการสลับแกนควบคุมเพื่อความสะดวกในการเล่นเกม ฟีเจอร์นี้เป็นส่วนหนึ่งของการรองรับโปรไฟล์คอนโทรลเลอร์หลายรูปแบบที่กำลังจะมาถึงในอนาคต แต่ฟีเจอร์ดังกล่าวยังอยู่ในระหว่างการพัฒนาและอาจยังไม่ปล่อยให้ใช้งานทันที",
+   "meta": "",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2022/06/GameSir-X3-controller-with-Genshin-Impact.jpg",
+   "published": "2026-12-18T23:56:25+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/arknights/my-little-pony-collaboration/",
+   "url": "https://www.pocketgamer.com/arknights/my-little-pony-collaboration/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Arknights จับมือ My Little Pony จัดอีเวนต์สุดพิเศษ",
+   "summary": "เกมมือถือ Arknights จาก Yostar และ Hypergryph ร่วมมือกับแฟรนไชส์ My Little Pony จาก Hasbro จัดอีเวนต์คอลลาบอเรชันแบบจำกัดเวลาจนถึงวันที่ 27 ธันวาคมนี้ ผู้เล่นจะได้พบกับชุดคอสตูมใหม่ของตัวละคร Narantuya, Lin และ Blemishine ในธีมตัวละครยอดฮิตอย่าง Applejack, Twilight Sparkle และ Fluttershy นอกจากนี้ยังมีของรางวัลล็อกอินจำกัดเวลา เช่น เฟอร์นิเจอร์ และแพ็กเกจไอเทมพิเศษในร้านค้า ช่วยเพิ่มสีสันและความแปลกใหม่ให้กับผู้เล่นในช่วงเทศกาลนี้",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-31007-1797609548/my-little-pony-arknights-keyart.jpg",
+   "published": "2026-12-18T23:04:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/chainsaw-man-devil-crush/pre-registration-now-open/",
+   "url": "https://www.pocketgamer.com/chainsaw-man-devil-crush/pre-registration-now-open/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Chainsaw Man Devil Crush เปิดให้ลงทะเบียนล่วงหน้า",
+   "summary": "บริษัท CyberAgent เปิดให้ลงทะเบียนล่วงหน้าสำหรับ Chainsaw Man Devil Crush เกมมือถือแนวพัซเซิลจับคู่ RPG ที่ดึงตัวละครจากมังงะแอ็กชันชื่อดังมาโลดแล่นบนหน้าจอ โดยตัวเกมเตรียมเปิดให้บริการทั้งบนระบบ iOS และ Android ผู้เล่นจะได้จับคู่เพชรเพื่อทำคอมโบและปราบปีศาจตามแบบฉบับของเรื่อง แม้ความรุนแรงและเลือดสาดจะถูกลดทอนลงไปบ้างเพื่อให้เข้ากับรูปแบบเกมมือถือ แต่ก็นับว่าเป็นอีกหนึ่งเกมที่แฟน ๆ ตั้งตารอคอย",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-38987-1797608251/chainsaw-man-devil-crush-keyart.jpg",
+   "published": "2026-12-18T22:51:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/monster-hunter-outlanders/season-one-this-christmas/",
+   "url": "https://www.pocketgamer.com/monster-hunter-outlanders/season-one-this-christmas/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Monster Hunter Outlanders ปล่อยซีซั่น 1 รับวันคริสต์มาส",
+   "summary": "TiMi Studio Group เตรียมปล่อยซีซั่น 1 ของเกม Monster Hunter Outlanders ในวันที่ 25 ธันวาคมนี้ โดยมีการเพิ่มแมพแมกมาเลคและตัวละครนักผจญภัยใหม่อย่าง Yumia และ Thornwind เข้ามาช่วยผู้เล่นรับมือกับความท้าทายใหม่ ๆ นอกจากนี้ยังมีตัวละคร Vitrana และอีเวนต์ล่ามังกร Teostra ช่วงปลายเดือนมกราคมถึงกุมภาพันธ์ ถือเป็นของขวัญชิ้นใหญ่ส่งท้ายปีสำหรับแฟนเกมแอ็กชัน RPG บนมือถือ",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-36903-1797606910/monster-hunter-outlanders-magma-lake-keyvis.jpg",
+   "published": "2026-12-18T22:43:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/black-desert-mobile/agent-class-and-2027-roadmap/",
+   "url": "https://www.pocketgamer.com/black-desert-mobile/agent-class-and-2027-roadmap/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Black Desert Mobile อัปเดตคลาสใหม่ Agent พร้อมแผนปี 2027",
+   "summary": "Pearl Abyss อัปเดตคลาสใหม่ Agent แนวสายลับมือพระกาฬที่ใช้ปืนพกและเคียววิญญาณเข้าต่อสู้ ทั้งยังมีกำหนดอัปเดตพื้นที่ใหม่ Ulukita, ไอเทมเกรด Genesis และโหมด PvE แข่งขัน Shadow of Black Sands ในวันที่ 29 ธันวาคมนี้ พร้อมกันนี้ยังมีการเผยโรดแมปปี 2027 ที่อัดแน่นด้วยดันเจี้ยนใหม่และการปรับปรุงโลกเปิดขนาดใหญ่ เพื่อให้ผู้เล่น MMORPG ได้สนุกกันอย่างต่อเนื่องในช่วงวันหยุดยาว",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-28866-1797605867/black-desert-mobile-agent.jpg",
+   "published": "2026-12-18T22:33:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/weve-gacha-covered/december-18th-2026/",
+   "url": "https://www.pocketgamer.com/weve-gacha-covered/december-18th-2026/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "รวมข่าวอัปเดตเกมกาชาชื่อดังช่วงเทศกาล",
+   "summary": "สรุปอัปเดตเกมกาชาแนวหน้าหลายเกมในช่วงเทศกาลนี้ เริ่มจาก Wizardry Variants Daphne เพิ่มอาชีพมั้งค์และตัวละคร Shamati ถึงวันที่ 13 มกราคม ส่วน Azur Lane จัดอีเวนต์ To You, My Hero เพิ่ม 6 ชิปเกิร์ลและสโกนชุดแฟชั่นถึงวันที่ 6 มกราคม ด้าน Raven2 มีการจัดแข่งทัวร์นาเมนต์ 1v1 พร้อมแจกไอเทมซัพพอร์ต และ Solo Leveling: Arise เพิ่มฮังก์เตอร์ใหม่ Dark Element Striker นามว่า Choi Jong-In พร้อมโหมดท้าทายใหม่อย่าง Clash of Memories",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-38509-1797596794/gacha-roundup-121820.jpg",
+   "published": "2026-12-18T22:10:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/angry-birds-friends/glider-event-angry-birds-movie-3/",
+   "url": "https://www.pocketgamer.com/angry-birds-friends/glider-event-angry-birds-movie-3/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Angry Birds Friends จัดอีเวนต์ภาพยนตร์ใหม่เล่นเป็น Glider",
+   "summary": "ค่าย Rovio จัดอีเวนต์พิเศษ Glider's Training ในเกม Angry Birds Friends ตั้งแต่วันที่ 17 ถึง 30 ธันวาคมนี้ เพื่อโปรโมทภาพยนตร์ Angry Birds Movie 3 ผู้เล่นจะได้ควบคุมตัวละครใหม่ Glider ลูกชายของ Red และ Silver ผ่านการฝึกคาราเต้กับ Chuck และจะมีทัวร์นาเมนต์ Island Chaos ตามมาในช่วงกลางเดือนมกราคม ถือเป็นอีกหนึ่งกิจกรรมที่ช่วยสร้างความสนุกสนานและคอนเทนต์ใหม่ ๆ ให้กับแฟนเกมในช่วงปลายปี",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-20862-1797596107/angry-birds-friends-gliders-training.jpg",
+   "published": "2026-12-18T21:42:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/diablo-immortal/rule-in-flames-update/",
+   "url": "https://www.pocketgamer.com/diablo-immortal/rule-in-flames-update/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Diablo Immortal ปล่อยอัปเดตใหญ่ Rule in Flames สงครามเดือด",
+   "summary": "เกม Diablo Immortal ส่งท้ายเนื้อเรื่อง Nation in Agony ด้วยอัปเดตใหญ่ Rule in Flames ให้ผู้เล่นเลือกฝ่ายระหว่างปีศาจ Drognan และ Kashya พร้อมเผชิญหน้ากับบอสใหม่ 3 ตัวใน Helliquary ได้แก่ Duriel, Andariel และ Azbugul อัปเดตนี้ยังเพิ่มเพดานเลเวลสูงสุดถึง 2099 พร้อมเปิดโหมด Inferno 16-18 และศึกชิงปราสาท Shadow War แบบ 25v25 เพื่อมอบประสบการณ์แอ็กชันแฮกแอนด์สแลชสุดมันส์ในช่วงวันหยุด",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-30029-1797599176/diablo-immortal-helliquary.jpg",
+   "published": "2026-12-18T21:02:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.androidauthority.com/machlator-mac-apple-silicon-games-android-3748059/",
+   "url": "https://www.androidauthority.com/machlator-mac-apple-silicon-games-android-3748059/",
+   "name": "Android Authority",
+   "badge": "Android Authority",
+   "group": "androidauthority",
+   "headline": "Machlator แอปเล่นเกม Mac บน Android ไม่ต้องจำลองระบบ",
+   "summary": "นักพัฒนาปล่อยแอป Machlator บน GitHub ที่ช่วยให้ผู้เล่นสามารถรันเกมของ Apple Silicon Mac บนอุปกรณ์ Android ได้โดยตรงโดยไม่ต้องแปลงคำสั่ง CPU ทำให้เล่นเกมอย่าง Cyberpunk 2077 และ Control ได้อย่างมีประสิทธิภาพโดยเครื่องไม่ร้อนจัด สเปกที่ต้องการคืออุปกรณ์ 64-bit ที่ใช้ Android 12 ขึ้นไป, ชิป Snapdragon พร้อม GPU Adreno 700 หรือ 800 series และแรม 12GB ขึ้นไปสำหรับเกมหนักๆ หรือ 8GB สำหรับเกมเบา ๆ แม้ไลบรารีเกมยังมีจำกัดแต่ก็นับว่าเป็นทางเลือกที่น่าสนใจ",
+   "meta": "",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2026/12/Machlator-app-on-Odin-2-Portal-scaled.jpg",
+   "published": "2026-12-18T19:15:21+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/",
+   "url": "https://mobilegamer.biz/new-game-digest-minecraft-dungeons-ananta-suikoden-demon-hunter-and-more/",
+   "name": "MobileGamer.biz",
+   "badge": "MobileGamer.biz",
+   "group": "mobilegamer",
+   "headline": "สรุปเกมมือถือออกใหม่และข่าวสารน่าสนใจประจำสัปดาห์",
+   "summary": "อัปเดตข่าวสารเกมใหม่ประจำสัปดาห์ เริ่มจาก Minecraft Dungeons เปิดให้เล่นบน iOS ราคา 6.99 ดอลลาร์แล้ว, เกม Open World RPG Ananta เปิดลงทะเบียนล่วงหน้าและจะเปิดตัว 15 มกราคมนี้, ซีรีส์ RPG ในตำนาน Suikoden เตรียมลงมือถือครั้งแรก, Demon Slayer: Kimetsu no Yaiba เตรียมมีเกมมือถือต้นฉบับในปี 2027 นอกจากนี้ยังมีเกมพัซเซิลและเกมการ์ดกลยุทธ์จากหลากหลายสตูดิโอที่ตบเท้าเปิดให้บริการทั่วโลกทั้งบน iOS และ Android",
+   "meta": "",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/new-game-digest-2.jpg?fit=1200%2C552&ssl=1",
+   "published": "2026-12-18T19:09:25+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.androidauthority.com/android-18-gamepad-mouse-cursor-controls-teardown-3748138/",
+   "url": "https://www.androidauthority.com/android-18-gamepad-mouse-cursor-controls-teardown-3748138/",
+   "name": "Android Authority",
+   "badge": "Android Authority",
+   "group": "androidauthority",
+   "headline": "Android 18 ซ่อนฟีเจอร์แปลงจอยเกมเป็นเคอร์เซอร์เมาส์",
+   "summary": "กูเกิลกำลังพัฒนาฟีเจอร์ใหม่ใน Android 18 Beta 2 ซึ่งเปลี่ยนชื่อจาก Gamepad mouse เป็น Cursor mode ช่วยให้ผู้ใช้สามารถควบคุมเคอร์เซอร์บนหน้าจอด้วยจอยเกมได้โดยการกดปุ่ม Select ค้างไว้ 5 เทอม ฟีเจอร์นี้ช่วยแก้ปัญหาการใช้งานอินเทอร์เฟซบน Android หรือแอปที่ยังไม่รองรับจอยเกมแบบเนทีฟ รวมถึงช่วยอำนวยความสะดวกในด้านการเข้าถึงสำหรับผู้ที่ไม่สะดวกใช้หน้าจอสัมผัส แม้ระบบจะยังไม่เปิดใช้งานจริงในขณะนี้แต่ก็นับว่าเป็นความคืบหน้าที่น่าสนใจ",
+   "meta": "",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2024/07/Playstation-controller.jpg",
+   "published": "2026-12-18T18:22:55+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pockettactics.com/g2a-coop-games",
+   "url": "https://www.pockettactics.com/g2a-coop-games",
+   "name": "Pocket Tactics",
+   "badge": "Pocket Tactics",
+   "group": "pockettactics",
+   "headline": "แนะนำเกม Co-op สุดสนุกสำหรับเล่นช่วงวันหยุดยาว",
+   "summary": "บทความแนะนำเกม Co-op ยอดฮิตสำหรับเล่นร่วมกับครอบครัวและเพื่อนฝูงในช่วงเทศกาลวันหยุด โดยสามารถหาซื้อเกมเหล่านี้ได้ในราคาพิเศษผ่าน G2A.COM แพลตฟอร์มตลาดดิจิทัลที่น่าเชื่อถือ เกมแนะนำได้แก่ It Takes Two เกมผจญภัยรางวัล Game of the Year ที่ต้องร่วมมือกันแก้ปัญหาความสัมพันธ์, Overcooked 2 เกมทำอาหารสุดป่วนที่รองรับผู้เล่นสูงสุด 4 คน และ R.E.P.O. เกมเอาชีวิตรอดแนวสยองขวัญที่ต้องช่วยกันเก็บของและหนีจากมอนสเตอร์ เหมาะกับการสร้างความสัมพันธ์และเสียงหัวเราะในช่วงวันหยุดนี้",
+   "meta": "",
+   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2026/12/g2a-coop-games-header.jpeg",
+   "published": "2026-12-18T17:52:11+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.androidauthority.com/logitech-g-astro-a50-x-deal-3747722/",
+   "url": "https://www.androidauthority.com/logitech-g-astro-a50-x-deal-3747722/",
+   "name": "Android Authority",
+   "badge": "Android Authority",
+   "group": "androidauthority",
+   "headline": "หูฟังเกมมิ่ง Logitech Astro A50 X ลดราคา 25%",
+   "summary": "หูฟังเกมมิ่งไร้สาย Logitech G Astro A50 X จัดโปรโมชั่นลดราคาเหลือ 299.99 ดอลลาร์สหรัฐฯ บน Amazon ซึ่งลดลงจากราคาปกติ 399.99 ดอลลาร์สหรัฐฯ จุดเด่นคือมาพร้อมฐานเชื่อมต่อ HDMI ที่รองรับทั้ง PlayStation, Xbox และ PC ในชุดเดียว ช่วยให้สลับเครื่องเล่นได้ง่ายด้วยปุ่ม PLAYSYNC บนตัวหูฟัง มอบพลังเสียงผ่านไดรเวอร์ Graphene ขนาด 40 มม. พร้อมแบตเตอรี่ใช้งานยาวนาน 24 ชั่วโมง เหมาะสำหรับเกมเมอร์ที่มีคอนโซลหลายเครื่อง",
+   "meta": "",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2020/04/Astro-A50-mic-out-e1586964391788.jpg",
+   "published": "2026-12-17T22:20:07+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://mobilegamer.biz/uk-filings-reveal-vc-payday-from-2-4bn-dream-games-stake-sale/",
+   "url": "https://mobilegamer.biz/uk-filings-reveal-vc-payday-from-2-4bn-dream-games-stake-sale/",
+   "name": "MobileGamer.biz",
+   "badge": "MobileGamer.biz",
+   "group": "mobilegamer",
+   "headline": "เอกสารเผยนักลงทุนโกยเงินจากดีลขายหุ้น Dream Games",
+   "summary": "เอกสารอย่างเป็นทางการในสหราชอาณาจักรเปิดเผยรายละเอียดการจ่ายเงินให้แก่กลุ่มนักลงทุนหลังจากบริษัทลงทุน CVC เข้าซื้อหุ้นมูลค่า 2.4 พันล้านดอลลาร์สหรัฐฯ ของ Dream Games ผู้พัฒนาเกม Royal Match ส่งผลให้บริษัทโฮลดิ้งในสหราชอาณาจักรเข้าสู่กระบวนการชำระบัญชี นักลงทุนรายแรกๆ เช่น Makers Fund และ Index Ventures ได้รับผลตอบแทนสูงหลายเท่าตัวจากการลงทุนเริ่มต้น ในขณะที่เหล่าผู้ก่อตั้ง Dream Games ยังคงสัดส่วนการถือหุ้นและควบคุมบริษัทอยู่",
+   "meta": "",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2023/01/Rotal-Match-Dream-Games.jpg?fit=1200%2C504&ssl=1",
+   "published": "2026-12-17T22:03:49+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
+   "url": "https://mobilegamer.biz/subscribe-to-the-mobilegamer-biz-podcast-now/",
+   "name": "MobileGamer.biz",
+   "badge": "MobileGamer.biz",
+   "group": "mobilegamer",
+   "headline": "พอดแคสต์ mobilegamer.biz อัปเดตข่าวธุรกิจเกมมือถือ",
+   "summary": "รายการพอดแคสต์รายสัปดาห์จาก mobilegamer.biz ดำเนินรายการโดยบรรณาธิการ Neil Long นำเสนอสรุปข่าวสารสำคัญในวงการธุรกิจเกมมือถือภายในเวลาไม่ถึง 20 นาที เนื้อหาครอบคลุมประเด็นร้อน เช่น การรวมทีมพัฒนาเกม การลงทุนครั้งใหม่ของ Scopely และการขายกิจการของ Stillfront ผู้สนใจสามารถรับฟังผ่านช่องทางต่างๆ เช่น Apple Podcasts, Spotify หรือรับชมแบบวิดีโอบน YouTube ได้ทันที",
+   "meta": "",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/01/mobilegamerbiz-digest-podcast-e1790855796601.png?fit=1200%2C376&ssl=1",
+   "published": "2026-12-17T18:00:00+07:00",
+   "translated": true
+  }
+ ]
+}

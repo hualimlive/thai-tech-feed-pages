@@ -1,0 +1,375 @@
+{
+ "version": 1,
+ "source": "print3d",
+ "title": "ข่าววงการ 3D Printing และการปั้นโมเดล 3 มิติ ภาษาไทย",
+ "description": "สรุปข่าวเครื่องพิมพ์ 3 มิติ วัสดุ เทคนิค และโปรแกรมปั้น/สร้างโมเดล (Blender, ZBrush ฯลฯ) จากสำนักข่าวต่างประเทศ เป็นภาษาไทย",
+ "updated": "2026-12-19T12:26:17+07:00",
+ "groups": [
+  {
+   "id": "3dpi",
+   "label": "3D Printing Industry"
+  },
+  {
+   "id": "3dprintcom",
+   "label": "3DPrint.com"
+  },
+  {
+   "id": "tomshw",
+   "label": "Tom's Hardware"
+  },
+  {
+   "id": "voxelmatters",
+   "label": "VoxelMatters"
+  },
+  {
+   "id": "3dnatives",
+   "label": "3Dnatives"
+  },
+  {
+   "id": "prusa",
+   "label": "Prusa Blog"
+  },
+  {
+   "id": "hackaday",
+   "label": "Hackaday"
+  },
+  {
+   "id": "bambulab",
+   "label": "Bambu Lab Blog"
+  },
+  {
+   "id": "elegoo",
+   "label": "Elegoo"
+  },
+  {
+   "id": "blendernation",
+   "label": "BlenderNation"
+  },
+  {
+   "id": "blender",
+   "label": "Blender.org"
+  },
+  {
+   "id": "80lv",
+   "label": "80 Level"
+  },
+  {
+   "id": "creativebloq",
+   "label": "Creative Bloq"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.blendernation.com/2026/12/18/hearth-holly-a-cosy-christmas-interior-kit-for-blender-170-assets-and-3-example-rooms/",
+   "url": "https://www.blendernation.com/2026/12/18/hearth-holly-a-cosy-christmas-interior-kit-for-blender-170-assets-and-3-example-rooms/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "ชุดไอเทมตกแต่งห้องคริสต์มาสใน Blender จาก Sonneblom",
+   "summary": "Sonneblom Digitaal เปิดตัว Hearth & Kits ชุดโมเดล 3 มิติธีมคริสต์มาสสำหรับโปรแกรม Blender โดยมี asset รวม 170 ชิ้นใน 13 หมวดหมู่ เช่น ต้นสน เตาผิง เฟอร์นิเจอร์ และเครื่องประดับ พร้อมห้องตัวอย่างสำเร็จรูป 3 แบบ ชุดโมเดลนี้สร้างขึ้นตามสเกลจริงและทำ UV-unwrapped มาเรียบร้อย รองรับการใช้งานผ่าน Asset Browser แบบลากวางได้ทันที เหมาะสำหรับคนที่ต้องการปั้นฉากหรือเรนเดอร์งานภายในเวลาอันรวดเร็วโดยไม่ต้องปั้นชิ้นส่วนเอง โปรแกรมที่รองรับคือ Blender 4.2 LTS หรือใหม่กว่า พร้อมไฟล์ส่งออก FBX, OBJ และ GLB จำหน่ายในราคา 69 ดอลลาร์สหรัฐบน Gumroad",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/hh_bn-800x450.jpg.webp",
+   "published": "2026-12-18T23:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339059/6k-additives-parent-company-to-go-public-in-550m-nasdaq-deal/",
+   "url": "https://3dprint.com/339059/6k-additives-parent-company-to-go-public-in-550m-nasdaq-deal/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "บริษัทแม่ 6K Additive เตรียมเข้าตลาดหุ้น Nasdaq ดีล 550 ล้านดอลลาร์",
+   "summary": "บริษัทแม่ของ 6K Additive เตรียมนำบริษัทเข้าสู่ตลาดหุ้นสหรัฐฯ ผ่านการควบรวมกิจการกับ D. Boral Acquisition I Corp. (SPAC) ด้วยมูลค่าบริษัทก่อนทำธุรกรรม 550 ล้านดอลลาร์สหรัฐ โดยคาดว่าจะเริ่มซื้อขายบนตลาด Nasdaq ได้ในช่วงครึ่งแรกของปี 2027 เป้าหมายหลักของดีลนี้คือการนำเงินทุนไปสร้างโรงงานผลิตวัสดุสำหรับแบตเตอรี่ลิเธียมไอออนในรัฐเทนเนสซี โดยใช้เทคโนโลยี UniMelt แบบเดียวกับที่ใช้ผลิตผงโลหะสำหรับงาน 3D printing ในอุตสาหกรรมการบินและอวกาศ โรงงานแห่งนี้ยังได้รับการสนับสนุนทุนและเงินกู้จากรัฐบาลสหรัฐฯ เพื่อลดการพึ่งพาวัตถุดิบจากต่างประเทศ",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2024/08/UniMelt-scaled.jpg",
+   "published": "2026-12-18T20:30:58+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/338655/the-value-of-a-failed-3d-print-part-2-training-better-am-professionals/",
+   "url": "https://3dprint.com/338655/the-value-of-a-failed-3d-print-part-2-training-better-am-professionals/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "เสนอให้ฝึกอบรมช่างพิมพ์ 3 มิติผ่านบทเรียนงานพิมพ์ที่ล้มเหลว",
+   "summary": "บทความจาก ดร. Gleb Tsipursky เสนอแนวทางยกระดับการฝึกอบรมบุคลากรด้านการผลิตแบบเติมเนื้อวัสดุด้วยการให้ผู้เรียนวิเคราะห์งานพิมพ์ 3 มิติที่ล้มเหลวจริง แทนที่จะดูแต่ชิ้นงานที่พิมพ์สำเร็จรูปสวยงาม เนื่องจากปัจจุบันระบบ AI เริ่มเข้ามาช่วยวิเคราะห์ปัญหาในกระบวนการผลิต ซึ่งคำแนะนำของ AI อาจผิดพลาดได้ในบางวัสดุหรือสภาพแวดล้อมการพิมพ์จริง ผู้เรียนจึงควรฝึกตรวจสอบบันทึกการพิมพ์ ตรวจสอบเงื่อนไขวัสดุ และหาข้อผิดพลาดร่วมกับคำแนะนำของ AI เพื่อให้มีความเข้าใจลึกซึ้งและแก้ปัญหาหน้างานได้อย่างถูกต้อง แนวทางนี้ช่วยให้ช่างพิมพ์สามารถประเมินความเสี่ยงและตัดสินใจได้อย่างแม่นยำเมื่อเกิดข้อผิดพลาดขึ้นในกระบวนการผลิตจริง",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/09/Wza0aIfmm2pq4JHpAT3_fCiEuGEHSPCqwDZrziMqeT3Hq5ktcdtFghFAq6Sfyr2RTZ4vUC996tNf5y3HULvr9TZOU_HhraISnGyHfQbVeokhW2mi9Mk_Lvf0dvARLFDpZgimQlbSOir-AM6iOVFflV7q_4pncfvp-1bJPrEuL2k2a9qdTsdpRjDHgq-vy-1024x768.jpg",
+   "published": "2026-12-18T20:00:03+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2026/12/18/blender52-is-back-in-2027/",
+   "url": "https://www.blendernation.com/2026/12/18/blender52-is-back-in-2027/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "คอมมูนิตี้ Blender52 กลับมาอีกครั้งในปี 2027 พร้อมโจทย์ใหม่ 52 สัปดาห์",
+   "summary": "Blender52 กลับมาดำเนินกิจการอีกครั้งในปี 2027 พร้อมรูปลักษณ์ใหม่ เว็บไซต์ใหม่ และโจทย์รายสัปดาห์จำนวน 52 ข้อเพื่อสร้างแรงบันดาลใจให้กับผู้ใช้งานโปรแกรม Blender คอมมูนิตี้แห่งนี้มุ่งเน้นการช่วยให้ผู้ใช้งานพัฒนาทักษะด้านการสร้างโมเดล 3 มิติอย่างต่อเนื่อง ผู้ที่สนใจสามารถเข้าร่วมกิจกรรมและการแข่งขันต่างๆ ที่จัดขึ้นภายในคอมมูนิตี้ได้เพื่อฝึกฝนฝีมือและแลกเปลี่ยนความรู้กับครีเอเตอร์คนอื่น",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/blendernation-800x450.jpg.webp",
+   "published": "2026-12-18T19:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/arcessio-buys-castor-technologies-patent-and-engineering-ip-290293/",
+   "url": "https://3dprintingindustry.com/news/arcessio-buys-castor-technologies-patent-and-engineering-ip-290293/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "Arcessio ซื้อทรัพย์สินทางปัญญาของ Castor Technologies เสริมแกร่ง AI",
+   "summary": "บริษัทซอฟต์แวร์ลดต้นทุนด้วย AI อย่าง Arcessio ได้เข้าซื้อสิทธิบัตรและทรัพย์สินทางปัญญาของ Castor Technologies ผู้พัฒนาซอฟต์แวร์ 3D printing ที่ปิดตัวลง โดยรวมถึงสิทธิบัตรวิธีการรวมชิ้นส่วนกลไกหลายชิ้นให้เป็นชิ้นเดียวสำหรับการผลิตแบบ additive manufacturing ดีลนี้มุ่งนำอัลกอริทึมและฐานข้อมูลวัสดุของ Castor มาผสานเข้ากับแพลตฟอร์ม AI ของ Arcessio เพื่อช่วยให้ทีมวิศวกรและฝ่ายจัดซื้อสามารถตรวจสอบชิ้นงานจำนวนมากพร้อมกันและค้นหาโอกาสในการลดต้นทุนการผลิตได้อย่างรวดเร็ว",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2021/08/CASTORs-software-.png",
+   "published": "2026-12-18T18:34:48+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/velo3d-adds-ai-driven-powder-bed-correction-and-printability-prediction-across-its-metal-am-software-stack-290266/",
+   "url": "https://3dprintingindustry.com/news/velo3d-adds-ai-driven-powder-bed-correction-and-printability-prediction-across-its-metal-am-software-stack-290266/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "Velo3D ปล่อยซอฟต์แวร์ Assure 4.0 และ Flow 8.0 เพิ่มระบบ AI แก้ไขผิวพิมพ์",
+   "summary": "Velo3D เปิดตัวซอฟต์แวร์ชุดใหม่สำหรับเครื่องพิมพ์โลหะ 3 มิติ ประกอบด้วย Assure 4.0, Flow 8.0 และซอฟต์แวร์ควบคุมเครื่องพิมพ์ตระกูล Sapphire โดยนำ AI และ machine learning มาช่วยตรวจสอบและแก้ไขข้อผิดพลาดบนชั้นผงโลหะระหว่างการพิมพ์ได้ทันทีโดยไม่ต้องรอให้ผู้ดูแลมาจัดการ ระบบใหม่นี้ช่วยลดปัญหาชิ้นงานพิมพ์ล้มเหลว ตรวจสอบความหนาของชั้นพิมพ์ และคาดการณ์เวลาซ่อมบำรุงเครื่องพิมพ์ล่วงหน้า ช่วยให้ผู้ใช้งานในอุตสาหกรรมการบินและอวกาศสามารถควบคุมฝูงเครื่องพิมพ์จำนวนมากได้อย่างมีประสิทธิภาพมากขึ้น",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/Screenshot-2026-12-10-at-13.25.35-360x240.png",
+   "published": "2026-12-18T18:20:18+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/mario-cucinella-architects-launches-market-ready-3d-printed-housing-system-built-from-local-aggregates-290444/",
+   "url": "https://3dprintingindustry.com/news/mario-cucinella-architects-launches-market-ready-3d-printed-housing-system-built-from-local-aggregates-290444/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "Mario Cucinella Architects เปิดตัวบ้านพิมพ์ 3 มิติจากวัสดุท้องถิ่น",
+   "summary": "สตูดิโอด้านสถาปัตยกรรม MCA สร้างบ้านตัวอย่างพิมพ์ 3 มิติขนาด 50 ตารางเมตรในโปรตุเกสภายใต้ชื่อ NeVA โดยใช้เวลาพิมพ์โครงสร้างจริง 25 ชั่วโมง ตัวบ้านสร้างจากคอนกรีตที่ผสมหินบดท้องถิ่น 80 เปอร์เซ็นต์และซีเมนต์คาร์บอนต่ำ 15 เปอร์เซ็นต์ ออกแบบมาเพื่อให้เป็นระบบก่อสร้างที่ทำซ้ำได้ง่าย ไร้เศษวัสดุเหลือทิ้ง และเป็นไปตามมาตรฐานการก่อสร้างทางวิศวกรรม ผนังหนาพิมพ์ลายชั้นต่อชั้นช่วยเก็บความักษาอุณหภูมิภายในบ้านและลดการใช้พลังงาน พร้อมทั้งสืบทอดภูมิปัญญาการก่อสร้างดั้งเดิมมาประยุกต์ใช้กับเทคโนโลยีสมัยใหม่",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/Screenshot-2026-12-16-at-15.47.43-360x240.jpg",
+   "published": "2026-12-18T18:05:35+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/nasa-and-johns-hopkins-partner-on-five-year-program-to-make-3d-printed-superalloys-tougher-290434/",
+   "url": "https://3dprintingindustry.com/news/nasa-and-johns-hopkins-partner-on-five-year-program-to-make-3d-printed-superalloys-tougher-290434/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "NASA และ Johns Hopkins ร่วมมือสร้าง Digital Twin พัฒนาความแข็งแรงโลหะพิมพ์ 3 มิติ",
+   "summary": "ศูนย์วิจัย Langley ของ NASA และมหาวิทยาลัย Johns Hopkins ทำข้อตกลงระยะเวลา 5 ปีในการสร้างแพลตฟอร์ม Digital Twin เพื่อจำลองและทำนายจุดที่ชิ้นส่วนเครื่องยนต์โลหะพิมพ์ 3 มิติอาจเกิดความเสียหาย โครงการนี้ผสานการทดสอบวัสดุทางกายภาพเข้ากับการสร้างแบบจำลองคอมพิวเตอร์เพื่อวิเคราะห์โครงสร้างจุลภาคของ superalloys ที่ผลิตด้วยเลเซอร์ นักวิจัยใช้รังสีเอกซ์จากซินโครตรอนส่องดูรอยแตกร้าวระดับจุลภาคขณะทดสอบชิ้นงาน เพื่อนำข้อมูลมาใช้ตรวจสอบความถูกต้องของโมเดลทำนายความเสียหาย ช่วยให้วิศวกรสามารถรับรองคุณภาพชิ้นงานโลหะสำหรับการใช้งานด้านอวกาศได้อย่างแม่นยำยิ่งขึ้น",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/first-metal-part-3d-printed-in-space-360x240.jpg",
+   "published": "2026-12-18T17:54:45+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/startup-verne-am-gains-airbus-backing-to-qualify-sls-printed-luneburg-lenses-290429/",
+   "url": "https://3dprintingindustry.com/news/startup-verne-am-gains-airbus-backing-to-qualify-sls-printed-luneburg-lenses-290429/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "สตาร์ทอัพ Verne AM รับทุนจาก Airbus พัฒนาเลนส์เรดาร์พิมพ์ 3 มิติด้วย SLS",
+   "summary": "Verne AM สตาร์ทอัพสัญชาติฝรั่งเศสผู้ผลิตเลนส์รับส่งคลื่นความถี่วิทยุสำหรับเรดาร์และระบบดาวเทียมด้วยเทคโนโลยี Selective Laser Sintering (SLS) ได้รับการสนับสนุนจาก Airbus Développement เพื่อขยายกำลังการผลิต เลนส์ Luneburg ของบริษัทใช้ซอฟต์แวร์ภายในองค์กรปรับแต่งโครงสร้างระดับ lattice และความหนาแน่นเพื่อควบคุมทิศทางคลื่นสัญญาณอย่างต่อเนื่องแทนการใช้เปลือกหอยประกบแบบเดิม เทคโนโลยีการพิมพ์ 3 มิติด้วยโพลีเมอร์สมรรถนะสูงนี้ช่วยให้สามารถผลิตชิ้นส่วนน้ำหนักเบาที่ทนทานและทดแทนชิ้นส่วนโลหะที่มีน้ำหนักมากในอุตสาหกรรมการบินและอวกาศได้",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/Luneburg_8cm-360x240.jpg",
+   "published": "2026-12-18T17:43:57+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/madco3d-brings-3d-printed-concrete-housing-to-new-hampshire-290438/",
+   "url": "https://3dprintingindustry.com/news/madco3d-brings-3d-printed-concrete-housing-to-new-hampshire-290438/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "Madco3D สร้างบ้านคอนกรีตพิมพ์ 3 มิติหลังแรกในนิวแฮมป์เชียร์",
+   "summary": "บริษัทก่อสร้าง Madco3D สร้างบ้านคอนกรีตพิมพ์ 3 มิติหลังแรกในรัฐนิวแฮมป์เชียร์สำเร็จ โดยใช้เทคโนโลยีจาก TAM และคอนกรีตพิมพ์ได้ของ Sika เสริมความแข็งแรงด้วยเหล็กเส้นไฟเบอร์กลาสแทนเหล็กเส้นทั่วไป ผนังคอนกรีตแบบต่อเนื่องช่วยลดรอยต่อ ป้องกันเสียงรบกวน และเพิ่มมวลความร้อนทำให้บ้านประหยัดพลังงานตลอดอายุการใช้งาน โครงการนี้มุ่งนำเสนอทางเลือกที่อยู่อาศัยราคาประหยัดที่สร้างขึ้นอย่างรวดเร็วในท้องถิ่นเพื่อแก้ปัญหาความต้องการที่อยู่อาศัยในภูมิภาค นิวอิงแลนด์",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/IMG_9289-1024x859-1-360x240.jpg",
+   "published": "2026-12-18T17:40:10+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2026/12/18/blender-jobs-for-december-18-2026/",
+   "url": "https://www.blendernation.com/2026/12/18/blender-jobs-for-december-18-2026/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "ประกาศรับสมัครงานตำแหน่ง Blender Artist ประจำวันที่ 18 ธันวาคม 2026",
+   "summary": "รวบรวมตำแหน่งงานล่าสุดสำหรับผู้ใช้งานโปรแกรม Blender จากแพลตฟอร์ม Blender Artists, ArtStation และ 3djobs.xyz โดยในรอบนี้มีตำแหน่งเด่นคือ Principal หรือ Senior Environment Artist สำหรับโปรเจกต์เกมระดับ AAA ที่ยังไม่เปิดเผยชื่อ รูปแบบการทำงานแบบรีโมทจากทวีปยุโรป ผู้ที่สนใจสามารถติดตามรายละเอียดและสมัครงานเพิ่มเติมได้จากลิงก์แหล่งข่าวที่ระบุไว้",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2021/08/low-poly-office-file.jpeg",
+   "published": "2026-12-18T17:15:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://80.lv/articles/princess-mononoke-inspired-forest-spirit-made-in-houdini-karma/",
+   "url": "https://80.lv/articles/princess-mononoke-inspired-forest-spirit-made-in-houdini-karma/",
+   "name": "80 Level",
+   "badge": "80 Level",
+   "group": "80lv",
+   "headline": "เบื้องหลังการสร้างสรรค์วิญญาณแห่งป่าใน Houdini และ Karma",
+   "summary": "Loïc Frimat ศิลปิน 3D ชาวฝรั่งเศส เผยแพร่เบื้องหลังการสร้างโปรเจกต์ Soul of the Forest สำหรับการแข่งขัน CG Lounge โดยได้รับแรงบันดาลใจจากภาพยนตร์เรื่อง Princess Mononoke และ The Witcher เขานำโปรแกรม Houdini มาใช้สร้างโมเดลตัวละครกวางจากกิ่งไม้ และใช้ SpeedTree ร่วมกับ Houdini เพื่อสร้างสภาพแวดล้อมป่าไม้และพืชพรรณ เริ่มต้นกระบวนการทำงานด้วยการสร้าง blockout ใน Maya เพื่อกำหนดสัดส่วนและจัดองค์ประกอบภาพ ก่อนจะเรนเดอร์งานด้วยโปรแกรม Karma เพื่อให้ได้บรรยากาศป่าลึกลับตามโจทย์ที่ได้รับ",
+   "meta": "",
+   "image": "https://cdn.80.lv/api/upload/post/42676/images/6b24143834a59/cover_800x800.jpg",
+   "published": "2026-12-18T17:13:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/338953/xaar-inkjet-head-powers-flashforge-cj270-full-color-desktop-3d-printer/",
+   "url": "https://3dprint.com/338953/xaar-inkjet-head-powers-flashforge-cj270-full-color-desktop-3d-printer/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "Flashforge CJ270 เครื่องพิมพ์ 3 มิติเดสก์ท็อปแบบฟูลคัลเลอร์",
+   "summary": "Flashforge เปิดตัวเครื่องพิมพ์ 3 มิติเดสก์ท็อปสีเต็มรูปแบบรุ่น CJ270 ซึ่งใช้หัวพิมพ์ inkjet ชนิด Xaar Irix จำนวน 7 หัวทำงานแยกตามสี เครื่องพิมพ์นี้ใช้เทคโนโลยี UV copolymer เพื่อให้งานพิมพ์สีสันสมจริงและช่วยลดเวลาการเพ้นท์สีด้วยมือ สำหรับคนที่ชอบพิมพ์โมเดลขนาดเล็กที่บ้าน เครื่องนี้ช่วยให้สร้างชิ้นงานที่มีรายละเอียดสูงและมีสีสันสดใสได้ทันทีโดยไม่ต้องมานั่งลงสีทีละชิ้น อย่างไรก็ตาม ต้นทุนของเรซินและหัวพิมพ์ยังคงเป็นประเด็นสำคัญที่ต้องคำนึงถึงในการใช้งาน",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/FlashForge-Sample-01-1024x683.jpg",
+   "published": "2026-12-18T15:00:54+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339029/ampulse-asia-metal-3d-printing-finds-new-frontiers/",
+   "url": "https://3dprint.com/339029/ampulse-asia-metal-3d-printing-finds-new-frontiers/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "สรุปข่าววงการโลหะ 3 มิติและการผลิตอุตสาหกรรมในเอเชีย",
+   "summary": "วงการโลหะ 3 มิติมีความเคลื่อนไหวครั้งใหญ่โดยบริษัท SnowX สามารถระดมทุนบน Kickstarter ทะลุ 10 ล้านดอลลาร์สำหรับเครื่องพิมพ์รุ่น SnowPod ซึ่งเป็นเครื่อง LPBF ขนาดเดสก์ท็อปที่มีพื้นที่พิมพ์ 80 คูณ 80 คูณ 100 มิลลิเมตร ในขณะเดียวกัน Snapmaker รายงานยอดจัดส่งเครื่องพิมพ์ U1 ทะลุ 200,000 เครื่องทั่วโลก ด้านอุตสาหกรรมขนาดใหญ่ Farsoon ส่งมอบเครื่องพิมพ์โลหะ 10 เลเซอร์รุ่น FS812M-U ให้กับ Jiuhe Advanced เพื่อใช้ผลิตชิ้นส่วนอากาศยานและนิวเคลียร์ ส่วนประเทศเกาหลีใต้และออสเตรเลียมีการลงทุนภาครัฐเพื่อพัฒนาผงโลหะและเทคโนโลยีการผลิตขั้นสูงเพิ่มเติม",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/09/IMAGE-1-SnowPod-product-image.jpg",
+   "published": "2026-12-18T14:00:27+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.elegoo.com/blogs/news/join-elegoo-at-ces-2027",
+   "url": "https://www.elegoo.com/blogs/news/join-elegoo-at-ces-2027",
+   "name": "Elegoo",
+   "badge": "Elegoo",
+   "group": "elegoo",
+   "headline": "ELEGOO เตรียมเปิดตัวเครื่องพิมพ์ 3 มิติใหม่ในงาน CES 2027",
+   "summary": "ELEGOO แบรนด์เครื่องพิมพ์ 3 มิติตบเท้าเข้าร่วมงาน CES 2027 เป็นครั้งแรกที่ลาสเวกัสในเดือนมกราคมนี้ ภายในงานเตรียมจัดแสดงเครื่องพิมพ์ 3 มิติทั้งแบบ FDM และ resin รุ่นใหม่ล่าสุด รวมถึงระบบ tool-changing แบบหัวพิมพ์อิสระ 4 หัวเพื่อช่วยเปลี่ยนสีได้เร็วและลดการล้างหัวพิมพ์ นอกจากนี้ยังมีการจัดแสดงอุปกรณ์ล้างและอบโมเดล รวมถึงจำลองเมืองจำลองและห้องนั่งเล่นที่สร้างจากงานพิมพ์ 3 มิติ สำหรับผู้ที่สนใจสามารถแวะชมบูธและร่วมกิจกรรมเวิร์กช็อปได้ ข้อมูลจากต้นทางไม่ได้ระบุราคาจำหน่ายอย่างเป็นทางการของเครื่องพิมพ์รุ่นใหม่เหล่านี้",
+   "meta": "",
+   "image": "http://www.elegoo.com/cdn/shop/articles/2000X2000_9a7d092c-0258-47e5-a020-65287cbf3241.jpg?v=1797567924",
+   "published": "2026-12-18T11:26:03+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.3dnatives.com/en/neva-3d-printed-home-wasp-18122026/",
+   "url": "https://www.3dnatives.com/en/neva-3d-printed-home-wasp-18122026/",
+   "name": "3Dnatives",
+   "badge": "3Dnatives",
+   "group": "3dnatives",
+   "headline": "NeVA บ้านพิมพ์ 3 มิติจากดินธรรมชาติ ใช้เวลาสร้าง 25 ชั่วโมง",
+   "summary": "บริษัทผู้ผลิต WASP และ Mario Cucinella Architects ได้พัฒนาโครงการบ้านพิมพ์ 3 มิติ NeVA หรือ New Vernacular Architecture ต่อจากโครงการ TECLA ตัวบ้านสร้างขึ้นจากวัสดุดินดิบในท้องถิ่นและใช้เวลาพิมพ์เพียง 25 ชั่วโมงเท่านั้น การออกแบบได้รับแรงบันดาลใจจากสถาปัตยกรรมแถบเมดิเตอร์เรเนียนและรูปทรงโบราณ รายละเอียดเชิงลึกของสเปกเครื่องพิมพ์หรือราคาในการก่อสร้างไม่ได้ถูกระบุไว้ในข่าวต้นฉบับ โครงการนี้แสดงให้เห็นถึงศักยภาพใหม่ของการนำเทคโนโลยี 3 มิติมาใช้สร้างที่อยู่อาศัยจริงที่เป็นมิตรต่อสิ่งแวดล้อม",
+   "meta": "",
+   "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/NEVA_cover.jpg",
+   "published": "2026-12-18T06:01:44+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2026/12/17/koshizu-trees-1-0-1-japanese-garden-trees-for-blender-with-five-evergreens-coming-free-in-v1-1/",
+   "url": "https://www.blendernation.com/2026/12/17/koshizu-trees-1-0-1-japanese-garden-trees-for-blender-with-five-evergreens-coming-free-in-v1-1/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "Koshizu Trees 1.0.1 เพิ่มต้นไม้สวนญี่ปุ่นสำหรับ Blender",
+   "summary": "Koshizu Space ปล่อยอัปเดต Koshizu Trees 1.0.1 ซึ่งเป็น add-on ประเภท procedural Geometry Nodes สำหรับโปรแกรม Blender เพื่อสร้างต้นไม้สวนสไตล์ญี่ปุ่น ตัว add-on มีราคา 39 ดอลลาร์สหรัฐเป็นการซื้อขาด โดยผู้ใช้งานสามารถปรับแต่งความสูง ทรงพุ่ม กิ่งก้าน และใบไม้ได้โดยตรงผ่าน viewport และ side panel ปัจจุบันมีพรีเซ็ตให้ 7 แบบจาก 5 สายพันธุ์ และในเวอร์ชัน v1.1 ที่จะมาถึงเดือนกุมภาพันธ์ 2027 จะเพิ่มต้นไม้ตระกูลสนดิบ 5 แบบให้ผู้ใช้ปัจจุบันอัปเดตได้ฟรี รวมถึงสิทธิ์อัปเดตฟรีตลอดซีรีส์ v2 เหมาะสำหรับนักปั้นโมเดลที่ต้องการสร้างฉากธรรมชาติหรือสวนญี่ปุ่นอย่างรวดเร็ว",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/KT_img_1456x672-800x450.jpg.webp",
+   "published": "2026-12-18T03:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/338940/custom-3d-printed-hip-implants-show-better-patient-outcomes-in-new-study/",
+   "url": "https://3dprint.com/338940/custom-3d-printed-hip-implants-show-better-patient-outcomes-in-new-study/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "เบ้าสะโพกเทียมพิมพ์ 3 มิติ ช่วยผู้ป่วยฟื้นตัวดีขึ้นในงานวิจัยใหม่",
+   "summary": "นักวิจัยจากจีนศึกษาผู้ป่วยผ่าตัดสะโพก 35 ราย พบว่าการใช้เบ้าสะโพกเทียมไทเทเนียมพิมพ์ 3 มิติแบบเฉพาะบุคคลช่วยให้ผู้ป่วยเคลื่อนไหวได้ดีขึ้นและเจ็บปวดน้อยลงเมื่อเทียบกับข้อต่อมาตรฐาน ทีมวิจัยใช้ซอฟต์แวร์ Mimics และ 3-matic ออกแบบจากภาพ CT scan ของผู้ป่วยแต่ละคน และพิมพ์ด้วยเครื่อง Arcam Q10 เทคโนโลยี EBM จากวัสดุผงโลหะไทเทเนียมพร้อมพื้นผิวรูพรุนช่วยให้กระดูกยึดเกาะได้ดี ผลติดตามอาการราว 32 เดือนแสดงคะแนน Harris Hip Score สูงขึ้นและอาการปวดลดลงอย่างชัดเจน ช่วยให้ศัลยแพทย์จัดการเคสกระดูกเสียหายรุนแรงได้มีประสิทธิภาพมากขึ้น",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/iklsgd.jpg",
+   "published": "2026-12-17T21:30:24+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/338677/melt3d-is-making-nonplanar-3d-printing-probable/",
+   "url": "https://3dprint.com/338677/melt3d-is-making-nonplanar-3d-printing-probable/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "Melt3D เปิดตัวซอฟต์แวร์ Slicer และเครื่องพิมพ์ 3 มิติระบบ Nonplanar",
+   "summary": "บริษัท Melt3D จากเช็กพัฒนาเครื่องพิมพ์ 3 มิติและซอฟต์แวร์ Slicer ที่รองรับระบบ Nonplanar เพื่อพิมพ์ชิ้นงานที่มีเส้นทางหัวฉีดโค้งมนและแข็งแรงขึ้นโดยไม่ต้องใช้ซัพพอร์ตจำนวนมาก ซอฟต์แวร์ Slicer แจกให้ใช้งานฟรีสำหรับเครื่องพิมพ์ FDM ทั่วไป ขณะที่ตัวเครื่อง Melata MK1 เป็นเครื่องพิมพ์ระบบ CoreXY ราคา 1,300 ดอลลาร์ มีฐานพิมพ์เอียงได้ 45 องศา ควบคุมด้วย Klipper หัวฉีด Revo และขนาดพื้นที่พิมพ์ 235 คูณ 220 มิลลิเมตร เหมาะสำหรับผู้ใช้งานที่ต้องการพิมพ์ชิ้นงานวิศวกรรมที่รับแรงกระแทกและแรงดึงได้สูงกว่าระบบระนาบปกติ",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/nonplanar-819x1024.webp",
+   "published": "2026-12-17T21:00:55+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2026/12/17/sky-forge-free-browser-studio-for-4k-8k-procedural-space-hdris-and-clean-blender-5-3-cycles-lighting/",
+   "url": "https://www.blendernation.com/2026/12/17/sky-forge-free-browser-studio-for-4k-8k-procedural-space-hdris-and-clean-blender-5-3-cycles-lighting/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "Sky Forge สตูดิโอบราวเซอร์ฟรีสร้าง HDRI อวกาศสำหรับ Blender Cycles",
+   "summary": "Oddwave Lab เปิดตัว Sky Forge เครื่องมือบนเว็บเบราว์เซอร์ที่ใช้ WebGL2 สำหรับสร้างท้องฟ้าและแสงสว่างในอวกาศแบบโพรซีดัลระดับ 4K และ 8K โดยไม่ต้องใช้ AI เครื่องมือนี้ช่วยแก้ปัญหาแสงสะท้อนสองดวงบนพื้นผิววัตถุและเงาดำสนิทในฉากอวกาศเมื่อเรนเดอร์ด้วย Blender Cycles ผู้ใช้สามารถส่งออกชุดไฟที่พร้อมใช้งานร่วมกับตัวอย่างชุด Io Orbit ได้ฟรีโดยไม่มีค่าใช้จ่ายสำหรับงานเชิงพาณิชย์ ช่วยให้ศิลปิน 3D จัดแสงฉากอวกาศได้สะดวกและสมจริงยิ่งขึ้น",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/sky_forge_blendernation_1078x310-800x310.jpg.webp",
+   "published": "2026-12-17T19:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2026/12/17/material-lighting-nodes-full-control-over-light-in-eevee/",
+   "url": "https://www.blendernation.com/2026/12/17/material-lighting-nodes-full-control-over-light-in-eevee/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "โหนด Material Lighting ใหม่ใน EEVEE ควบคุมแสงได้ดั่งใจ",
+   "summary": "ฟีเจอร์ Material Lighting nodes ในโปรแกรม Blender EEVEE ช่วยให้ผู้ใช้งานสามารถควบคุมแสงที่ตกกระทบพื้นผิวของวัสดุได้อย่างอิสระโดยไม่ต้องพึ่งพา BSDF แบบเดิม ฟีเจอร์นี้เข้ามาแก้ปัญหาการเรนเดอร์งานสไตล์ non-photorealistic ที่ถูกจำกัดด้วยหลักการเรนเดอร์สมจริงแบบฟิสิกส์ Miguel Pozo Cantón ได้อธิบายหลักการทำงานเบื้องหลังของโหนดเหล่านี้ พร้อมทั้งสาธิตการสร้าง Diffuse BSDF ขึ้นมาใหม่ตั้งแต่เริ่มต้นใน Shader Editor การอัปเดตนี้มีประโยชน์อย่างมากสำหรับศิลปินและผู้ปั้นโมเดล 3 มิติที่ต้องการสร้างสรรค์งานภาพสไตล์เฉพาะตัวและต้องการความยืดหยุ่นสูงในการจัดแสง",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/01_mat_light_nodes-1024x650-5-800x450.png.webp",
+   "published": "2026-12-17T15:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://blog.bambulab.com/turning-cable-clutter-into-a-working-prototype-project-based-learning-with-3d-printing-at-tanglin-trust-school/",
+   "url": "https://blog.bambulab.com/turning-cable-clutter-into-a-working-prototype-project-based-learning-with-3d-printing-at-tanglin-trust-school/",
+   "name": "Bambu Lab Blog",
+   "badge": "Bambu Lab Blog",
+   "group": "bambulab",
+   "headline": "นักเรียนโรงเรียน Tanglin ใช้เครื่องพิมพ์ 3 มิติสร้างต้นแบบที่ใช้งานได้จริง",
+   "summary": "นักเรียนวัย 16 ปี Devan Garg จากโรงเรียน Tanglin Trust School ในสิงคโปร์ ได้ใช้เครื่องพิมพ์ 3 มิติ Bambu Lab ในโปรเจกต์วิชา Design and Technology เพื่อแก้ปัญหาความยุ่งเหยิงของสายไฟบนโต๊ะทำงาน โปรเจกต์นี้เริ่มต้นจากการศึกษาปัญหา ออกแบบชิ้นงานด้วย Autodesk Fusion และใช้เครื่องพิมพ์ FDM ในการขึ้นรูปชิ้นส่วนกลไกเฟืองและกล่องเก็บสายไฟรูปทรงกลีบดอกไม้ ชิ้นงานถูกทดสอบความแม่นยำและการเคลื่อนไหวผ่านการพิมพ์ชิ้นส่วนทดลองหลายรอบก่อนประกอบเป็นชิ้นงานจริง ผลงานชิ้นนี้ช่วยให้เห็นประโยชน์ของการพิมพ์ 3 มิติในการช่วยลดเวลาการทำงานต้นแบบ และเปิดโอกาสให้นักเรียนสายออกแบบสามารถทดสอบความคิดสร้างสรรค์และแก้ปัญหาทางวิศวกรรมได้อย่างรวดเร็ว",
+   "meta": "",
+   "image": "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/Tanglin-Trust-School-00.png",
+   "published": "2026-12-17T14:29:53+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.3dnatives.com/en/wicker-movie-weta-workshop-17122026/",
+   "url": "https://www.3dnatives.com/en/wicker-movie-weta-workshop-17122026/",
+   "name": "3Dnatives",
+   "badge": "3Dnatives",
+   "group": "3dnatives",
+   "headline": "เบื้องหลัง Wētā Workshop ใช้ 3D print หุ่นจำลองด้วย TPU",
+   "summary": "สตูดิโอ Wētā Workshop จากนิวซีแลนด์เปิดเผยเบื้องหลังการสร้างตัวละครหุ่นสามีจำลองในภาพยนตร์เรื่อง Wicker หุ่นตัวนี้แสดงโดย Alexander Skarsgård แต่ตัวตนจริงทำมาจาก 3D printed วัสดุ TPU เพื่อให้ดูเหมือนงานสานด้วยมือ ทีมงานออกแบบและผลิตชิ้นงานนี้ขึ้นมาด้วยความประณีตเพื่อใช้ในการถ่ายทำ ภาพรวมคือการประยุกต์ใช้เทคโนโลยีการพิมพ์ 3 มิติเข้ากับงานประกอบฉากภาพยนตร์ระดับฮอลลีวูด",
+   "meta": "",
+   "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/Wicker-Cover-cover-version.jpg",
+   "published": "2026-12-17T06:01:17+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.tomshardware.com/3d-printing/save-usd251-on-this-beginner-friendly-elegoo-resin-3d-printer-down-to-usd399-39-percent-discount-on-a-fast-printing-saturn-4-ultra-16k-machine-with-a-heated-vat-and-tilt-release-tech",
+   "url": "https://www.tomshardware.com/3d-printing/save-usd251-on-this-beginner-friendly-elegoo-resin-3d-printer-down-to-usd399-39-percent-discount-on-a-fast-printing-saturn-4-ultra-16k-machine-with-a-heated-vat-and-tilt-release-tech",
+   "name": "Tom's Hardware",
+   "badge": "Tom's Hardware",
+   "group": "tomshw",
+   "headline": "Elegoo ลดราคาเครื่องพิมพ์เรซิน Saturn 4 Ultra 16K เหลือ 399 ดอลลาร์",
+   "summary": "Elegoo จัดโปรโมชันลดราคาเครื่องพิมพ์เรซิน Saturn 4 Ultra 16K ลงเหลือ 399 ดอลลาร์ จากราคาปกติ 649.99 ดอลลาร์ รุ่นนี้มาพร้อมความละเอียดหน้าจอ 16K ที่ให้ความแม่นยำระดับ 14 ไมครอน ระบบปรับระดับฐานอัตโนมัติ กล้องบันทึกภาพ time-lapse และฮีตเตอร์อุ่นถังเรซินในตัวเพื่อควบคุมอุณหภูมิให้คงที่ พื้นที่การพิมพ์ขนาด 211.68 x 118.37 x 220 มม. พร้อมระบบกลไกป้องกันความเสียหายจากแรงกระแทก เหมาะสำหรับทั้งผู้เริ่มต้นและมืออาชีพ",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/Udit2Avb4dVVweZTKVoPjd-1920-80.png",
+   "published": "2026-12-16T17:54:28+07:00",
+   "translated": true
+  }
+ ]
+}

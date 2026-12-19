@@ -1,0 +1,465 @@
+{
+ "version": 1,
+ "source": "market",
+ "title": "ข่าวที่กระทบทองคำและดอลลาร์",
+ "description": "สรุปข่าวเศรษฐกิจที่เกี่ยวกับทองคำและค่าเงินดอลลาร์สหรัฐ เป็นภาษาไทย (ไม่ใช่คำแนะนำการลงทุน)",
+ "updated": "2026-12-19T12:27:02+07:00",
+ "groups": [
+  {
+   "id": "investinglive",
+   "label": "investingLive"
+  },
+  {
+   "id": "cnbc",
+   "label": "CNBC"
+  },
+  {
+   "id": "cnbc_top",
+   "label": "CNBC Top News"
+  },
+  {
+   "id": "fxempire",
+   "label": "FXEmpire"
+  },
+  {
+   "id": "marketpulse",
+   "label": "MarketPulse"
+  },
+  {
+   "id": "livemint",
+   "label": "Mint Markets"
+  },
+  {
+   "id": "actionforex",
+   "label": "ActionForex"
+  },
+  {
+   "id": "babypips",
+   "label": "BabyPips"
+  },
+  {
+   "id": "mining",
+   "label": "Mining.com"
+  },
+  {
+   "id": "et_commodities",
+   "label": "Economic Times"
+  },
+  {
+   "id": "fed",
+   "label": "Federal Reserve"
+  },
+  {
+   "id": "fed_speeches",
+   "label": "Fed Speeches"
+  },
+  {
+   "id": "bea",
+   "label": "BEA (GDP/PCE)"
+  },
+  {
+   "id": "bls_cpi",
+   "label": "BLS (CPI)"
+  },
+  {
+   "id": "bls_jobs",
+   "label": "BLS (Jobs/NFP)"
+  },
+  {
+   "id": "kitco",
+   "label": "Kitco News"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary/articleshow/136868443.cms",
+   "name": "Economic Times",
+   "badge": "ทองคำ",
+   "group": "et_commodities",
+   "headline": "ราคาทองคำจ่อร่วงรายสัปดาห์ต่อเนื่องเป็นสัปดาห์ที่ 2",
+   "summary": "ราคาทองคำปรับตัวลดลงในวันศุกร์ ส่งผลให้ราคาปรับตัวลดลงติดต่อกันเป็นสัปดาห์ที่ 2 จากแรงกดดันของค่าเงินดอลลาร์ที่แข็งค่าขึ้นและอัตราผลตอบแทนพันธบัตรกระทรวงการคลังที่สูงขึ้น ราคาสปอตทองคำร่วงลง 1% ขณะที่เจ้าหน้าที่ธนาคารกลางสหรัฐฯ ยังคงมีความเห็นแตกต่างกันเกี่ยวกับเงินเฟ้อและนโยบายอัตราดอกเบี้ย ด้านเทรดเดอร์ประเมินว่ามีโอกาส 85% ที่ธนาคารกลางสหรัฐฯ จะปรับขึ้นอัตราดอกเบี้ยในเดือนมกราคม ปัจจัยเหล่านี้ส่งผลให้ราคาทองคำได้รับแรงกดดันจากความคาดหวังเรื่องอัตราดอกเบี้ยที่อยู่ในระดับสูงและดอลลาร์ที่แข็งค่าขึ้น",
+   "meta": "",
+   "image": "https://img.etimg.com/photo/msid-136868443,imgsize-105966.cms",
+   "published": "2026-12-19T11:09:38+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/",
+   "url": "https://investinglive.com/news/investinglive-americas-market-news-wrap-stocks-continue-the-comeback-usd-climbs/",
+   "name": "investingLive",
+   "badge": "ดอลลาร์",
+   "group": "investinglive",
+   "headline": "หุ้นสหรัฐฯ ฟื้นตัวและดอลลาร์ปรับตัวแข็งค่าขึ้น",
+   "summary": "ดัชนีหุ้นสหรัฐฯ ปรับตัวเพิ่มขึ้นโดย S&P 500 บวก 1.4% และ Nasdaq บวก 1.9% ขณะที่ค่าเงินดอลลาร์สหรัฐฯ แข็งค่าขึ้นและดัชนีราคาผู้บริโภคเดือนธันวาคมของมหาวิทยาลัยมิชิแกนอยู่ที่ระดับ 56.4 สูงกว่าที่คาดการณ์ไว้ที่ 55.7 ยอดค้าปลีกเดือนตุลาคมของแคนาดาลดลง 1.0% เทียบกับที่คาดว่าจะลดลง 1.5% บีเอ็มโอคาดการณ์ว่าธนาคารกลางสหรัฐฯ จะมีการปรับขึ้นอัตราดอกเบี้ยสองครั้งในปี 2027 ข่าวดังกล่าวระบุว่าราคาทองคำปรับตัวลดลง 37 ดอลลาร์มาอยู่ที่ 3,657 ดอลลาร์ท่ามกลางการแข็งค่าของเงินดอลลาร์สหรัฐฯ",
+   "meta": "",
+   "image": "https://investinglive.com/cms/media/Processed/Categories/featured/Santa%20at%20NYSE%202-featured-1797630902.jpg?width=960&format=webp",
+   "published": "2026-12-19T05:03:53+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-18/golds-resilience-faces-another-test-us-dollar-hits-21-month-high",
+   "url": "https://www.kitco.com/news/article/2026-12-18/golds-resilience-faces-another-test-us-dollar-hits-21-month-high",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "ราคาทองคำเผชิญแรงกดดันหลังดอลลาร์แตะระดับสูงสุดในรอบ 21 เดือน",
+   "summary": "ตลาดทองคำปิดสัปดาห์ด้วยการปรับตัวลดลงโดยไม่สามารถยืนเหนือแนวรับ 3,700 ดอลลาร์ต่อออนซ์ได้ เนื่องจากดัชนีค่าเงินดอลลาร์สหรัฐฯ แข็งค่าแตะระดับสูงสุดในรอบ 21 เดือนเหนือ 106 จุด เดวิด มอร์ริสัน นักวิเคราะห์ตลาดอาวุโสจาก Trade Nation ระบุว่าดอลลาร์สหรัฐฯ ยังคงอยู่ในแนวโน้มขาขึ้นที่แข็งแกร่งหลังธนาคารกลางสหรัฐฯ ปรับขึ้นอัตราดอกเบี้ยและส่งสัญญาณปรับขึ้นอีกสองครั้งในปีหน้า ด้านอดัม เทิร์นควิสต์ นักกลยุทธ์จาก LPL Financial มองว่าดอลลาร์อาจเผชิญภาวะซื้อมากเกินไปและมีความเสี่ยงที่จะปรับฐาน ความแข็งแกร่งของเงินดอลลาร์สหรัฐฯ และอัตราดอกเบี้ยที่สูงขึ้นนี้เป็นปัจจัยสำคัญที่จำกัดการปรับตัวขึ้นของราคาทองคำ",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/c12932a9-6958-467b-a051-1d5d94392013.webp",
+   "published": "2026-12-19T04:37:54+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/",
+   "url": "https://www.mining.com/paramount-wins-oregon-gold-permits-in-state-first/",
+   "name": "Mining.com",
+   "badge": "ทองคำ",
+   "group": "mining",
+   "headline": "พาราเมาท์คว้าใบอนุญาตโครงการทองคำ Grassy Mountain ในโอเรกอน",
+   "summary": "บริษัท Paramount Gold Nevada ได้รับใบอนุญาตขั้นสุดท้ายจากรัฐโอเรกอนสำหรับโครงการเหมืองทองคำและเงินใต้ดิน Grassy Mountain ซึ่งใช้เงินลงทุนประมาณ 190 ล้านดอลลาร์ โอเวนส์ ตัวแทนจากบริษัทระบุว่าโอเรกอนมีความภาคภูมิใจที่ได้ต้อนรับเหมืองทองคำสมัยใหม่แห่งแรกในรอบหลายสิบปี โครงการนี้คาดว่าจะผลิตทองคำเฉลี่ย 41,400 ออนซ์ต่อปี และต้องใช้เงินค้ำประกันทางการเงินอย่างน้อย 22.1 ล้านดอลลาร์สำหรับการฟื้นฟูพื้นที่และอุบัติเหตุ ข่าวดังกล่าวมีการอ้างอิงมูลค่าปัจจุบันสุทธิของโครงการโดยอิงจากราคาทองคำที่ 3,600 ดอลลาร์ต่อออนซ์",
+   "meta": "",
+   "image": "https://www.mining.com/wp-content/uploads/2026/12/Grassy-Mountain-in-Soft-Afternoon-Light.jpg",
+   "published": "2026-12-19T03:22:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+   "name": "CNBC",
+   "badge": "ดอลลาร์",
+   "group": "cnbc",
+   "headline": "ประธานเฟดนิวยอร์กระบุเงินเฟ้อจาก AI อาจดันดอกเบี้ยสูงขึ้น",
+   "summary": "John Williams ประธานธนาคารกลางสหรัฐฯ สาขานิวยอร์ก ระบุว่าการลงทุนและอุปสงค์ที่ขับเคลื่อนโดยปัญญาประดิษฐ์กำลังดันราคาสินค้าให้สูงขึ้น และน่าจะต้องใช้ระดับอัตราดอกเบี้ยที่สูงขึ้นเพื่อรักษาความสมดุล โดยมีความเห็นสอดคล้องกับ Austan Goolsbee ประธานเฟดสาขาชิคาโก แต่มีความเห็นต่างจาก Kevin Hassett ผู้อำนวยการสภาเศรษฐกิจแห่งชาติ ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐเพราะทิศทางอัตราดอกเบี้ยและนโยบายการเงินของธนาคารกลางสหรัฐฯ ส่งผลโดยตรงต่อค่าเงินและตลาดการเงิน",
+   "meta": "",
+   "image": "https://image.cnbcfm.com/api/v1/image/108287977-1775572555121-gettyimages-2269656389-WILLIAMS_INTERVIEW.jpeg?v=1797373218&w=1920&h=1080",
+   "published": "2026-12-19T02:54:20+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://investinglive.com/forex/bmo-sees-two-fed-hikes-in-2027-and-wonders-if-bond-buyers-will-get-another-crack-at-5-36/",
+   "url": "https://investinglive.com/forex/bmo-sees-two-fed-hikes-in-2027-and-wonders-if-bond-buyers-will-get-another-crack-at-5-36/",
+   "name": "investingLive",
+   "badge": "ดอลลาร์",
+   "group": "investinglive",
+   "headline": "บีเอ็มโอมองเฟดขึ้นดอกเบี้ยสองครั้งในปี 2027 และคาดผลตอบแทนพันธบัตร",
+   "summary": "บีเอ็มโอคาดการณ์ว่าธนาคารกลางสหรัฐฯ จะปรับขึ้นอัตราดอกเบี้ยในเดือนมกราคมและมีนาคม 2027 ก่อนจะคงอัตราดอกเบี้ยไปจนถึงปี 2028 ส่งผลให้อัตราดอกเบี้ยนโยบายอยู่ที่ 4.63% พร้อมระบุว่าเศรษฐกิจสหรัฐฯ และการเติบโตของจีดีพีมีความเชื่อมโยงและพึ่งพาการใช้จ่ายด้านปัญญาประดิษฐ์ในระดับสูง ขณะที่ตลาดพันธบัตรเริ่มมีความน่าสนใจมากขึ้นจากความต้องการสินทรัพย์ปลอดภัยเมื่อเกิดความผันผวนในตลาดหุ้น ข่าวดังกล่าวสะท้อนมุมมองด้านอัตราดอกเบี้ยและนโยบายการเงินของธนาคารกลางสหรัฐฯ ที่ส่งผลกระทบต่อตลาดการลงทุนโดยรวมรวมถึงราคาทองคำและดอลลาร์",
+   "meta": "",
+   "image": "https://investinglive.com/cms/media/Processed/Categories/featured/2026-12-18_14-33-39-featured-1797622442.jpg?width=960&format=webp",
+   "published": "2026-12-19T02:34:20+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-18/gold-could-return-5000-2027-pent-demand-unleashed-everbanks-gaffney",
+   "url": "https://www.kitco.com/news/article/2026-12-18/gold-could-return-5000-2027-pent-demand-unleashed-everbanks-gaffney",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "อีเวอร์แบงก์คาดราคาทองคำมีโอกาสแตะ 5,000 ดอลลาร์ในปี 2027",
+   "summary": "คริส กัฟฟีย์ ประธานฝ่ายตลาดโลกของ EverBank เปิดเผยว่า ตลาดทองคำอาจเผชิญกับความยากลำบากในช่วงครึ่งแรกของปี แต่ราคาอาจปรับตัวกลับขึ้นมาสู่ระดับ 5,000 ดอลลาร์ต่อออนซ์ได้ในช่วงครึ่งหลังของปี 2027 หลังจากวงจรการใช้นโยบายการเงินตึงตัวของธนาคารกลางสหรัฐฯ สิ้นสุดลง กัฟฟีย์คาดการณ์ว่าธนาคารกลางสหรัฐฯ จะปรับขึ้นอัตราดอกเบี้ยอีกสองครั้งในปี 2027 ก่อนจะหยุดพักชั่วคราว ความไม่แน่นอนทางภูมิรัฐศาสตร์และความต้องการซื้อทองคำแท่งช่วยพยุงราคาไว้ ขณะที่อัตราดอกเบี้ยที่สูงและดอลลาร์ที่แข็งค่ากดดันราคาทองคำในปัจจุบัน",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/f31be42a-eb9a-4230-85b9-b09483f40844.jpeg",
+   "published": "2026-12-19T02:23:56+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html",
+   "url": "https://www.livemint.com/market/gold-set-for-second-weekly-fall-as-hawkish-fed-keeps-investors-wary-11797621747403.html",
+   "name": "Mint Markets",
+   "badge": "ทองคำ",
+   "group": "livemint",
+   "headline": "ราคาทองคำร่วงกว่า 1% จ่อติดลบรายสัปดาห์จากมุมมองดอกเบี้ยเฟด",
+   "summary": "ราคาทองคำปรับตัวลดลงกว่า 1% ในวันศุกร์และเตรียมปรับตัวลดลงเป็นสัปดาห์ที่สองติดต่อกัน โดยราคาสปอตทองคำอยู่ที่ 3,657.16 ดอลลาร์ต่อออนซ์ ฟิลลิป สไตรเบิล หัวหน้านักกลยุทธ์ตลาดจาก Blue Line Futures ระบุว่าตลาดกำลังรอความชัดเจนว่าธนาคารกลางสหรัฐฯ จะยุติการขึ้นดอกเบี้ยเมื่อใด เบธ ฮัมแม็ค ประธานธนาคารกลางสหรัฐฯ สาขาคลีฟแลนด์ และออสตัน กููลสบี ประธานสาขาชิคาโก ให้ความเห็นเกี่ยวกับทิศทางเงินเฟ้อและการปรับขึ้นอัตราดอกเบี้ยเพื่อควบคุมเงินเฟ้อ เทรดเดอร์ประเมินว่ามีโอกาส 85% ที่จะมีการขึ้นดอกเบี้ยในเดือนมกราคม ซึ่งค่าเงินดอลลาร์ที่แข็งค่าขึ้นและอัตราผลตอบแทนพันธบัตรที่เพิ่มขึ้นส่งผลลบโดยตรงต่อราคาทองคำ",
+   "meta": "",
+   "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market1_1733465997762_1733466008348.jpg",
+   "published": "2026-12-19T02:22:26+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.livemint.com/market/popular-treasuries-trade-targets-10-year-yields-falling-below-4-11797621189583.html",
+   "url": "https://www.livemint.com/market/popular-treasuries-trade-targets-10-year-yields-falling-below-4-11797621189583.html",
+   "name": "Mint Markets",
+   "badge": "ดอลลาร์",
+   "group": "livemint",
+   "headline": "นักลงทุนแห่เก็งกำไรผลตอบแทนพันธบัตร 10 ปีอาจร่วงต่ำกว่า 4%",
+   "summary": "ข้อมูลจากซีเอ็มอี กรุ๊ป ระบุว่าการซื้อขายออปชันที่เก็งว่าอัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ อายุ 10 ปีจะร่วงลงต่ำกว่า 4% ก่อนการประชุมนโยบายของธนาคารกลางสหรัฐฯ ในเดือนมกราคมได้รับความนิยมเพิ่มขึ้นอย่างมาก สตีเวน เซ็ง นักกลยุทธ์อัตราดอกเบี้ยสหรัฐฯ จากดอยช์แบงก์ ระบุว่าโครงสร้างดังกล่าวเป็นการเดิมพันเชิงบวกที่ได้ประโยชน์เมื่ออัตราดอกเบี้ยปรับตัวลดลง ขณะที่เจฟฟ์ ชูห์ ผู้อำนวยการฝ่ายปฏิบัติการซื้อขายจาก Constitution Capital มองว่าการซื้อขายขนาดใหญ่นี้เป็นการป้องกันความเสี่ยงจากภาวะเศรษฐกิจ การเคลื่อนไหวของตลาดพันธบัตรและอัตราดอกเบี้ยเหล่านี้มีความเชื่อมโยงกับทิศทางค่าเงินดอลลาร์และราคาทองคำ",
+   "meta": "",
+   "image": "https://www.livemint.com/lm-img/img/2024/12/06/1600x900/logo/market_4_1733466069237_1733466076549.png",
+   "published": "2026-12-19T02:13:09+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.mining.com/i-80-golds-cove-capital-cost-more-than-doubles/",
+   "url": "https://www.mining.com/i-80-golds-cove-capital-cost-more-than-doubles/",
+   "name": "Mining.com",
+   "badge": "ทองคำ",
+   "group": "mining",
+   "headline": "ไอ-80 โกลด์เผยต้นทุนพัฒนาเหมือง Cove พุ่งสูงขึ้นกว่าเท่าตัว",
+   "summary": "บริษัท I-80 Gold เผยแพร่ผลการศึกษาความเป็นไปได้ฉบับใหม่ระบุว่าต้นทุนเงินลงทุนเบื้องต้นสำหรับโครงการเหมืองทองคำใต้ดิน Cove ในเนวาดาเพิ่มขึ้นเป็น 391 ล้านดอลลาร์ จากเดิมที่เคยประเมินไว้ที่ 175 ล้านดอลลาร์ โดยเกือบครึ่งหนึ่งของค่าใช้จ่ายล่วงหน้าใช้ไปกับการจัดการน้ำและระบบระบายน้ำ ริชาร์ด ยอง ประธานเจ้าหน้าที่บริหารระบุว่าบริษัทจะประเมินโอกาสในการปรับปรุงเศรษฐศาสตร์ของโครงการต่อไป นักวิเคราะห์จากแนชันแนล แบงก์ ฟันแนล และอาร์บีซี แคปิตอล Markets ให้ความเห็นว่าต้นทุนที่สูงขึ้นสะท้อนถึงการออกแบบระบบน้ำที่ละเอียดขึ้น ข่าวดังกล่าวอ้างอิงมูลค่าปัจจุบันสุทธิของโครงการตามสมมติฐานราคาทองคำที่ 3,000 และ 4,500 ดอลลาร์ต่อออนซ์",
+   "meta": "",
+   "image": "https://www.mining.com/wp-content/uploads/2026/12/COVENevada23-1-scaled-1.jpg",
+   "published": "2026-12-19T00:47:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+   "name": "CNBC",
+   "badge": "ดอลลาร์",
+   "group": "cnbc",
+   "headline": "เฟดทบทวนการส่งสัญญาณดอกเบี้ย",
+   "summary": "ธนาคารกลางสหรัฐฯ กำลังพิจารณาปรับปรุงหรืออาจยกเลิก dot plot ซึ่งเป็นเครื่องมือแสดงการคาดการณ์อัตราดอกเบี้ยในอนาคตภายใต้การนำของประธานเฟดคนใหม่ Kevin Warsh Michelle W. Bowman ผู้ว่าการเฟดระบุว่า dot plot อาจให้ข้อมูลที่ขัดแย้งกับการแถลงข่าวและเป็นสิ่งรบกวนสิทธิ์ ขณะที่ Loretta Mester อดีตประธานเฟดสาขาคลีฟแลนด์มองว่าตัวเลขคาดการณ์เหล่านี้ยังมีคุณค่าอยู่บ้าง ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐโดยตรงเนื่องจากทิศทางนโยบายดอกเบี้ยและระบบการสื่อสารของธนาคารกลางสหรัฐฯ มีผลต่อความเชื่อมั่นของตลาดการเงิน",
+   "meta": "",
+   "image": "https://image.cnbcfm.com/api/v1/image/108569109-1796996512306-gettyimages-2308613868-AA_10122026_3081426.jpeg?v=1796996541&w=1920&h=1080",
+   "published": "2026-12-19T00:11:02+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.mining.com/wheatons-gold-x2-deal-opens-door-to-500-million-stream/",
+   "url": "https://www.mining.com/wheatons-gold-x2-deal-opens-door-to-500-million-stream/",
+   "name": "Mining.com",
+   "badge": "ทองคำ",
+   "group": "mining",
+   "headline": "วีตัน พรีเชียส เมทัลส์ลงทุนในโครงการทองคำ Moss ของ Gold X2",
+   "summary": "บริษัท Wheaton Precious Metals ตกลงลงทุน 50 ล้านดอลลาร์แคนาดาในโครงการทองคำ Moss ของ Gold X2 Mining ในออนแทริโอ ผ่านข้อตกลงค่าภาคหลวงที่อาจนำไปสู่แพ็กเกจการจัดหาเงินทุนขนาดใหญ่ถึง 500 ล้านดอลลาร์ เฮย์แธม โฮดาลี ซีอีโอของ Wheaton ระบุว่าโครงการ Moss มีทรัพยากรขนาดใหญ่และมีศักยภาพในการสำรวจสูง การศึกษาเบื้องต้นระบุต้นทุนเงินลงทุนเริ่มต้นไว้ที่ 1.3 พันล้านดอลลาร์ และคาดการณ์การผลิตทองคำเฉลี่ย 265,000 ออนซ์ต่อปี ข่าวดังกล่าวแสดงให้เห็นถึงการลงทุนและมูลค่าโครงการที่อ้างอิงกับระดับราคาทองคำในตลาด",
+   "meta": "",
+   "image": "https://www.mining.com/wp-content/uploads/2026/12/Goldshore-Moss-gold-drilling.jpg",
+   "published": "2026-12-19T00:10:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+   "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261218a.htm",
+   "name": "Fed Speeches",
+   "badge": "ดอลลาร์",
+   "group": "fed_speeches",
+   "headline": "เศรษฐกิจอาร์คันซอเติบโตแกร่ง",
+   "summary": "ภาวะเศรษฐกิจในรัฐอาร์คันซอเติบโตได้ดีโดยมีอัตราการว่างงานในเดือนตุลาคมอยู่ที่ 3.8 เปอร์เซ็นต์ ซึ่งต่ำกว่าค่าเฉลี่ยของสหรัฐฯ ที่ 4.0 เปอร์เซ็นต์ ตลาดแรงงานมีการจ้างงานเพิ่มขึ้นประมาณ 14,000 ตำแหน่งในช่วง 12 เดือนที่ผ่านมา และภาคการผลิตมีแนวโน้มแข็งแกร่งขึ้นโดยเฉพาะลิเทียม Michelle W. Bowman เจ้าหน้าที่ระดับสูงของธนาคารกลางสหรัฐฯ ได้กล่าวปาฐกถาถึงความสำคัญของธนาคารชุมชนในการสนับสนุนเศรษฐกิจในภูมิภาค ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐผ่านการรายงานภาวะเศรษฐกิจภายในประเทศจากเจ้าหน้าที่ระดับสูงของธนาคารกลางสหรัฐฯ",
+   "meta": "",
+   "image": "https://www.federalreserve.gov/images/social-media/social-default-image-opengraph.jpg",
+   "published": "2026-12-18T23:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-18/gold-price-slides-session-low-3630oz-after-final-consumer-sentiment-rises",
+   "url": "https://www.kitco.com/news/article/2026-12-18/gold-price-slides-session-low-3630oz-after-final-consumer-sentiment-rises",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "ราคาทองคำร่วงแตะจุดต่ำสุดที่ 3,630 ดอลลาร์หลังความเชื่อมั่นผู้บริโภคพุ่ง",
+   "summary": "ราคาทองคำร่วงลงสู่ระดับต่ำสุดระหว่างวันที่ 3,630.65 ดอลลาร์ต่อออนซ์ หลังจากผลสำรวจความเชื่อมั่นผู้บริโภคสหรัฐฯ ประจำเดือนธันวาคมโดยมหาวิทยาลัยมิชิแกนเพิ่มขึ้นสู่ระดับ 56.4 สูงกว่าที่นักวิเคราะห์คาดการณ์ไว้ โจแอนน์ ซู ผู้อำนวยการฝ่ายสำรวจผู้บริโภคระบุว่าความเชื่อมั่นปรับตัวเพิ่มขึ้นเป็นเดือนที่สองติดต่อกัน ขณะที่คาดการณ์อัตราเงินเฟ้อทั้งในระยะสั้นและระยะยาวปรับตัวลดลงเล็กน้อย แม้ว่าเงินเฟ้อจะยังคงเป็นความกังวลอันดับหนึ่งของผู้บริโภค ตัวเลขเศรษฐกิจที่ดีขึ้นนี้ส่งผลให้ราคาทองคำปรับตัวลดลงจากการคาดการณ์ทิศทางดอกเบี้ยและค่าเงินดอลลาร์",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/e047dfdf-7c16-472b-a9e5-6f3194b8a5f4.webp",
+   "published": "2026-12-18T22:17:25+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
+   "url": "https://www.kitco.com/news/article/2026-12-18/gold-falls-below-3650-silver-sheds-25-bank-japan-hikes-rates-us-dollar",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "ราคาทองคำและเงินร่วงลงหลังธนาคารกลางญี่ปุ่นขึ้นดอกเบี้ยและดอลลาร์แข็งค่า",
+   "summary": "ราคาทองคำและเงินปรับตัวลดลงอย่างรวดเร็วในการซื้อขายช่วงเช้าวันศุกร์เนื่องจากค่าเงินดอลลาร์สหรัฐฯ แข็งค่าขึ้น ราคาสปอตทองคำลดลงอยู่ที่ 3,642.50 ดอลลาร์ต่อออนซ์ ขณะที่ธนาคารกลางญี่ปุ่นประกาศปรับขึ้นอัตราดอกเบี้ยนโยบาย 25 Basis Points สู่ระดับ 1.50% ซึ่งเป็นการปรับขึ้นครั้งที่สามของปีนี้ ตามหลังการตัดสินใจของธนาคารกลางยุโรปและการตรึงอัตราดอกเบี้ยของธนาคารกลางอังกฤษ ด้านตลาดการเงินประเมินว่ามีโอกาส 85% ที่ธนาคารกลางสหรัฐฯ จะปรับขึ้นอัตราดอกเบี้ยในเดือนมกราคม ความแข็งแกร่งของเงินดอลลาร์และแนวโน้มการปรับขึ้นดอกเบี้ยส่งผลกดดันโดยตรงต่อราคาทองคำและโลหะมีค่า",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_0_0_1024_575,width_1200,enlarge,format_jpeg/icms/8329ee1b-e903-4905-90ce-ccd6fe5d1c38.jpeg",
+   "published": "2026-12-18T21:08:31+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/",
+   "url": "https://investinglive.com/central-banks/williams-says-policy-needs-to-be-more-restrictive-as-demand-becomes-the-new-thing-for-inflation/",
+   "name": "investingLive",
+   "badge": "ดอลลาร์",
+   "group": "investinglive",
+   "headline": "วิลเลียมส์ชี้ความต้องการสินค้าหนุนเฟดคุมเข้มดอกเบี้ย",
+   "summary": "John Williams ระบุว่าปัจจัยด้านอุปสงค์กลายเป็นแรงผลักดันใหม่ต่อเงินเฟ้อ ซึ่งนโยบายการเงินจำเป็นต้องมีความเข้มงวดมากขึ้นเพื่อรักษาสมดุลทางเศรษฐกิจ พร้อมทั้งคาดการณ์ว่าเศรษฐกิจสหรัฐฯ จะเติบโตประมาณ 2.5 เปอร์เซ็นต์ในปีหน้า ตลาดการเงินกำลังpriced in โอกาสปรับขึ้นอัตราดอกเบี้ยในเดือนมกราคมประมาณ 85 เปอร์เซ็นต์ ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐเนื่องจากมุมมองนโยบายการเงินที่เข้มงวดขึ้นสะท้อนถึงทิศทางอัตราดอกเบี้ยของธนาคารกลางสหรัฐฯ",
+   "meta": "",
+   "image": "https://investinglive.com/cms/media/Processed/Categories/featured/new%20york%20Federal%20Reserve%20williams_id_679389a9-28d3-4ae0-a333-3af1ccc00bd6_original-featured-1797601705.jpg?width=960&format=webp",
+   "published": "2026-12-18T20:48:27+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/",
+   "url": "https://investinglive.com/technical-analysis/morning-kickstart-boj-hikes-rates-the-usd-is-mixed-and-stocks-mixed-too/",
+   "name": "investingLive",
+   "badge": "ดอลลาร์",
+   "group": "investinglive",
+   "headline": "ธนาคารกลางญี่ปุ่นขึ้นดอกเบี้ยสู่ 1.50 เปอร์เซ็นต์",
+   "summary": "ธนาคารกลางญี่ปุ่นมีมติ 7 ต่อ 2 ในการปรับขึ้นอัตราดอกเบี้ยนโยบาย 25 basis points สู่ระดับ 1.50 เปอร์เซ็นต์ตามคาด ขณะที่ธนาคารกลางยุโรปเพิ่งปรับขึ้นดอกเบี้ยและธนาคารกลางอังกฤษคงอัตราดอกเบี้ยไว้ที่ 4.00 เปอร์เซ็นต์ อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ อายุ 10 ปี อยู่ที่ระดับ 4.983 เปอร์เซ็นต์ และราคาทองคำปรับตัวลดลง 36.44 ดอลลาร์ ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐผ่านการเคลื่อนไหวของค่าเงินดอลลาร์ที่ผสมผสานกับสกุลเงินหลักอื่นๆ ท่ามกลางการตัดสินใจของธนาคารกลางทั่วโลก",
+   "meta": "",
+   "image": "https://investinglive.com/cms/media/2026-12-18_05-56-19.png?width=960&format=webp",
+   "published": "2026-12-18T20:22:03+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
+   "url": "https://www.livemint.com/market/stock-market-news/gold-silver-prices-today-mcx-gold-falls-rs-1-944-silver-rs-3-125-is-strong-dollar-fed-rate-hike-fears-weighing-11797596723147.html",
+   "name": "Mint Markets",
+   "badge": "ทองคำ",
+   "group": "livemint",
+   "headline": "ราคาทองคำและเงินร่วงลงจากดอลลาร์แข็งและดอกเบี้ยขาขึ้น",
+   "summary": "ราคาทองคำและโลหะเงินปรับตัวลดลงติดต่อกันเป็นสัปดาห์ที่สอง โดยราคาทองคำล่วงหน้าบนตลาด MCX ลดลง 1,944 รูปี สู่ระดับ 1,25,129 รูปีต่อ 10 กรัม แรงกดดันหลักมาจากค่าเงินดอลลาร์สหรัฐที่แข็งค่าขึ้นและความกังวลเรื่องการปรับขึ้นอัตราดอกเบี้ยของธนาคารกลางสหรัฐฯ Beth Hammack ประธานเฟดสาขาคลีฟแลนด์คาดการณ์ว่าจะมีการปรับขึ้นอัตราดอกเบี้ยอีกหลายครั้งในปี 2027 ข่าวนี้เกี่ยวข้องกับทองคำโดยตรงเนื่องจากความแข็งแกร่งของดอลลาร์และอัตราดอกเบี้ยที่สูงขึ้นส่งผลให้ราคาทองคำปรับตัวลดลง",
+   "meta": "",
+   "image": "https://www.livemint.com/lm-img/img/2026/12/18/1600x900/logo/Gold_and_Silver_Market_Drop_1797597270999_KTgk_1797597355661_bjtH_c8571b27-0cfa-4f81-9aea-9c2327bfa22d_zhGj.png",
+   "published": "2026-12-18T19:46:02+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/",
+   "url": "https://investinglive.com/news/ecb-policymakers-keep-another-rate-hike-on-the-table-as-inflation-concerns-persist-but-data-will-have-the-final-say/",
+   "name": "investingLive",
+   "badge": "ดอลลาร์",
+   "group": "investinglive",
+   "headline": "ECB ส่งสัญญาณอาจขึ้นดอกเบี้ยอีกในปีหน้า",
+   "summary": "ผู้กำหนดนโยบายของธนาคารกลางยุโรปหลายท่านเปิดเผยว่าอาจมีความจำเป็นต้องปรับขึ้นอัตราดอกเบี้ยเพิ่มเติมในปี 2027 หลังจากที่เพิ่งปรับขึ้น 25 basis points สู่ระดับ 2.75 เปอร์เซ็นต์ โดย Kažimír และ Kocher มองว่าความเสี่ยงด้านเงินเฟ้อยังคงอยู่ ขณะที่ Olli Rehn สมาชิกสาย dovish มองว่าการขึ้นดอกเบี้ยครั้งล่าสุดเป็นการป้องกันไว้ก่อน ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐผ่านความสัมพันธ์ของอัตราแลกเปลี่ยน EUR/USD โดยการคาดการณ์นโยบายของยุโรปส่งผลต่อทิศทางของค่าเงินดอลลาร์โดยตรง",
+   "meta": "",
+   "image": "https://investinglive.com/cms/media/Processed/Categories/featured/ecb-3-featured-1797590747.jpg?width=960&format=webp",
+   "published": "2026-12-18T17:55:10+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.actionforex.com/contributors/technical-analysis/664623-usd-jpy-a-christmas-pause-ahead/",
+   "url": "https://www.actionforex.com/contributors/technical-analysis/664623-usd-jpy-a-christmas-pause-ahead/",
+   "name": "ActionForex",
+   "badge": "ดอลลาร์",
+   "group": "actionforex",
+   "headline": "จับตาทิศทางคู่เงิน USD/JPY ช่วงปลายปี",
+   "summary": "ความเคลื่อนไหวของคู่เงิน USD/JPY ขับเคลื่อนโดยคาดการณ์ส่วนต่างอัตราดอกเบี้ยระหว่างธนาคารกลางญี่ปุ่นและธนาคารกลางสหรัฐฯ ตลาดจับตาความเสี่ยงจากการแทรกแซงค่าเงินเยนของทางการญี่ปุ่นเมื่ออัตราแลกเปลี่ยนเข้าใกล้ระดับ 162.36 ขณะที่ปัจจัยจากตัวเลขเงินเฟ้อและอัตราผลตอบแทนพันธบัตรสหรัฐฯ ยังคงเป็นตัวกำหนดทิศทางของดอลลาร์ ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐโดยตรงเนื่องจากเป็นหนึ่งในสองสกุลเงินหลักที่ใช้กำหนดอัตราแลกเปลี่ยนของคู่เงินดังกล่าว",
+   "meta": "",
+   "image": "https://www.actionforex.com/wp-content/uploads/2019/01/f-jpy100.jpg",
+   "published": "2026-12-18T17:29:27+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.actionforex.com/technical-outlook/eurusd-outlook/664619-eur-usd-daily-outlook-2551/",
+   "url": "https://www.actionforex.com/technical-outlook/eurusd-outlook/664619-eur-usd-daily-outlook-2551/",
+   "name": "ActionForex",
+   "badge": "ดอลลาร์",
+   "group": "actionforex",
+   "headline": "มุมมองทางเทคนิครายวันคู่เงิน EUR/USD",
+   "summary": "อัตราแลกเปลี่ยน EUR/USD มีการฟื้นตัวระยะสั้นหลังจากแตะระดับต่ำสุดชั่วคราวที่ 1.0661 โดยทิศทางระหว่างวันเปลี่ยนเป็นกลางเพื่อสร้างฐานราคา คาดว่าราคาอาจปรับตัวลดลงอีกหากยังไม่สามารถทะลุแนวต้านที่ 1.0896 ขึ้นไปได้ ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐโดยตรงเพราะดอลลาร์เป็นคู่เทียบสำคัญในอัตราแลกเปลี่ยน EUR/USD ซึ่งสะท้อนความแข็งแกร่งของสกุลเงิน",
+   "meta": "",
+   "image": "https://www.actionforex.com/wp-content/uploads/pair-images/eurusd.jpg",
+   "published": "2026-12-18T16:07:05+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.actionforex.com/technical-outlook/usdjpy-outlook/664615-usd-jpy-daily-outlook-2549/",
+   "url": "https://www.actionforex.com/technical-outlook/usdjpy-outlook/664615-usd-jpy-daily-outlook-2549/",
+   "name": "ActionForex",
+   "badge": "ดอลลาร์",
+   "group": "actionforex",
+   "headline": "มุมมองทางเทคนิครายวันคู่เงิน USD/JPY",
+   "summary": "อัตราแลกเปลี่ยน USD/JPY อาจสร้างจุดสูงสุดระยะสั้นที่บริเวณ 162.25 หลังจากดัชนี MACD ในกราฟ 4 ชั่วโมงแสดงภาวะ bearish divergence และราคาหลุดแนวรับย่อยที่ 160.95 มุมมองระยะสั้นโน้มเอียงไปทางขาลงเพื่อทดสอบแนวรับเส้นช่องทางราคาที่ 159.91 ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐโดยตรงเนื่องจากเป็นสกุลเงินหลักที่ใช้ในการวิเคราะห์คู่เงินนี้",
+   "meta": "",
+   "image": "https://www.actionforex.com/wp-content/uploads/pair-images/usdjpy.jpg",
+   "published": "2026-12-18T16:04:07+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.actionforex.com/technical-outlook/gbpusd-outlook/664611-gbp-usd-daily-outlook-2552/",
+   "url": "https://www.actionforex.com/technical-outlook/gbpusd-outlook/664611-gbp-usd-daily-outlook-2552/",
+   "name": "ActionForex",
+   "badge": "ดอลลาร์",
+   "group": "actionforex",
+   "headline": "มุมมองทางเทคนิครายวันคู่เงิน GBP/USD",
+   "summary": "อัตราแลกเปลี่ยน GBP/USD เกิดการฟื้นตัวชั่วคราวและทำจุดต่ำสุดที่ 1.2713 ส่งผลให้มุมมองการซื้อขายระหว่างวันเปลี่ยนเป็นกลางสำหรับการพักตัว คาดว่าจะมีแนวโน้มปรับตัวลดลงต่อเนื่องตราบใดที่ยังไม่สามารถยืนเหนือแนวต้าน 1.3062 ได้ ข่าวนี้เกี่ยวข้องกับดอลลาร์สหรัฐโดยตรงเนื่องจากดอลลาร์เป็นสกุลเงินฝั่งตรงข้ามในคู่เงินปอนด์ต่อดอลลาร์",
+   "meta": "",
+   "image": "https://www.actionforex.com/wp-content/uploads/pair-images/gbpusd.jpg",
+   "published": "2026-12-18T16:00:02+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.actionforex.com/technical-outlook/usdchf-outlook/664607-usd-chf-daily-outlook-2547/",
+   "url": "https://www.actionforex.com/technical-outlook/usdchf-outlook/664607-usd-chf-daily-outlook-2547/",
+   "name": "ActionForex",
+   "badge": "ดอลลาร์",
+   "group": "actionforex",
+   "headline": "แนวโน้มค่าเงิน USD/CHF รายวัน",
+   "summary": "ทิศทางระหว่างวันของคู่เงิน USD/CHF ยังคงเป็นกลางเพื่อการพักฐานต่ำกว่าระดับ 0.8741 คาดว่าจะมีการปรับตัวขึ้นต่อตราบใดที่แนวรับ 0.8551 ยังคงรองรับไว้ได้ หากสามารถทะลุผ่านแนวต้าน 0.8741 ไปได้อย่างเด็ดขาด จะเปิดทางไปสู่เป้าหมายที่ระดับ 0.8847 ในภาพรวมการปรับตัวขึ้นเหนือแนวรับเดิมที่ 0.8332 บ่งชี้ว่าแนวโน้มขาลงในระยะกลางอาจกำลังกลับตัว ข่าวนี้เกี่ยวข้องกับทิศทางค่าเงินดอลลาร์สหรัฐเมื่อเทียบกับเงินฟรังก์สวิสตามรายงานวิเคราะห์",
+   "meta": "",
+   "image": "https://www.actionforex.com/wp-content/uploads/pair-images/usdchf.jpg",
+   "published": "2026-12-18T15:55:10+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.actionforex.com/technical-outlook/audusd-outlook/664603-aud-usd-daily-report-1816/",
+   "url": "https://www.actionforex.com/technical-outlook/audusd-outlook/664603-aud-usd-daily-report-1816/",
+   "name": "ActionForex",
+   "badge": "ดอลลาร์",
+   "group": "actionforex",
+   "headline": "รายงานประจำวันคู่เงิน AUD/USD",
+   "summary": "ทิศทางระหว่างวันของคู่เงิน AUD/USD เปลี่ยนเป็นกลางหลังจากทะลุแนวต้านย่อยที่ 0.6462 และอาจเห็นการพักฐานช่วงสั้นๆ คาดว่าจะยังคงมีโอกาสปรับตัวลดลงต่อตราบใดที่แนวต้าน 0.6681 ยังคงทรงตัวอยู่ หากหลุดแนวรับ 0.6374 อย่างชัดเจน จะมีเป้าหมายถัดไปที่ระดับ 0.6166 ในภาพรวมความเสี่ยงยังคงโน้มเอียงไปทางขาลงตราบใดที่เส้นค่าเฉลี่ย 55 W EMA ยังคงรองรับไว้ ข่าวนี้เกี่ยวข้องกับทิศทางค่าเงินดอลลาร์สหรัฐเมื่อเทียบกับเงินดอลลาร์ออสเตรเลียตามรายงานวิเคราะห์",
+   "meta": "",
+   "image": "https://www.actionforex.com/wp-content/uploads/pair-images/audusd.jpg",
+   "published": "2026-12-18T15:46:34+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms",
+   "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms",
+   "name": "Economic Times",
+   "badge": "ทองคำ",
+   "group": "et_commodities",
+   "headline": "ราคาทองคำจ่อปรับตัวลดลงเป็นสัปดาห์ที่สองจากความกังวลดอกเบี้ยเฟด",
+   "summary": "ราคาทองคำในตลาดสปอตปรับตัวลดลงในวันศุกร์ ส่งผลให้ขาดทุนต่อเนื่องเป็นสัปดาห์ที่สอง เนื่องจากตัวเลขเงินเฟ้อและข้อมูลจำนวนผู้ขอรับสวัสดิการว่างงานสหรัฐที่ลดลง ทำให้ตลาดคาดการณ์ว่าธนาคารกลางสหรัฐ (Fed) มีโอกาส 84% ที่จะปรับขึ้นอัตราดอกเบี้ยในเดือนมกราคม ข่าวระบุว่า Beth Hammack สนับสนุนการคุมเข้มทางการเงิน ขณะที่ธนาคารกลางยุโรปปรับขึ้นอัตราดอกเบี้ยและธนาคารกลางอังกฤษคงอัตราดอกเบี้ย ข่าวนี้เกี่ยวข้องกับทองคำโดยตรงเนื่องจากราคาทองคำปรับตัวลดลงตามความกังวลเกี่ยวกับทิศทางอัตราดอกเบี้ยของสหรัฐ",
+   "meta": "",
+   "image": "https://img.etimg.com/photo/msid-136837354,imgsize-118430.cms",
+   "published": "2026-12-18T09:05:46+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-17/investors-shouldnt-want-wait-too-long-buy-gold-2027-britannia-bullion",
+   "url": "https://www.kitco.com/news/article/2026-12-17/investors-shouldnt-want-wait-too-long-buy-gold-2027-britannia-bullion",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "บริทาเนีย บุลเลียนเตือนนักลงทุนอย่ารอนานเกินไปในการซื้อทองคำปี 2027",
+   "summary": "ราคาทองคำโลกเคลื่อนไหวอยู่ในกรอบบริเวณ 3,700 ดอลลาร์ต่อออนซ์ในช่วงปลายปี ขณะที่แมทธิว โจนส์ ผู้ร่วมก่อตั้งและนักวิเคราะห์โลหะมีค่าจากบริทาเนีย บุลเลียน คาดการณ์ว่าราคาทองคำอาจปรับตัวขึ้น 14% ถึง 23% จากระดับต้นเดือนธันวาคม โดยกำไรส่วนใหญ่จะเกิดขึ้นในช่วงครึ่งหลังของปี 2027 โจนส์ระบุว่าปัจจัยสนับสนุนระยะยาว เช่น ความไม่แน่นอนทางภูมิรัฐศาสตร์ ความต้องการของธนาคารกลาง และหนี้ภาครัฐที่เพิ่มขึ้น ยังคงอยู่ แม้จะถูกกดดันจากอัตราผลตอบแทนพันธบัตรที่สูงขึ้นและเงินดอลลาร์ที่แข็งค่า เขายังเตือนว่าการรอความแน่นอนทางเศรษฐกิจอาจทำให้พลาดโอกาสลงทุนในราคาที่ต่ำกว่า ข่าวนี้เกี่ยวข้องโดยตรงกับมุมมองและคาดการณ์ทิศทางราคาทองคำ รวมถึงปัจจัยพื้นฐานทางเศรษฐกิจที่มีผลต่อตลาดโลหะมีค่า",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/3a7c6573-8649-430b-8004-5e7d1ff7b389.jpeg",
+   "published": "2026-12-18T03:27:25+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-17/gold-could-reach-5000oz-2027-silver-could-reclaim-75oz-pgms-will-remain",
+   "url": "https://www.kitco.com/news/article/2026-12-17/gold-could-reach-5000oz-2027-silver-could-reclaim-75oz-pgms-will-remain",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "เฮราอุสคาดทองคำอาจแตะ 5,000 ดอลลาร์ในปี 2027",
+   "summary": "เฮราอุส พรีเชียส เมทัลส์ เผยแพร่รายงานคาดการณ์ปี 2027 โดยระบุว่าราคาทองคำมีโอกาสปรับตัวเข้าใกล้ระดับสูงสุดเป็นประวัติการณ์อีกครั้ง และราคาเงินอาจเพิ่มขึ้นเกือบเท่าตัวจากระดับต่ำสุด หากนักลงทุนกลับมาสนใจตลาดโลหะมีค่าอีกครั้ง นักวิเคราะห์ของบริษัทระบุว่านโยบายการเงินของสหรัฐฯ และอัตราดอกเบี้ยยังคงมีอิทธิพลอย่างมากต่อราคาทองคำและโลหะมีค่าอื่นๆ ท่ามกลางเงินเฟ้อที่ได้รับแรงกดดันจากวิกฤตพลังงานและการลงทุนด้านปัญญาประดิษฐ์ หากการเติบโตทางเศรษฐกิจชะลอตัวลงและธนาคารกลางสหรัฐฯ หันมาปรับลดอัตราดอกเบี้ย จะช่วยหนุนความต้องการลงทุนในทองคำและเงิน ข่าวนี้เกี่ยวข้องโดยตรงกับการวิเคราะห์แนวโน้มราคาทองคำและปัจจัยทางเศรษฐกิจมหภาคที่มีผลต่อตลาดโลหะมีค่า",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/691f3633-d8e3-4c48-9cc1-af6278419b69.jpeg",
+   "published": "2026-12-18T02:43:48+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "url": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+   "name": "CNBC",
+   "badge": "ดอลลาร์",
+   "group": "cnbc",
+   "headline": "Austan Goolsbee เตือนเงินเฟ้อจาก AI",
+   "summary": "ออสแทน กูเลสบี ประธาน Fed สาขาชิคาโก เตือนว่าแรงกดดันด้านเงินเฟ้อจากการสร้างศูนย์ข้อมูลปัญญาประดิษฐ์กำลังฝังรากลึกในเศรษฐกิจสหรัฐฯ เขาระบุว่าเงินเฟ้อที่ขับเคลื่อนด้วยอุปสงค์จาก AI มีความอันตรายและคงอยู่ยาวนานกว่าแรงกดดันจากพลังงานหรือภาษี ความเห็นนี้มีขึ้นหลังการปรับขึ้นอัตราดอกเบี้ย 0.25 เปอร์เซ็นต์สู่ระดับ 4%-4.25% และกระทรวงพาณิชย์เตรียมประกาศตัวเลขดัชนีราคาการใช้จ่ายเพื่อการบริโภคส่วนบุคคลในสัปดาห์หน้า ข่าวนี้เกี่ยวข้องกับค่าเงินดอลลาร์สหรัฐและทิศทางอัตราดอกเบี้ยของธนาคารกลางสหรัฐฯ",
+   "meta": "",
+   "image": "https://image.cnbcfm.com/api/v1/image/101553159-162837481.jpg?v=1396552445&w=1920&h=1080",
+   "published": "2026-12-18T02:40:59+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.mining.com/mining-americas-boosts-gold-rock-resource-17-2/",
+   "url": "https://www.mining.com/mining-americas-boosts-gold-rock-resource-17-2/",
+   "name": "Mining.com",
+   "badge": "ทองคำ",
+   "group": "mining",
+   "headline": "เหมืองอเมริกาสfเพิ่มปริมาณสำรองทองคำที่โครงการโกลด์ร็อค 17%",
+   "summary": "เหมืองอเมริกาประกาศเพิ่มประมาณการสำรองทองคำชนิดบ่งชี้ที่โครงการโกลด์ร็อคในรัฐเนวาดาขึ้น 17% สู่ระดับ 470,000 ออนซ์ ดาร์เรน บลาสซุติ ประธานเจ้าหน้าที่บริหาร ระบุว่าราคาทองคำที่อยู่ในระดับสูงช่วยให้เกณฑ์การตัดเกรดต่ำลง ทำให้วัสดุกلที่เคยถูกมองว่าเป็นเศษแร่ถูกนับรวมเป็นทรัพยากร ขณะที่ไบรซ์ อดัมส์ นักวิเคราะห์จากเดอฌาร์แดงส์ แคปิตอล มาร์เก็ตส์ มองว่าการปรับปรุงข้อมูลครั้งนี้ถือเป็นสัญญาณเชิงบวกก่อนการเริ่มผลิตในช่วงครึ่งหลังของปี 2027 โครงการดังกล่าวใช้สมมติฐานราคาทองคำที่ 3,500 ดอลลาร์ต่อออนซ์ ข่าวนี้เกี่ยวข้องกับภาคการผลิตและการสำรองทองคำของผู้ประกอบการเหมืองแร่ในสหรัฐอเมริกา",
+   "meta": "",
+   "image": "https://www.mining.com/wp-content/uploads/2026/12/gold-rock-full-image.png",
+   "published": "2026-12-18T02:01:00+07:00",
+   "translated": true
+  }
+ ]
+}
