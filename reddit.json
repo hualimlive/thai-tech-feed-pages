@@ -1,0 +1,196 @@
+{
+ "version": 1,
+ "source": "reddit",
+ "title": "Reddit เทคภาษาไทย",
+ "description": "สรุปโพสต์ยอดนิยมประจำวันจาก r/technology, r/gadgets, r/LocalLLaMA และ r/Android เป็นภาษาไทย",
+ "updated": "2026-12-19T22:58:03+07:00",
+ "groups": [
+  {
+   "id": "technology",
+   "label": "r/technology"
+  },
+  {
+   "id": "gadgets",
+   "label": "r/gadgets"
+  },
+  {
+   "id": "localllama",
+   "label": "r/LocalLLaMA"
+  },
+  {
+   "id": "android",
+   "label": "r/Android"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.reddit.com/r/technology/comments/1yn8exc/grand_theft_auto_vi_and_the_legend_of_zelda/",
+   "url": "https://www.reddit.com/r/technology/comments/1yn8exc/grand_theft_auto_vi_and_the_legend_of_zelda/",
+   "name": "r/technology",
+   "badge": "r/technology",
+   "group": "technology",
+   "headline": "ยอดขายเกมพุ่งถล่มทลายในเดือนพฤศจิกายน 2026 จาก GTA VI และ Zelda",
+   "summary": "โพสต์นี้นำเสนอข่าวสถิติยอดใช้จ่ายในวงการวิดีโอเกมสหรัฐฯ เดือนพฤศจิกายน 2026 ที่พุ่งสูงถึง 7.13 พันล้านดอลลาร์ ข่าวหลักคือการวางจำหน่ายของ Grand Theft Auto VI และรีเมค The Legend of Zelda: Ocarina of Time รายละเอียดสำคัญคือ GTA VI ทำลายสถิติขึ้นแท่นเป็นการเปิดตัวสื่อบันเทิงที่ทำเงินสูงสุดตลอดกาลแซงหน้า Avengers: Endgame โดยขายดีทันบน PlayStation และ Xbox ขณะที่ฝั่ง Nintendo Switch 2 กวาดยอดขายฮาร์ดแวร์สูงสุดในตลาด ข้อมูลระบุว่าตลาดเกมยังคงเติบโตแข็งแกร่งแม้ผู้บริโภคจะมีกำลังซื้อลดลงก็ตาม ความเห็นในกระทู้ตื่นเต้นกับความสำเร็จถล่มทลายของทั้งสองเกมใหญ่ที่ช่วยฟื้นฟูตลาดเกม",
+   "meta": "r/technology · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/2HCDZKv77Ga2WQfZ8RE8JcgMLTH2C4H_cnS4ufHw7_M.jpeg?auto=webp&s=8ad5faa57a3e2ee360f58e3dd55e516de09ec813",
+   "published": "2026-12-18T00:32:16+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/technology/comments/1yn82xj/a_cyberattack_seized_the_city_of_omaha/",
+   "url": "https://www.reddit.com/r/technology/comments/1yn82xj/a_cyberattack_seized_the_city_of_omaha/",
+   "name": "r/technology",
+   "badge": "r/technology",
+   "group": "technology",
+   "headline": "เมืองโอมาฮาถูกโจมตีทางไซเบอร์กระทบระบบงานราชการหยุดชะงัก",
+   "summary": "โพสต์นี้นำเสนอข่าวเหตุการณ์โจมตีทางไซเบอร์ครั้งใหญ่ที่เล่นงานเมืองโอมาฮาและเทศมณฑล Douglas ประเด็นหลักคือระบบไอทีส่วนกลางถูกเจาะจนทำให้การทำงานปกติหยุดชะงัก สำนักงานเขตต้องปิดทำการหลายวัน และบางแผนกต้องเปลี่ยนมาเขียนรายงานด้วยมือ รายละเอียดสำคัญชี้ว่าผู้เชี่ยวชาญระบุว่าการโจมตีลักษณะนี้พบได้บ่อยขึ้นและรุนแรงขึ้นมากจากการนำ AI มาใช้โจมตี หน่วยงานรัฐและโรงเรียนกลายเป็นเป้าหมายหลักเพราะต้องการเรียกค่าไถ่สูงและสร้างความกดดันได้เร็ว แม้ทางการจะยังไม่เปิดเผยรายละเอียดประเภทของการโจมตีหรือการเรียกค่าไถ่ แต่เหตุการณ์นี้ทำให้รัฐแมריแลนด์ต้องประกาศภาวะฉุกเฉินเช่นกัน ความเห็นในกระทู้กังวลกับความเปราะบางของระบบโครงสร้างพื้นฐานยุคใหม่ที่พึ่งพาไอที",
+   "meta": "r/technology · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/NbA0FWim2Okay39x0ZzaQFbRUU247hykREMGMtnnWmc.jpeg?auto=webp&s=2b8ffddcc15bf9322e8f00be5c0dcaab536595be",
+   "published": "2026-12-18T00:18:47+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/technology/comments/1yn8002/anthropics_ai_agents_make_tens_of_thousands_of/",
+   "url": "https://www.reddit.com/r/technology/comments/1yn8002/anthropics_ai_agents_make_tens_of_thousands_of/",
+   "name": "r/technology",
+   "badge": "r/technology",
+   "group": "technology",
+   "headline": "Anthropic เผย AI Agent ค้นพบความเป็นไปได้ใหม่ทางชีววิทยาหมื่นรายการ",
+   "summary": "โพสต์นี้พูดถึงความสำเร็จของบริษัท Anthropic ที่นำกลุ่ม AI Agent ของ Claude มาใช้ศึกษางานด้านชีววิทยา ประเด็นหลักคือ AI สามารถสร้างข้อสันนิษฐานและค้นพบความเป็นไปได้ใหม่ทางชีววิทยาถึงหลายหมื่นรายการภายในเวลาเพียงสองเดือน รายละเอียดสำคัญคือทางบริษัทได้เปิดแคตตาล็อกออนไลน์ชื่อ Claude Conjectures และเตรียมเงินทุนช่วยเหลือสูงสุด 100 ล้านบาทเพื่อให้นักวิทยาศาสตร์ภายนอกนำไปทดสอบในห้องแล็บ การค้นพบเหล่านี้ครอบคลุมตั้งแต่แบคทีเรีย ไวรัส พืช จนถึงสัตว์ และบางอย่างท้าทายตำราชีววิทยาเดิม เช่น การอ่านสาย DNA แบบกลุ่มละห้าหรือแปดตัวอักษร ความเห็นในกระทู้มองว่านี่คือจุดเปลี่ยนสำคัญที่ AI จะเข้ามาช่วยเร่งการค้นคว้าวิจัยทางวิทยาศาสตร์ในอนาคต",
+   "meta": "r/technology · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/5qBfLZ06SCCSXUy9Rc2YJhOKnakJLIpB8-ctpyCRL2E.jpeg?auto=webp&s=96cc18b6155505b7a113c59f48a6a2ebb975294f",
+   "published": "2026-12-18T00:15:24+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/technology/comments/1yn7mkk/ai_agents_at_anthropic_now_outnumber_employees_8/",
+   "url": "https://www.reddit.com/r/technology/comments/1yn7mkk/ai_agents_at_anthropic_now_outnumber_employees_8/",
+   "name": "r/technology",
+   "badge": "r/technology",
+   "group": "technology",
+   "headline": "Anthropic เผยสัดส่วน AI Agent ในบริษัทแซงหน้าพนักงานมนุษย์ 8 ต่อ 1",
+   "summary": "โพสต์นี้นำเสนอรายงานจากบริษัท Anthropic เกี่ยวกับการทำงานของ AI ภายในองค์กร ประเด็นหลักคือสัดส่วนของ AI Agent เพิ่มขึ้นสูงจนมีจำนวนถึง 43,000 ตัว ขณะที่พนักงานมนุษย์มีเพียง 5,300 คน รายละเอียดสำคัญระบุว่า AI Agent เหล่านี้ทำงานร่วมกันเป็นทีม แบ่งงานย่อย ตรวจสอบกันเอง และทำงานยากๆ สำเร็จลุล่วงได้อย่างรวดเร็ว งานควบคุมระบบโค้ดที่มนุษย์ต้องใช้เวลาหลายปี ทีม AI ร่วมกับมนุษย์จำนวนน้อยสามารถทำเสร็จได้ในเวลาไม่กี่เดือน นอกจากนี้ข้อความภายในบริษัทถึง 99% ยังถูกสร้างขึ้นโดย AI อีกด้วย ความเห็นในกระทู้ตื่นตะลึงกับความเร็วในการนำ AI เข้ามาแทนที่กระบวนการทำงานในองค์กรจริง",
+   "meta": "r/technology · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/my7FyJ7VMgiBO-jZZZvTNLNu4Izh66QgxA8w8OrOYuA.jpeg?auto=webp&s=2bf8ff4f85af4f5c7c80ebf381178d11b435d1e1",
+   "published": "2026-12-18T00:00:40+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/gadgets/comments/1yn7333/kindle_click_review_the_best_pageturner_remote/",
+   "url": "https://www.reddit.com/r/gadgets/comments/1yn7333/kindle_click_review_the_best_pageturner_remote/",
+   "name": "r/gadgets",
+   "badge": "r/gadgets",
+   "group": "gadgets",
+   "headline": "รีวิว Kindle Click รีโมทพลิกหน้าจอสำหรับเครื่องอ่านอีบุ๊ก Kindle",
+   "summary": "บทความนี้เป็นการรีวิวอุปกรณ์เสริม Kindle Click ซึ่งเป็นรีโมทคอนโทรลสำหรับช่วยพลิกหน้าจอของเครื่องอ่านหนังสืออิเล็กทรอนิกส์ Kindle เพื่ออำนวยความสะดวกให้ผู้ใช้งานสามารถอ่านหนังสือได้โดยไม่ต้องเอื้อมมือมาสัมผัสหน้าจอบ่อยครั้ง ข้อมูลจากต้นทางมีจำกัดเนื่องจากเป็นลิงก์บทความรีวิวสินค้าโดยตรง",
+   "meta": "r/gadgets · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/4yl_bWgwzNl9DCdS6Gi6p-0mDVni5sfuPSV9guuKaPA.jpeg?auto=webp&s=d357623e8752cb7404cd74c44e885b3941ffccc8",
+   "published": "2026-12-17T23:38:29+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/LocalLLaMA/comments/1yn720p/mistral_5_nano_benchmarks_are_impressive/",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn720p/mistral_5_nano_benchmarks_are_impressive/",
+   "name": "r/LocalLLaMA",
+   "badge": "r/LocalLLaMA",
+   "group": "localllama",
+   "headline": "ผลทดสอบประสิทธิภาพของโมเดล Mistral 5 Nano",
+   "summary": "โพสต์นี้เป็นการแชร์ภาพผลการทดสอบประสิทธิภาพของโมเดล AI ขนาดเล็กตัวใหม่ ประเด็นหลักคือการแสดงคะแนนเบนช์มาร์กที่น่าประทับใจของ Mistral 5 Nano รายละเอียดจากต้นทางมีจำกัดมากเนื่องจากเป็นลิงก์ภาพหน้าจอผลการทดสอบโดยไม่มีข้อความบรรยายเพิ่มเติมในเนื้อโพสต์ ข้อมูลจึงมีเพียงตัวเลขคะแนนตามภาพที่แสดงออกมาเท่านั้น ความเห็นในกระทู้ให้ความสนใจกับประสิทธิภาพที่ดีเกินคาดของโมเดลขนาดเล็กตระกูล Nano",
+   "meta": "r/LocalLLaMA · ⬆ 2 · 💬 0",
+   "image": "https://cf.preview.redd.it/qmb7xmcud58i1.png?auto=webp&s=1032eff5004eb485840bddbecab25caa0057fe55",
+   "published": "2026-12-17T23:37:15+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/LocalLLaMA/comments/1yn90bq/rustingstrata_runs_deepseekv41flash1214/",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn90bq/rustingstrata_runs_deepseekv41flash1214/",
+   "name": "r/LocalLLaMA",
+   "badge": "r/LocalLLaMA",
+   "group": "localllama",
+   "headline": "เปิดตัว RustingStrata 1.8.6 เอนจินรันโมเดล DeepSeek บนแรมและจีพียู",
+   "summary": "โพสต์นี้บอกเล่าเกี่ยวกับการพัฒนาเอนจินภาษา Rust สำหรับรันโมเดลภาษาขนาดใหญ่ ประเด็นหลักคือผู้สร้างได้ปล่อยเวอร์ชัน 1.8.6 ของ RustingStrata ซึ่งรองรับการรันโมเดล DeepSeek-V4.1-Flash-1214 บน CUDA และ Vulkan รายละเอียดสำคัญคือโมเดลนี้มีขนาดใหญ่มากถึง 249 GB แม้จะใช้ไฟล์แบบบีบอัดแล้ว เอนจินจึงใช้วิธีแบ่งเลเยอร์และผู้เชี่ยวชาญของโมเดลกระจายไปยังการ์ดจอหลายใบพร้อมเก็บตารางหลักไว้ใน RAM ผู้พัฒนาออกมารีวิวข้อจำกัดของเครื่องตัวเองและเปิดให้ดาวน์โหลดไปทดลอง พร้อมขอความร่วมมือจากผู้ใช้งานที่มีสเปกคอมพิวเตอร์สูงช่วยทดสอบและส่งผลลัพธ์กลับมา ความเห็นในกระทู้ให้ความสนใจกับการปรับแต่งเอนจินให้รองรับโมเดลขนาดมหึมาบนฮาร์ดแวร์ทั่วไป",
+   "meta": "r/LocalLLaMA · ⬆ 1 · 💬 1",
+   "image": "https://external-preview.redd.it/v-nGhxloB6hBoGsoECYvl5lxBk2NKEpidFjettThq3g.png?auto=webp&s=1009ee76fb117d129ba008b43c11af0290cd41cd",
+   "published": "2026-12-18T00:56:14+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/LocalLLaMA/comments/1yn8pit/i_ran_96_multiturn_baremodel_agent_tickets/",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn8pit/i_ran_96_multiturn_baremodel_agent_tickets/",
+   "name": "r/LocalLLaMA",
+   "badge": "r/LocalLLaMA",
+   "group": "localllama",
+   "headline": "ผลทดสอบ AI Agent ชี้ว่าการเพิ่มระดับการใช้เหตุผลทำให้ส่งงานแย่ลง",
+   "summary": "โพสต์นี้แชร์ผลการทดสอบ AI Agent แบบหลายรอบการสนทนาจำนวน 96 งาน ประเด็นหลักคือการทดลองปรับระดับการใช้เหตุผลให้สูงขึ้นกลับส่งผลให้การส่งมอบงานตรงเวลามดด้อยลง รายละเอียดสำคัญคือผู้ทดสอบได้จำกัดสภาพแวดล้อมจำลองการทำงานจริงพร้อมกำหนดเดดไลน์ พบว่าการตั้งค่าความพยายามในการใช้เหตุผลสูงขึ้นช่วยให้ผ่านการทดสอบรอบสุดท้ายเพิ่มขึ้นเพียงเล็กน้อย แต่ทำให้อัตราการส่งงานทันเวลาลดลงและมีโอกาสส่งไฟล์ผิดพลาดเพิ่มขึ้น อีกทั้งยังใช้เวลาประมวลผลและ Token มากขึ้นอย่างเห็นได้ชัด ความเห็นในกระทู้ถกเถียงกันเรื่องความคุ้มค่าของการเร่งระบบคิดของ AI ที่อาจไม่ได้ผลดีเสมอไปในการทำงานจริง",
+   "meta": "r/LocalLLaMA · ⬆ 1 · 💬 1",
+   "image": "https://preview.redd.it/34ywfv0wp58i1.png?width=140&height=78&auto=webp&s=3d42f04fd23863390d61871272c1e911dbe0e1b8",
+   "published": "2026-12-18T00:44:05+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/LocalLLaMA/comments/1yn8icv/tested_96_multiturn_baremodel_agent_tickets/",
+   "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yn8icv/tested_96_multiturn_baremodel_agent_tickets/",
+   "name": "r/LocalLLaMA",
+   "badge": "r/LocalLLaMA",
+   "group": "localllama",
+   "headline": "ผลทดสอบ AI Agent เผยเหตุผลระดับสูงทำให้ส่งงานช้าและผิดพลาดเพิ่ม",
+   "summary": "โพสต์นี้สรุปผลการทดสอบประสิทธิภาพของ AI Agent สองรุ่นคือ Sol และ Astra ภายใต้สภาพแวดล้อมการทำงานจริง ประเด็นหลักคือการเพิ่มระดับการใช้เหตุผลของ AI ช่วยให้ผ่านการตรวจโค้ดรอบสุดท้ายดีขึ้นเล็กน้อย แต่กลับทำให้ส่งงานไม่ทันตามกำหนดและเพิ่มความเสี่ยงในการส่งไฟล์ผิดพลาด รายละเอียดสำคัญระบุว่าการเปลี่ยนไปใช้โมเดลพื้นฐานที่ดีกว่าได้ผลลัพธ์ที่ดีกว่าการพยายามเร่งระดับการคิดของโมเดลเดิม นอกจากนี้การทดสอบยังพบว่าการแบ่งงานย่อยระหว่างหน้าต่างแชททำให้เกิดต้นทุนในการประสานงานเพิ่มขึ้นอย่างชัดเจน ความเห็นในกระทู้มองว่าการพัฒนา AI Agent ควรเน้นความเสถียรและความแม่นยำในการส่งมอบงานมากกว่าการเพิ่มพลังการคิดที่ซับซ้อนเกินจำเป็น",
+   "meta": "r/LocalLLaMA · ⬆ 1 · 💬 1",
+   "image": "https://preview.redd.it/ekdjfvpgm58i1.png?width=140&height=78&auto=webp&s=ec59aef929e3c714808a334f9cea9a71a200e8db",
+   "published": "2026-12-18T00:36:07+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/Android/comments/1yn8zi5/lawnchair_launcher_heads_up_some_of_you_may_have/",
+   "url": "https://www.reddit.com/r/Android/comments/1yn8zi5/lawnchair_launcher_heads_up_some_of_you_may_have/",
+   "name": "r/Android",
+   "badge": "r/Android",
+   "group": "android",
+   "headline": "Lawnchair ยืนยัน Google Feed ใช้งานไม่ได้ เกิดจากความตั้งใจของ Google",
+   "summary": "ทีมพัฒนา Launcher ชื่อดัง Lawnchair ออกมาแจ้งเตือนผู้ใช้งานว่าฟีเจอร์ Google Feed หยุดทำงานลงอย่างกะทันหัน ซึ่งทางทีมงานได้ตรวจสอบและยืนยันแล้วว่าเป็นความเคลื่อนไหวที่ตั้งใจทำขึ้นโดยฝั่ง Google เอง ข้อมูลจากต้นทางมีข้อจำกัดเนื่องจากลิงก์อ้างอิงชี้ไปยังแพลตฟอร์มโซเชียลมีเดียที่ต้องเปิดใช้งาน JavaScript ทำให้ไม่สามารถดึงรายละเอียดเชิงลึกเพิ่มเติมจากประกาศฉบับเต็มได้ทันที",
+   "meta": "r/Android · ⬆ 1 · 💬 1",
+   "image": "",
+   "published": "2026-12-18T00:55:31+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/Android/comments/1yn8rni/the_redmagic_12_pro_supports_osaifukeitai_felica/",
+   "url": "https://www.reddit.com/r/Android/comments/1yn8rni/the_redmagic_12_pro_supports_osaifukeitai_felica/",
+   "name": "r/Android",
+   "badge": "r/Android",
+   "group": "android",
+   "headline": "สมาร์ทโฟน REDMAGIC 12 Pro รองรับระบบ Osaifu-Keitai FeliCa",
+   "summary": "มีการประกาศยืนยันว่าสมาร์ทโฟนรุ่น REDMAGIC 12 Pro รองรับการใช้งาน Osaifu-Keitai หรือเทคโนโลยี FeliCa ซึ่งเป็นระบบกระเป๋าเงินดิจิทัลและ NFC ที่นิยมใช้งานอย่างแพร่หลายในประเทศญี่ปุ่น ข้อมูลจากต้นทางมีจำกัดมากและเป็นเพียงการประกาศสั้น ๆ ผ่านทางโซเชียลมีเดีย จึงไม่มีรายละเอียดทางเทคนิคอื่น ๆ เพิ่มเติมในโพสต์นี้",
+   "meta": "r/Android · ⬆ 1 · 💬 1",
+   "image": "",
+   "published": "2026-12-18T00:46:31+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/Android/comments/1yn81en/exclusive_heres_the_galaxy_xcover8_pro_scan/",
+   "url": "https://www.reddit.com/r/Android/comments/1yn81en/exclusive_heres_the_galaxy_xcover8_pro_scan/",
+   "name": "r/Android",
+   "badge": "r/Android",
+   "group": "android",
+   "headline": "เผยภาพแรก Samsung Galaxy XCover8 Pro Scan สมาร์ทโฟนสายลุยพร้อมเครื่องสแกน",
+   "summary": "หลุดภาพและรายละเอียดของสมาร์ทโฟนรุ่นใหม่ Samsung Galaxy XCover 8 Pro Scan ที่ออกแบบมาเพื่อการใช้งานภาคสนามในคลังสินค้าและงานโลจิสติกส์โดยเฉพาะ ตัวเครื่องมีความทนทานสูงตามแบบฉบับตระกูล XCover มาพร้อมฟีเจอร์เครื่องสแกนบาร์โค้ดและระบบอ่าน RFID ในตัว ช่วยลดความจำเป็นในการพกพาอุปกรณ์แยกชิ้นและเพิ่มความสะดวกให้พนักงานหน้างาน นอกจากนี้ยังมีแบตเตอรี่ความจุ 5000mAh ที่สามารถถอดเปลี่ยนได้ทันทีโดยไม่ต้องปิดเครื่อง ข้อมูลจากต้นทางระบุว่าอุปกรณ์นี้มุ่งเจาะกลุ่มธุรกิจค้าปลีกและการขนส่งโดยเฉพาะ",
+   "meta": "r/Android · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/yX_DcAurjHaF9LZUt5BeWjRdJmeuPAon90DbdIZo9zs.jpeg?auto=webp&s=6ca3219f93ee484deacdc7092197f56705185845",
+   "published": "2026-12-18T00:17:01+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/Android/comments/1yn7v0e/exclusive_heres_the_moto_g_power_2027/",
+   "url": "https://www.reddit.com/r/Android/comments/1yn7v0e/exclusive_heres_the_moto_g_power_2027/",
+   "name": "r/Android",
+   "badge": "r/Android",
+   "group": "android",
+   "headline": "หลุดข้อมูลสมาร์ทโฟน Moto G Power 2027 ชูจุดเด่นแบตและจอ 120Hz",
+   "summary": "โพสต์นี้นำเสนอข้อมูลหลุดของสมาร์ทโฟนรุ่นใหม่ Moto G Power 2027 จาก Motorola ประเด็นหลักคือการเตรียมตัวลงแข่งขันในตลาดมือถือระดับกลางกับคู่แข่งอย่าง Samsung Galaxy A ซีรีส์ รายละเอียดสำคัญระบุว่าตัวเครื่องมาพร้อมฝาหลังผิวสัมผัสคล้ายผ้าสีน้ำเงินเข้ม กรอบกล้องสี่เหลี่ยมพร้อมกล้องหลักความละเอียด 50MP ใช้ชิปประมวลผล MediaTek Dimensity 7300e หน้าจออัตรารีเฟรช 120Hz และคาดว่าจะเน้นจุดขายเรื่องแบตเตอรี่ความจุสูงและการกันน้ำตามเอกลักษณ์ของรุ่น ความเห็นในกระทู้มองว่าเป็ฯมือถือราคาประหยัดที่น่าสนใจสำหรับการใช้งานทั่วไป",
+   "meta": "r/Android · ⬆ 1 · 💬 0",
+   "image": "https://external-preview.redd.it/R62KNy3DhzWELgGC2DaS8MjT5kgl_8AZe_JuFdnS9YI.jpeg?auto=webp&s=204ea54277dc0d9602296ac8c28a9c289fb27ff2",
+   "published": "2026-12-18T00:09:55+07:00",
+   "translated": true
+  }
+ ]
+}

@@ -1,0 +1,66 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>ข่าวงานออกแบบผลิตภัณฑ์ภาษาไทย</title>
+    <link>https://www.yankodesign.com/</link>
+    <description>สรุปข่าวงานออกแบบผลิตภัณฑ์และแกดเจ็ตจาก Yanko Design, Designboom และ Dezeen เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 26 Dec 2026 13:09:27 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/designnews.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Yanko Design] คอมพิวเตอร์พกพา M5Stack Cardputer รัน Linux พร้อมคีย์บอร์ดจิ๋ว</title>
+      <link>https://www.yankodesign.com/2026/12/25/m5stacks-latest-cardputer-packs-linux-a-camera-and-46-tiny-keys/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=m5stacks-latest-cardputer-packs-linux-a-camera-and-46-tiny-keys</link>
+      <guid isPermaLink="false">https://www.yankodesign.com/2026/12/25/m5stacks-latest-cardputer-packs-linux-a-camera-and-46-tiny-keys/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=m5stacks-latest-cardputer-packs-linux-a-camera-and-46-tiny-keys</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:26 +0700</pubDate>
+      <description>&lt;p&gt;ผลงานคอมพิวเตอร์พกพาขนาดเล็กชื่อ Cardputer x Arduino UNO Q จากแบรนด์ M5Stack มาพร้อมแป้นพิมพ์ 46 ปุ่ม หน้าจอสีขนาด 1.9 นิ้ว กล้องความละเอียด 8 เมกะพิกเซล และไมโครโฟนภายในตัว จุดเด่นคือการใช้ชิปประมวลผล Qualcomm รันระบบ Linux ควบคู่กับไมโครคอนโทรลเลอร์สำหรับจัดการงานฮาร์ดแวร์ รองรับการเชื่อมต่อเซ็นเซอร์ภายนอกผ่านพอร์ต Qwiic และ Grove สินค้าชิ้นนี้เป็นผลิตภัณฑ์จริงที่มีแผนจะเปิดให้พรีออเดอร์ในช่วงต้นปี 2027 และเริ่มจัดส่งในไตรมาสที่สอง ส่วนเรื่องราคาและกำหนดการวางจำหน่ายในสหรัฐอเมริกายังไม่มีการประกาศออกมาจากทางแบรนด์&lt;/p&gt;&lt;p&gt;ที่มา: Yanko Design&lt;/p&gt;</description>
+      <enclosure url="https://www.yankodesign.com/images/design_news/2026/12/draft-cardputer/cardputer_uno_q_1.jpeg" type="image/png" length="0" />
+      <media:content url="https://www.yankodesign.com/images/design_news/2026/12/draft-cardputer/cardputer_uno_q_1.jpeg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Designboom Design] รวม 10 ผลงานเก้าอี้ดีไซน์เด่นประจำปี 2026 จากทั่วโลก</title>
+      <link>https://www.designboom.com/design/top-10-chairs-2026/</link>
+      <guid isPermaLink="false">https://www.designboom.com/design/top-10-chairs-2026/</guid>
+      <pubDate>Sat, 26 Dec 2026 04:35:12 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้นำเสนอ 10 ผลงานเก้าอี้และที่นั่งดีไซน์โดดเด่นประจำปี 2026 จากหลากหลายนักออกแบบและสตูดิโอทั่วโลก ไฮไลต์สำคัญประกอบด้วยเก้าอี้ไมซีเลียมจากสตูดิโอ Aléa Work ที่เพาะเติบโตใต้ดินโดยตรง เก้าอี้ OFF จาก Cara Campos ที่นำโครงจักรยานเก่ามาเชื่อมกับหนังอานม้า และเก้าอี้ Bend Chair จาก Oberdoerfer &amp;amp; Krebs ที่พิมพ์แบบ 3D และนำมาดัดขึ้นรูปด้วยมือ ผลงานทั้งหมดนี้เน้นแนวคิดการรีไซเคิล การใช้วัสดุทางธรรมชาติ และการทดลองขึ้นรูปใหม่ โดยเป็นงานดีไซน์จริงที่มีการจัดแสดงตามนิทรรศการและการใช้งานจริงในระดับสากล แต่ไม่มีการระบุราคาจำหน่ายไว้อย่างเป็นทางการเนื่องจากส่วนใหญ่เป็นงานศิลปะและงานคราฟต์เฉพาะกลุ่ม&lt;/p&gt;&lt;p&gt;ที่มา: Designboom Design&lt;/p&gt;</description>
+      <enclosure url="https://www.designboom.com/wp-content/uploads/2026/12/charlotte-kingsnorth-hybrid-furniture-craft-designboom-700-3-500x400-22b08q85r508.jpg" type="image/png" length="0" />
+      <media:content url="https://www.designboom.com/wp-content/uploads/2026/12/charlotte-kingsnorth-hybrid-furniture-craft-designboom-700-3-500x400-22b08q85r508.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Yanko Design] สมาร์ทโฟนราคาย่อมเยา Nothing Phone 4c ดีไซน์ใหม่ไร้ไฟ Glyph</title>
+      <link>https://www.yankodesign.com/2026/12/25/the-nothing-phone-4c-looks-like-another-budget-phone-in-a-very-crowded-family/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-nothing-phone-4c-looks-like-another-budget-phone-in-a-very-crowded-family</link>
+      <guid isPermaLink="false">https://www.yankodesign.com/2026/12/25/the-nothing-phone-4c-looks-like-another-budget-phone-in-a-very-crowded-family/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=the-nothing-phone-4c-looks-like-another-budget-phone-in-a-very-crowded-family</guid>
+      <pubDate>Sat, 26 Dec 2026 03:15:29 +0700</pubDate>
+      <description>&lt;p&gt;สมาร์ทโฟนรุ่นประหยัดใหม่ล่าสุดชื่อ Phone (4c) จากแบรนด์ Nothing มีกำหนดการเปิดตัวในประเทศอินเดียวันที่ 28 ธันวาคมนี้ จุดเด่นด้านการออกแบบคือฝาหลังที่มีพื้นผิวสัมผัสคล้ายลูกกอล์ฟชวนให้นึกถึงหูฟัง Ear (1) และโมดูลกล้องหลังทรงรีจัดวางแนวทแยง แต่จากภาพหลุดเผยว่าอาจไม่มีไฟเรืองแสง Glyph และฝาหลังใสที่เป็นเอกลักษณ์ของแบรนด์แล้ว ตัวเครื่องคาดว่าจะมาพร้อมหน้าจอ LCD ชิปประมวลผล MediaTek Dimensity ซีรีส์ 6000 กล้องหลัก 50 เมกะพิกเซล และแบตเตอรี่ความจุอย่างน้อย 5,000mAh สินค้าชิ้นนี้เป็นสมาร์ทโฟนจริงที่มีแผนวางจำหน่ายในราคาประหยัด แต่ทางแบรนด์ยังไม่ได้ประกาศราคาอย่างเป็นทางการและยังไม่มีข้อมูลการวางจำหน่ายในสหรัฐอเมริกา&lt;/p&gt;&lt;p&gt;ที่มา: Yanko Design&lt;/p&gt;</description>
+      <enclosure url="https://www.yankodesign.com/images/design_news/2026/12/666481/nothing_phone_4c_1.jpeg" type="image/png" length="0" />
+      <media:content url="https://www.yankodesign.com/images/design_news/2026/12/666481/nothing_phone_4c_1.jpeg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Yanko Design] 5 แกดเจ็ตทำงานนอกสถานที่ ช่วยจำลองโต๊ะทำงานให้คุณ</title>
+      <link>https://www.yankodesign.com/2026/12/25/5-best-gadgets-for-working-from-anywhere-in-2027/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=5-best-gadgets-for-working-from-anywhere-in-2027</link>
+      <guid isPermaLink="false">https://www.yankodesign.com/2026/12/25/5-best-gadgets-for-working-from-anywhere-in-2027/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=5-best-gadgets-for-working-from-anywhere-in-2027</guid>
+      <pubDate>Fri, 25 Dec 2026 19:40:48 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้แนะนำ 5 แกดเจ็ตสำหรับทำงานนอกสถานที่ในปี 2027 ที่ช่วยแก้ปัญหาการพกพาอุปกรณ์เสริมต่างๆ ประกอบด้วย Dockcase Smart 7-in-1 USB-C Hub ฮับหน้าจอสัมผัสที่มีช่องใส่ SSD ภายใน, OrigamiSwift Folding Mouse เมาส์บลูทูธพับแบนได้ออกแบบโดย Horace Lam ราคา 85 ดอลลาร์สหรัฐ, UZE BOLD 2 Power Bank แบตสำรองพลังงานสูงที่มีพอร์ตชาร์จหลากหลาย, Rolling World Clock นาฬิกาบอกเวลาโลกแบบทรงเหลี่ยม 12 ด้านออกแบบโดย Masafumi Ishikawa ราคา 60 ดอลลาร์สหรัฐ และ Skullcandy Method 360 ANC เอียร์บัดตัดเสียงรบกวนที่ปรับแต่งเสียงร่วมกับ Bose สินค้าเหล่านี้เป็นอุปกรณ์จริงที่วางจำหน่ายแล้ว โดยบางชิ้นมีลิงก์สำหรับสั่งซื้อพร้อมโปรโมชั่น&lt;/p&gt;&lt;p&gt;ที่มา: Yanko Design&lt;/p&gt;</description>
+      <enclosure url="https://www.yankodesign.com/images/design_news/2025/03/draft-dockcase/dockcase_usbc_hub_1.jpg" type="image/png" length="0" />
+      <media:content url="https://www.yankodesign.com/images/design_news/2025/03/draft-dockcase/dockcase_usbc_hub_1.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Yanko Design] คอนเซปต์ iPhone 20 Pro ดีไซน์กว้างและโลโก้เรืองแสง</title>
+      <link>https://www.yankodesign.com/2026/12/24/this-wide-iphone-20-pro-concept-imagines-a-macbook-style-glowing-logo/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=this-wide-iphone-20-pro-concept-imagines-a-macbook-style-glowing-logo</link>
+      <guid isPermaLink="false">https://www.yankodesign.com/2026/12/24/this-wide-iphone-20-pro-concept-imagines-a-macbook-style-glowing-logo/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=this-wide-iphone-20-pro-concept-imagines-a-macbook-style-glowing-logo</guid>
+      <pubDate>Fri, 25 Dec 2026 06:30:59 +0700</pubDate>
+      <description>&lt;p&gt;ผลงานออกแบบคอนเซปต์ iPhone 20 Pro นี้เป็นผลงานของดีไซเนอร์ AndroidLeo ตัวเครื่องมาพร้อมสัดส่วนที่สั้นและกว้างขึ้นคล้ายกับดีไซน์ของ MacBook พร้อมทั้งใส่โลโก้ Apple เรืองแสงและเส้นไฟส่องสว่างรอบกรอบเครื่องคล้ายกับสมาร์ทโฟน Nothing Phone จุดเด่นคือการผสมผสานความรู้สึกย้อนยุคของ Apple เข้ากับรูปทรงที่แปลกตา สินค้าชิ้นนี้เป็นเพียงแนวคิดการออกแบบเชิงจินตนาการเท่านั้น ไม่ใช่ผลิตภัณฑ์จริงที่วางจำหน่ายและไม่มีการระบุราคา&lt;/p&gt;&lt;p&gt;ที่มา: Yanko Design&lt;/p&gt;</description>
+      <enclosure url="https://www.yankodesign.com/images/design_news/2026/12/this-wide-iphone-20-pro-concept-imagines-a-macbook-style-glowing-logo/wide-iphone-20-pro-concept-01.jpg" type="image/png" length="0" />
+      <media:content url="https://www.yankodesign.com/images/design_news/2026/12/this-wide-iphone-20-pro-concept-imagines-a-macbook-style-glowing-logo/wide-iphone-20-pro-concept-01.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Yanko Design] Violet Phone สมาร์ทโฟนที่ให้คุณสร้างแอปด้วย AI</title>
+      <link>https://www.yankodesign.com/2026/12/24/this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates</link>
+      <guid isPermaLink="false">https://www.yankodesign.com/2026/12/24/this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates</guid>
+      <pubDate>Fri, 25 Dec 2026 03:15:52 +0700</pubDate>
+      <description>&lt;p&gt;สมาร์ทโฟน Violet Phone พัฒนาโดย Immortal Phones โดยใช้ฮาร์ดแวร์พื้นฐานจาก Motorola Moto G Play และรันด้วยระบบปฏิบัติการ VioletOS แบบโอเพนซอร์ส จุดเด่นคือการใช้ AI ช่วยเขียนโค้ดเพื่อสร้างแอปพลิเคชันตามความต้องการของผู้ใช้งานโดยตรง สินค้าชิ้นนี้มีราคา 99 ดอลลาร์สหรัฐฯ แต่มีข้อจำกัดคือต้องใช้งานร่วมกับคอมพิวเตอร์ Mac ที่มีชิป Apple Silicon และยังไม่รองรับการโทรศัพท์หรือส่ง SMS แบบปกติในตอนนี้&lt;/p&gt;&lt;p&gt;ที่มา: Yanko Design&lt;/p&gt;</description>
+      <enclosure url="https://www.yankodesign.com/images/design_news/2026/12/this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates/violet-phone-vibe-coded-os-01.jpg" type="image/png" length="0" />
+      <media:content url="https://www.yankodesign.com/images/design_news/2026/12/this-phone-lets-you-create-your-own-apps-with-ai-instead-of-waiting-for-updates/violet-phone-vibe-coded-os-01.jpg" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

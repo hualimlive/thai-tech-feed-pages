@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "source": "reddit3d",
+ "title": "Reddit 3D Print และงานปั้นภาษาไทย",
+ "description": "สรุปโพสต์ยอดนิยมจาก r/functionalprint, r/PrintedMinis, r/ZBrush และ r/NomadSculpting เป็นภาษาไทย",
+ "updated": "2026-12-19T22:59:18+07:00",
+ "groups": [
+  {
+   "id": "functionalprint",
+   "label": "r/functionalprint"
+  },
+  {
+   "id": "printedminis",
+   "label": "r/PrintedMinis"
+  },
+  {
+   "id": "zbrush",
+   "label": "r/ZBrush"
+  },
+  {
+   "id": "nomadsculpting",
+   "label": "r/NomadSculpting"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.reddit.com/r/PrintedMinis/comments/1yn95sq/looking_for_something_interesting_to_paint/",
+   "url": "https://www.reddit.com/r/PrintedMinis/comments/1yn95sq/looking_for_something_interesting_to_paint/",
+   "name": "r/PrintedMinis",
+   "badge": "r/PrintedMinis",
+   "group": "printedminis",
+   "headline": "ตามหามินิโมเดลแนวแฟนตาซีสุดแปลกตาสำหรับใช้วาดสี",
+   "summary": "โพสต์นี้เป็นคำถามจากผู้ใช้งานที่กำลังมองหามินิโมเดลแนวแฟนตาซีที่มีความแปลกตาเพื่อนำมาฝึกระบายสี เจ้าของโพสต์ระบุว่าไม่ต้องการโมเดลที่เป็นกองทัพแต่เน้นชิ้นงานเดี่ยว ๆ ที่น่าสนใจ มีการแนบตัวอย่างภาพโมเดลที่ต้องการมาด้วยเพื่อให้คนอื่นช่วยแนะนำแหล่งดาวน์โหลดหรือซื้อไฟล์ ข้อมูลจากต้นทางมีจำกัดและเน้นการขอคำแนะนำจากคอมมูนิตี้",
+   "meta": "r/PrintedMinis · ⬆ 1 · 💬 0",
+   "image": "",
+   "published": "2026-12-18T01:02:02+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.reddit.com/r/PrintedMinis/comments/1yn68n1/another_one_painting_minifigs_is_pretty_fun/",
+   "url": "https://www.reddit.com/r/PrintedMinis/comments/1yn68n1/another_one_painting_minifigs_is_pretty_fun/",
+   "name": "r/PrintedMinis",
+   "badge": "r/PrintedMinis",
+   "group": "printedminis",
+   "headline": "อวดผลงานระบายสีมินิฟิกเกอร์และการเตรียมโปรเจกต์เรืออับปาง",
+   "summary": "โพสต์นี้เป็นการโชว์ผลงานการระบายสีมินิฟิกเกอร์ที่ผู้พิมพ์สนุกสนานกับการทำเป็นอย่างมาก เจ้าของโพสต์ระบุว่าเหลือชิ้นสุดท้ายก่อนที่จะเริ่มโปรเจกต์พิมพ์และระบายสีซากเรือสำเภาโบราณที่กำลังจะมาถึง ข้อมูลจากต้นทางมีจำกัดเน้นการแชร์ความคืบหน้าของงานอดิเรก คนในกลุ่มชื่นชอบผลงานการลงสีและติดตามผลงานชิ้นต่อไป",
+   "meta": "r/PrintedMinis · ⬆ 1 · 💬 0",
+   "image": "https://preview.redd.it/apgu7up3858i1.jpeg?auto=webp&s=898a071cf7beee82b57d43144be225c8a37b18a0",
+   "published": "2026-12-17T23:04:15+07:00",
+   "translated": true
+  }
+ ]
+}

@@ -1,0 +1,323 @@
+{
+ "version": 1,
+ "source": "print3d",
+ "title": "ข่าววงการ 3D Printing และการปั้นโมเดล 3 มิติ ภาษาไทย",
+ "description": "สรุปข่าวเครื่องพิมพ์ 3 มิติ วัสดุ เทคนิค และโปรแกรมปั้น/สร้างโมเดล (Blender, ZBrush ฯลฯ) จากสำนักข่าวต่างประเทศ เป็นภาษาไทย",
+ "updated": "2026-12-26T13:08:07+07:00",
+ "groups": [
+  {
+   "id": "3dpi",
+   "label": "3D Printing Industry"
+  },
+  {
+   "id": "3dprintcom",
+   "label": "3DPrint.com"
+  },
+  {
+   "id": "tomshw",
+   "label": "Tom's Hardware"
+  },
+  {
+   "id": "voxelmatters",
+   "label": "VoxelMatters"
+  },
+  {
+   "id": "3dnatives",
+   "label": "3Dnatives"
+  },
+  {
+   "id": "prusa",
+   "label": "Prusa Blog"
+  },
+  {
+   "id": "hackaday",
+   "label": "Hackaday"
+  },
+  {
+   "id": "bambulab",
+   "label": "Bambu Lab Blog"
+  },
+  {
+   "id": "elegoo",
+   "label": "Elegoo"
+  },
+  {
+   "id": "blendernation",
+   "label": "BlenderNation"
+  },
+  {
+   "id": "blender",
+   "label": "Blender.org"
+  },
+  {
+   "id": "80lv",
+   "label": "80 Level"
+  },
+  {
+   "id": "creativebloq",
+   "label": "Creative Bloq"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://3dprint.com/337754/2027-outlook-predictions-desktop-material-extrusion/",
+   "url": "https://3dprint.com/337754/2027-outlook-predictions-desktop-material-extrusion/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "แนวโน้มตลาด Desktop 3D Printing สู่การผลิตจริงในปี 2027",
+   "summary": "บทความวิเคราะห์ทิศทางและแนวโน้มของเครื่องพิมพ์ 3 มิติประเภท desktop material extrusion หรือ FDM ที่เติบโตอย่างรวดเร็ว โดยคาดว่าแบรนด์อย่าง Bambu Lab จะมีรายได้เติบโตสูงและผลักดันตลาดเข้าสู่ภาคธุรกิจและการผลิตจริง ข้อมูลจากผู้เชี่ยวชาญในอุตสาหกรรมชี้ว่าเครื่องพิมพ์ระดับ desktop เริ่มถูกนำมาใช้พิมพ์ชิ้นส่วนใช้งานจริง อุปกรณ์การแพทย์ ยันชิ้นงานอุตสาหกรรมด้วย filament ประสิทธิภาพสูง เช่น PA-CF และ ASA นอกจากนี้ ฟาร์มเครื่องพิมพ์หรือ print farm ขนาดใหญ่กำลังเปลี่ยนผ่านสู่ระบบอัตโนมัติและการผลิตซีรีส์เล็กด้วยต้นทุนที่คุ้มค่า สำหรับคนที่พิมพ์ 3 มิติที่บ้าน ข่าวนี้แสดงให้เห็นว่าเทคโนโลยีเครื่องพิมพ์ตั้งโต๊ะและวัสดุมีความน่าเชื่อถือสูงขึ้นมาก เหมาะสำหรับการสร้างชิ้นงานใช้งานจริงได้ด้วยตนเอง",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/advanced3d-768x1024.webp",
+   "published": "2026-12-25T20:00:23+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2026/12/25/how-ray-tracing-works-in-blender-50-years-of-rendering-explained/",
+   "url": "https://www.blendernation.com/2026/12/25/how-ray-tracing-works-in-blender-50-years-of-rendering-explained/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "สรุปหลักการทำงานของ Ray Tracing ในโปรแกรม Blender",
+   "summary": "บทความสรุปภาพรวมและประวัติศาสตร์ของเทคโนโลยีการเรนเดอร์ในกราฟิก 3 มิติโดย Richard Yot เนื้อหาอธิบายการทำงานตั้งแต่ระบบ raster engine ดั้งเดิม ไปจนถึงเทคโนโลยี ray tracing และ full spectral renderer สมัยใหม่ เหมาะสำหรับผู้ใช้งาน Blender หรือผู้ที่สนใจเรียนรู้ทฤษฎีเบื้องหลังการสร้างภาพกราฟิก 3 มิติ ช่วยให้เข้าใจการทำงานของแสงและการประมวลผลภาพในโปรแกรมได้ดียิ่งขึ้น ผู้ที่สนใจสามารถติดตามรับชมวิดีโอต้นทางเพื่อศึกษาเพิ่มเติมได้ฟรีตามลิงก์แนะนำในข่าว",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/rendering-primer-800x450.jpg.webp",
+   "published": "2026-12-25T15:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/",
+   "url": "https://hackaday.com/2026/12/24/3d-printer-music-just-in-time-for-the-holidays/",
+   "name": "Hackaday",
+   "badge": "Hackaday",
+   "group": "hackaday",
+   "headline": "เล่นเพลงเทศกาลด้วยเครื่องพิมพ์ 3 มิติ Bambu P2S",
+   "summary": "นักประดิษฐ์จากช่อง Mostly Automated ได้แต่งเพลงสำหรับเทศกาลและทำสคริปต์ให้เครื่องพิมพ์ 3 มิติรุ่น Bambu P2S เล่นเพลง Carol of the Bells ได้ วิธีการคือควบคุมการเคลื่อนที่ของหัวพิมพ์ให้เกิดเป็นโน้ตเพลงและความเร็วเพื่อกำหนดระดับเสียง โดยผ่านการปรับแต่งเสียงให้ฟังดูไพเราะขึ้นสำหรับหูมนุษย์ วิธีนี้ใช้เพียงไฟล์ G-code ทั่วไปจึงไม่ต้องแก้ไข firmware ของเครื่องและไม่น่าจะส่งผลเสียต่อประกันเครื่อง สำหรับคนที่มีเครื่องพิมพ์ 3 มิติอยู่ที่บ้าน นี่เป็นวิธีสนุก ๆ ในการสร้างสีสันช่วงวันหยุดโดยไม่ต้องใช้ฮาร์ดแวร์เสริมเพิ่มเติมนอกจากตัวเครื่องที่มีอยู่แล้ว",
+   "meta": "",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Screenshot-2026-12-23-163007.jpg",
+   "published": "2026-12-25T02:30:28+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/heygears-shows-the-g1x-for-full-colour-desktop-printing-and-the-a3d-for-dental-labs-at-formnext-290753/",
+   "url": "https://3dprintingindustry.com/news/heygears-shows-the-g1x-for-full-colour-desktop-printing-and-the-a3d-for-dental-labs-at-formnext-290753/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "HeyGears เปิดตัวเครื่องพิมพ์ 3 มิติ G1X พิมพ์สีเต็มรูปแบบบนเดสก์ท็อป",
+   "summary": "บริษัท HeyGears เปิดตัว G1X เครื่องพิมพ์ 3 มิติระบบ Digital Material Jetting สำหรับเดสก์ท็อปที่รองรับการพิมพ์สีเต็มรูปแบบ มุ่งเป้าช่วยสตูดิโอขนาดเล็กให้เข้าถึงเทคโนโลยีพิมพ์สีได้โดยไม่ต้องใช้หัวพิมพ์อุตสาหกรรมราคาแพง ตัวเครื่องใช้หัวพิมพ์ Epson i3200 และตัดลูกกลิ้งปรับระดับชั้นพิมพ์ออกไป ใช้ซอฟต์แวร์ควบคุมปริมาณหมึกแทนเพื่อให้ได้ชั้นพิมพ์ที่เรียบสม่ำเสมอ รองรับการใช้งานพิมพ์โมเดลฟิกเกอร์และการละลายซัพพอร์ตในน้ำ ช่วยลดเวลาการลงสีด้วยมือ ช่วยให้ผู้สร้างงานสามารถผลิตชิ้นงานสีสันคมชัดได้สะดวกยิ่งขึ้น",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/IMG_1232-opq5211612736-360x240.jpg",
+   "published": "2026-12-25T00:28:22+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+   "url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+   "name": "Tom's Hardware",
+   "badge": "Tom's Hardware",
+   "group": "tomshw",
+   "headline": "เพนตากอนสั่งห้ามกองทัพสหรัฐฯ ซื้อเครื่องพิมพ์ 3 มิติจากจีนและประเทศเสี่ยง",
+   "summary": "รัฐบาลสหรัฐฯ บังคับใช้กฎหมายห้ามหน่วยงานทางทหารจัดซื้อเครื่องพิมพ์ 3 มิติจากประเทศจีน รัสเซีย อิหร่าน และเกาหลีเหนือ รวมถึงแบรนด์ยอดนิยมอย่าง Bambu Lab, Creality และ Elegoo ข้อห้ามนี้มาจากความกังวลด้านความมั่นคงแห่งชาติเกี่ยวกับความเสี่ยงด้านเครือข่ายและกฎหมายข่าวกรองของจีน กฎหมายดังกล่าวมีผลบังคับใช้หลังจากครบกำหนดหนึ่งปีตามกฎหมาย National Defense Authorization Act โดยไม่มีวันหมดอายุ ทำให้กองทัพสหรัฐฯ ไม่สามารถซื้อเครื่องพิมพ์เหล่านี้ได้ในอนาคตอันใกล้ ยกเว้นกรณีพิเศษด้านงานข่าวกรองและการทหาร",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/SD4QE3FpnQwctLP45wf3y5-1920-80.jpg",
+   "published": "2026-12-24T22:20:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339357/xtpl-sells-odra-system-in-germany-as-am-electronics-looks-poised-for-growth/",
+   "url": "https://3dprint.com/339357/xtpl-sells-odra-system-in-germany-as-am-electronics-looks-poised-for-growth/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "XTPL ขายระบบพิมพ์ ODRA สำหรับงานอิเล็กทรอนิกส์ความแม่นยำสูงในเยอรมนี",
+   "summary": "บริษัท XTPL ขายระบบพิมพ์ ODRA ให้แก่บริษัท POG Präzisionsoptik Gera ในเยอรมนี สำหรับใช้ในงาน High-Mix, Low-Volume และงานด้านอุตสาหกรรมป้องกันประเทศ ระบบ ODRA ใช้เทคโนโลยี Ultra-Precise Dispensing สำหรับพิมพ์ส่วนประกอบการใช้งานลงบนอุปกรณ์อุปกรณ์ออปติกโดยตรง การขายครั้งนี้ช่วยตอกย้ำชื่อเสียงของ XTPL ในระบบนิเวศเซมิคอนดักเตอร์ของยุโรป ท่ามกลางกระแสความต้องการโซลูชันอิเล็กทรอนิกส์พิมพ์ 3 มิติที่ช่วยแก้ปัญหาผลผลิตในการผลิตชิป",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/foto_SEM_wymiary_tpl-03.webp",
+   "published": "2026-12-24T21:00:58+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/",
+   "url": "https://3dprintingindustry.com/news/jacobs-institute-receives-fda-clearance-for-3d-printed-anatomical-models-290683/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "สถาบัน Jacobs ได้รับการอนุมัติจาก FDA สำหรับโมเดลกายวิภาคพิมพ์ 3 มิติ",
+   "summary": "สถาบัน Jacobs ในนิวยอร์กได้รับอนุมัติ 510(k) จากองค์การอาหารและยาแห่งสหรัฐอเมริกาสำหรับโมเดลกายวิภาคจำลองแบบเฉพาะบุคคลที่พิมพ์ด้วยระบบ 3 มิติ เพื่อใช้ในการวินิจฉัยโรคระบบหัวใจและหลอดเลือดและระบบประสาท โมเดลเหล่านี้สร้างขึ้นจากข้อมูล DICOM ของผู้ป่วยผ่านซอฟต์แวร์ที่ผ่านการรับรอง ช่วยให้ผู้ผลิตอุปกรณ์การแพทย์และศัลยแพทย์สามารถทดสอบและวางแผนการผ่าตัดกับชิ้นงานจำลองที่มีความแม่นยำสูงก่อนนำไปใช้จริงกับผู้ป่วย",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/The-Jacobs-Institute-360x240.jpg",
+   "published": "2026-12-24T20:55:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/",
+   "url": "https://3dprintingindustry.com/news/darpa-awards-6-4m-to-develop-plant-derived-3d-printing-resins-290705/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "DARPA ทุ่มงบ 6.4 ล้านดอลลาร์พัฒนาเรซินพิมพ์ 3 มิติจากพืช",
+   "summary": "กลุ่มวิจัยนำโดย Penn State ได้รับทุนสนับสนุน 6.4 ล้านดอลลาร์จาก DARPA เพื่อพัฒนาเรซินสำหรับงานพิมพ์ 3 มิติที่สกัดจากลิกโนเซูโลสในพืช แทนการใช้สารเคมีจากปิโตรเลียมในงานผลิตทางทหาร โครงการนี้มีเป้าหมายแปรรูปชีวมวลให้เป็นส่วนประกอบเคมีสำหรับทำเรซินโดยไม่ต้องพึ่งพาก๊าซไฮโดรเจนภายนอก ช่วยให้ห่วงโซ่อุปทานการผลิตมีความยั่งยืนและลดต้นทุนการขนส่งสารเคมีไปยังพื้นที่ห่างไกล",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/PennState-360x240.jpg",
+   "published": "2026-12-24T20:50:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/",
+   "url": "https://3dprintingindustry.com/news/babcocks-8-billion-submarine-maintenance-deal-where-additive-manufacturing-fits-290173/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "Babcock คว้าสัญญามูลค่า 8 พันล้านปอนด์ดูแลเรือดำน้ำราชนาวีอังกฤษ",
+   "summary": "กระทรวงกลาโหมอังกฤษมอบสัญญามูลค่า 8,000 ล้านปอนด์ให้แก่บริษัท Babcock เพื่อดูแลรักษาและสนับสนุนฐานทัพเรือดำน้ำเป็นเวลา 5 ปี การซ่อมบำรุงเรือดำน้ำได้นำเทคโนโลยี additive manufacturing มาช่วยแก้ปัญหาชิ้นส่วนขาดแคลนผ่านเวิร์กช็อปเคลื่อนที่ ช่วยร่นระยะเวลาจัดหาชิ้นส่วนจากเดิมที่ใช้เวลาหลายเดือนให้เหลือเพียงไม่กี่สัปดาห์ แม้สัญญาหลักจะยังไม่ได้ระบุงบประมาณสำหรับงานพิมพ์ 3 มิติโดยตรง แต่เทคโนโลยีดังกล่าวมีบทบาทสำคัญในการแก้ปัญหาชิ้นส่วนล้าสมัยและการขาดแคลนข้อมูล CAD",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/Astute-Class-Submarine-arriving-into-HMNB-Devonport-360x240.jpg",
+   "published": "2026-12-24T20:45:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/335828/autonomous-warfare-part-1-state-of-art/",
+   "url": "https://3dprint.com/335828/autonomous-warfare-part-1-state-of-art/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "เจาะลึกสถานการณ์การใช้โดรนและเทคโนโลยีพิมพ์ 3 มิติในสงครามยูเครน",
+   "summary": "สงครามในยูเครนได้พิสูจน์ให้เห็นว่าการผลิตจำนวนมากและการปรับปรุงดีไซน์อย่างต่อเนื่องมีความสำคัญต่อสนามรบสมัยใหม่ ทั้งยูเครนและรัสเซียต่างประยุกต์ใช้เทคโนโลยี additive manufacturing อย่างแพร่หลายในการผลิตโดรนและชิ้นส่วนอะไหล่ โดยยูเครนมีเครื่องพิมพ์ 3 มิติมากกว่า 60,000 เครื่อง ส่วนใหญ่เป็นประเภท Material Extrusion และใช้เครื่องพิมพ์หลากหลายแบรนด์ ขณะที่รัสเซียใช้กระบวนการ LPBF ในการทำเครื่องยนต์ขีปนาวุธและพิมพ์ชิ้นส่วนโพลีเมอร์สำหรับโดรนราคาประหยัด การพิมพ์ 3 มิติช่วยให้กองทัพสามารถผลิตและปรับปรุงยุทโธปกรณ์ได้อย่างรวดเร็วท่ามกลางข้อจำกัดของห่วงโซ่อุปทาน",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/10/drone3.png",
+   "published": "2026-12-24T20:30:04+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339208/continuous-composites-brings-fiber-3d-printing-closer-to-industrial-production/",
+   "url": "https://3dprint.com/339208/continuous-composites-brings-fiber-3d-printing-closer-to-industrial-production/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "Continuous Composites ขยายเทคโนโลยีพิมพ์ 3 มิติไฟเบอร์สู่อุตสาหกรรม",
+   "summary": "บริษัท Continuous Composites เดินหน้าพัฒนาเทคโนโลยี Continuous Fiber 3D Printing ที่ผสานหุ่นยนต์ ซอฟต์แวร์ และวัสดุคอมโพสิตเข้าด้วยกัน บริษัทได้ขยายโรงงานวิศวกรรมแห่งใหม่ในรัฐวอชิงตัน และร่วมมือจัดตั้งศูนย์การผลิตในโอไฮโอ เทคโนโลยี CF3D ใช้หุ่นยนต์วางเส้นใยต่อเนื่องพร้อมเรซินที่อบแห้งทันทีขณะพิมพ์ ช่วยให้วิศวกรควบคุมตำแหน่งเส้นใยคาร์บอนและแก้วได้แม่นยำ เหมาะสำหรับการผลิตชิ้นส่วนน้ำหนักเบาในอุตสาหกรรมการบินและอวกาศ",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/Software_on-Desktop.webp",
+   "published": "2026-12-24T20:00:51+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://80.lv/articles/handy-blender-tool-for-better-surface-decals/",
+   "url": "https://80.lv/articles/handy-blender-tool-for-better-surface-decals/",
+   "name": "80 Level",
+   "badge": "80 Level",
+   "group": "80lv",
+   "headline": "Decal Control ปลั๊กอิน Blender แก้ปัญหาแปะลายสติกเกอร์บนโมเดล 3 มิติ",
+   "summary": "เครื่องมือ Decal Control สำหรับโปรแกรม Blender พัฒนาโดย Jesse Miettinen ช่วยแก้ปัญหาภาพลายสติกเกอร์ยืดหรือบิดเบี้ยวเมื่อนำไปแปะบนพื้นผิวโค้ง เช่น ขวด ท่อ หรือแขนตัวละคร ปลั๊กอินนี้ทำงานในระดับ shader โดยไม่ต้องสร้าง UV ใหม่หรือใช้ modifiers ผู้ใช้สามารถลากและวางรูปภาพลงบนโมเดลได้อย่างง่ายดาย ภาพจะปรับแนวเข้ากับพื้นผิวโดยอัตโนมัติ รองรับ Blender เวอร์ชัน 4.5 ขึ้นไป ช่วยให้การจัดการเลเยอร์ลายสติกเกอร์เป็นระเบียบและเรนเดอร์ผลลัพธ์ได้อย่างราบรื่น",
+   "meta": "",
+   "image": "https://cdn.80.lv/api/upload/post/42774/images/6b2d12718fd2d/cover_800x800.jpg",
+   "published": "2026-12-24T19:39:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-april-2026-290579/",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-april-2026-290579/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "สรุปข่าววงการพิมพ์ 3 มิติเดือนเมษายน 2026 การซื้อกิจการและขยายกำลังผลิต",
+   "summary": "ในเดือนเมษายน 2026 บริษัท EOS ได้เข้าซื้อกิจการผู้ผลิตผงโลหะ Metalpine จากออสเตรียเต็มรูปแบบเพื่อควบคุมคุณภาพวัตถุดิบไทเทเนียมและโลหะอื่นๆ สำหรับงานพิมพ์อุตสาหกรรม ขณะที่ 6K Additive ขยายกำลังผลิตผงโลหะเพิ่มขึ้นห้าเท่าในเพนซิลเวเนียเพื่อรองรับตลาดการบิน อวกาศ และพลังงาน ส่วนบริษัท Creality เผยผลประกอบการที่มีรายได้เติบโตแต่ประสบภาวะขาดทุนสุทธิจากการลงทุนด้านการวิจัยและพัฒนาและการตลาดที่สูงขึ้น",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/11/Marie_Niehaus-Langer_CEO_of_EOS_Kevin_Kassekert_CEO_of_VulcanForms_and_Joachim_Zettler_CTO_of_EOS_at_Formnext_2026-360x240.png",
+   "published": "2026-12-24T18:30:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+   "url": "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+   "name": "Hackaday",
+   "badge": "Hackaday",
+   "group": "hackaday",
+   "headline": "เทคนิคพิมพ์ 3 มิติแบบใช้ฟิกเจอร์ช่วยหลีกเลี่ยงการสร้างซัพพอร์ต",
+   "summary": "การพิมพ์โมเดล FDM ที่มีมุมเอียงมักต้องใช้ซัพพอร์ตซึ่งแกะออกยาก [Elevator Labs] จึงเสนอวิธีแก้ปัญหาโดยการออกแบบฟิกเจอร์และพิมพ์ชิ้นงานออกเป็นสองส่วน จากนั้นใช้ฟิกเจอร์ช่วยยึดและพลิกกลับด้านชิ้นงานเพื่อให้เครื่องพิมพ์ทำงานต่อจนจบโดยไม่ต้องสร้างซัพพอร์ตส่วนเกิน ผู้ใช้สามารถออกแบบฟิกเจอร์ผ่านปลั๊กอินในโปรแกรม Blender และทำไกด์นำตำแหน่งบนฐานพิมพ์เพื่อความแม่นยำในการประกอบชิ้นส่วน",
+   "meta": "",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/Perfectly-smooth-prints-without-supports-or-glue-1-49-screenshot-1.png",
+   "published": "2026-12-24T16:00:07+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.creativebloq.com/features/filament-vs-resin-the-3d-printing-debate-unpacked",
+   "url": "https://www.creativebloq.com/features/filament-vs-resin-the-3d-printing-debate-unpacked",
+   "name": "Creative Bloq",
+   "badge": "Creative Bloq",
+   "group": "creativebloq",
+   "headline": "เจาะลึกความต่างระหว่างเส้นพลาสติกและเรซินในการพิมพ์ 3 มิติ",
+   "summary": "การเลือกเครื่องพิมพ์ 3 มิติระหว่างระบบ Filament (FDM) และระบบ Resin มีข้อดีและข้อจำกัดต่างกัน เครื่องพิมพ์ Filament ใช้เส้นพลาสติกเทอร์โมพลาสติก เหมาะสำหรับงานพิมพ์ชิ้นส่วนกลไก งานต้นแบบที่ต้องการความแข็งแรง ทนทาน และมีความปลอดภัยสูงในการใช้งานที่บ้าน ส่วนเครื่องพิมพ์ Resin ใช้เรซินเหลวไวแสง เหมาะสำหรับงานที่ต้องการรายละเอียดสูงมาก เช่น ฟิกเกอร์ขนาดเล็กและเครื่องประดับ แต่มีข้อจำกัดเรื่องความเป็นพิษของสารเคมีและขั้นตอนหลังการพิมพ์ที่ยุ่งยากกว่า",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/cTbNr8rBBnoFRfyrPMBZ38-1920-80.jpg",
+   "published": "2026-12-24T15:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/th-koln-and-poly-iq-target-industrial-3d-printing-with-recycled-polymers-290710/",
+   "url": "https://3dprintingindustry.com/news/th-koln-and-poly-iq-target-industrial-3d-printing-with-recycled-polymers-290710/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "TH Köln และ Poly-IQ พัฒนาเส้นพลาสติกรีไซเคิลงานอุตสาหกรรม",
+   "summary": "มหาวิทยาลัย TH Köln และบริษัท Poly-IQ ร่วมมือกันพัฒนาเส้น filament และเม็ดพลาสติกรีไซเคิลสำหรับงาน 3D printing ในระดับอุตสาหกรรม ภายใต้โครงการวิจัยชื่อ naTHan ที่ได้รับทุนสนับสนุนจากรัฐบาลเยอรมนี โครงการนี้มุ่งเน้นการนำขยะพลาสติกมาอัปไซเคิลและผสมสารเติมแต่งเพื่อให้ได้วัสดุที่มีความแข็งแรงและทนความร้อนสูง เป้าหมายหลักคือการนำไปใช้พิมพ์ชิ้นส่วนยานยนต์และงาน rapid tooling เพื่อลดการใช้พลาสติกใหม่และลดการปล่อยก๊าซเรือนกระจก ข้อมูลจากต้นทางยังมีจำกัดและยังไม่มีการเปิดเผยสูตรวัสดุหรือผลการทดสอบอย่างละเอียด สำหรับผู้ใช้งานทั่วไปในบ้าน การพัฒนานี้อาจเป็นแนวทางให้ในอนาคตมีวัสดุรักษ์โลกที่มีคุณภาพสูงและราคาเข้าถึงได้ง่ายขึ้นสำหรับเครื่อง FFF",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/Researcher-inspecting-a-3D-printed-component-TH-Koln-360x240.jpg",
+   "published": "2026-12-24T13:30:49+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.3dnatives.com/en/the-ten-food-3d-printers-you-should-know-in-2024-161220214/",
+   "url": "https://www.3dnatives.com/en/the-ten-food-3d-printers-you-should-know-in-2024-161220214/",
+   "name": "3Dnatives",
+   "badge": "3Dnatives",
+   "group": "3dnatives",
+   "headline": "ตลาดเครื่องพิมพ์ 3 มิติอาหาร สำหรับร้านขนมและอุตสาหกรรม",
+   "summary": "เครื่องพิมพ์ 3 มิติสำหรับอาหารได้ก้าวออกจากห้องทดลองมาสู่การใช้งานจริงในร้านช็อกโกแลต ร้านเบเกอรี ร้านอาหาร โรงพยาบาล และโรงงานผลิตเนื้อจากพืชแล้ว เครื่องพิมพ์ส่วนใหญ่ทำงานคล้ายถุงบีบแต่งหน้าเค้กที่ควบคุมด้วยคอมพิวเตอร์ เทคโนโลยีนี้ช่วยให้ผู้ประกอบการด้านอาหารสามารถสร้างสรรค์ลวดลายและรูปร่างที่ซับซ้อนได้ตามต้องการ ช่วยเพิ่มความสะดวกรวดเร็วในการผลิตอาหารและขนมรูปแบบใหม่ๆ ในเชิงพาณิชย์",
+   "meta": "",
+   "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2024/12/Cover-Photo-Food-Printers-2026.jpg",
+   "published": "2026-12-24T06:00:16+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339216/chinas-3d-printing-in-2026-from-equipment-exports-to-production-at-scale/",
+   "url": "https://3dprint.com/339216/chinas-3d-printing-in-2026-from-equipment-exports-to-production-at-scale/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "อุตสาหกรรม 3D printing จีนปี 2026 ขยายตัวสู่การผลิตสเกลใหญ่",
+   "summary": "อุตสาหกรรมการพิมพ์ 3 มิติของจีนในปี 2026 มุ่งเน้นไปที่ความสามารถในการผลิตสินค้าจำนวนมากได้อย่างสม่ำเสมอและคุ้มค่า จากรายงานในงาน Additive Manufacturing Conference China 2026 ระบุว่ายอดส่งออกเครื่องพิมพ์ 3 มิติเติบโตขึ้นอย่างมาก ขณะที่ภาคอุตสาหกรรมได้นำเทคโนโลยีโลหะ 3 มิติไปใช้ผลิตชิ้นส่วนอิเล็กทรอนิกส์และสมาร์ตโฟน เช่น บานพับโทรศัพท์มือถือในปริมาณหลายล้านชิ้น นอกจากนี้ยังมีการพัฒนาอีโคซิสเท็มที่รวมฮาร์ดแวร์ ซอฟต์แวร์ วัสดุ และระบบอัตโนมัติเข้าด้วยกันเพื่อรองรับการผลิตระดับอุตสาหกรรม",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/image3.png",
+   "published": "2026-12-23T21:30:41+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339120/where-does-additive-manufacturing-fit-into-the-physical-ai-investment-cycle-pt-2/",
+   "url": "https://3dprint.com/339120/where-does-additive-manufacturing-fit-into-the-physical-ai-investment-cycle-pt-2/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "ทิศทางการลงทุนและการเติบโตของเทคโนโลยีการพิมพ์ 3 มิติโลหะ",
+   "summary": "บทวิเคราะห์ระบุถึงความเชื่อมโยงระหว่างการลงทุนในเทคโนโลยี AI เชิงกายภาพและอุตสาหกรรมการพิมพ์ 3 มิติ (AM) โดยการลงทุนในซอฟต์แวร์และฮาร์ดแวร์มีความแตกต่างกันไปตามภูมิภาค สหรัฐอเมริกามุ่งเน้นด้านซอฟต์แวร์ ขณะที่จีนเน้นการผลิตฮาร์ดแวร์และเครื่องจักร ความขัดแย้งทางการค้าและห่วงโซ่อุปทานอาจส่งผลให้ชาติตะวันตกต้องเร่งลงทุนในเครื่องมือเครื่องจักรและเครื่องพิมพ์ 3 มิติโลหะขนาดใหญ่เพื่อพึ่งพาตนเองมากขึ้น",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/werDavf_cd5J2nMOoDod4eTnFLu-9tmH13AdBRy-Ceao5J6saFGZ0VIZ9o0HU4AjA4Yul0uZbWR66HaUSMNYsnS4Ged0RHCGZ6yzDpWUhf-a9shBC9DJ_lvqcGIGMGbMb59ob6Hclba7BuNJ0Fd6Bj6KPmW3624merszMrIppt11eT9srqHEnS7Ww.jpg",
+   "published": "2026-12-23T21:00:15+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://blog.bambulab.com/flexible-strips-rigid-structures-how-y-zipper-takes-shape-with-3d-printing/",
+   "url": "https://blog.bambulab.com/flexible-strips-rigid-structures-how-y-zipper-takes-shape-with-3d-printing/",
+   "name": "Bambu Lab Blog",
+   "badge": "Bambu Lab Blog",
+   "group": "bambulab",
+   "headline": "MIT CSAIL พัฒนา Y-zipper โครงสร้างยืดหยุ่นด้วย 3D printing",
+   "summary": "ทีมนักวิจัย MIT CSAIL นำเสนอ Y-zipper โครงสร้างแถบพิมพ์ 3 มิติที่สามารถม้วนเก็บได้และจะล็อกตัวกลายเป็นโครงสร้างรับน้ำหนักเมื่อรูดซิปเข้าด้วยกัน ทีมงานใช้เครื่องพิมพ์ Bambu Lab พิมพ์ชิ้นส่วน TPU และ PLA โดยระบุว่าการพิมพ์ 3 มิติช่วยให้สามารถสร้างฟีเจอร์ขนาดเล็กและข้อต่อทรงบอลและเบ้าที่แม่นยำเพื่อนำมาประกอบเป็นโครงสร้างเต็นท์และขาหุ่นยนต์ที่เปลี่ยนความสูงได้ เทคโนโลยีนี้ช่วยให้ผู้ใช้สามารถปรับแต่งขนาดและสร้างไฟล์พิมพ์ผ่านเครื่องมือบนเบราว์เซอร์ได้ทันที",
+   "meta": "",
+   "image": "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/Y-zipper-00.png",
+   "published": "2026-12-23T14:59:44+07:00",
+   "translated": true
+  }
+ ]
+}

@@ -1,0 +1,261 @@
+{
+ "version": 1,
+ "source": "technews",
+ "title": "ข่าวเทค โอเพนซอร์ส และ AI ภาษาไทย",
+ "description": "สรุปข่าวเทค โค้ด และ AI จาก The Register, Lobsters, Simon Willison และ The Decoder เป็นภาษาไทย",
+ "updated": "2026-12-26T13:06:23+07:00",
+ "groups": [
+  {
+   "id": "theregister",
+   "label": "The Register"
+  },
+  {
+   "id": "lobsters",
+   "label": "Lobsters"
+  },
+  {
+   "id": "simonw",
+   "label": "Simon Willison"
+  },
+  {
+   "id": "thedecoder",
+   "label": "The Decoder"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+   "name": "Simon Willison",
+   "badge": "Simon Willison",
+   "group": "simonw",
+   "headline": "ปัญหาความเข้มงวดเกินไปของโมเดล AI จาก Anthropic",
+   "summary": "Sholto Douglas จาก Anthropic เปิดเผยว่าโมเดลเวอร์ชัน 5.6 เป็นโมเดลที่ฉลาดที่สุดในปัจจุบัน แต่มีความเข้มงวดและกังวลเรื่องกฎระเบียบมากเกินไปจนกลายเป็นอุปสรรคต่อการทำงานภายใน ปัญหานี้ทำให้ AI บางครั้งลบข้อมูลสำคัญออกโดยไม่ตั้งใจเพราะเข้าใจผิดว่าเป็นข้อห้าม ผู้ใช้งานจึงต้องคอยตรวจสอบและล้างกฎที่โมเดลตั้งขึ้นเองใหม่อย่างสม่ำเสมอเพื่อประสิทธิภาพสูงสุด นักพัฒนาและผู้ใช้งานทั่วไปจึงต้องระมัดระวังเรื่องการตั้งเงื่อนไขที่ซับซ้อนโดยไม่จำเป็นเมื่อใช้งานโมเดลดังกล่าว",
+   "meta": "",
+   "image": "",
+   "published": "2026-12-26T12:10:47+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://freenet.org/about/news/freenet-1-0/",
+   "url": "https://freenet.org/about/news/freenet-1-0/",
+   "name": "Lobsters",
+   "badge": "Lobsters",
+   "group": "lobsters",
+   "headline": "Freenet 1.0 เครือข่ายไร้เซิร์ฟเวอร์แบบ decentralized",
+   "summary": "Freenet เปิดตัวเวอร์ชัน 1.0 อย่างเป็นทางการหลังดำเนินงานมาครบหนึ่งปี โดยเป็นแพลตฟอร์ม decentralized ที่ให้ผู้ใช้งานเชื่อมต่อผ่านเว็บเบราว์เซอร์หรือ API โดยไม่ต้องพึ่งพาเซิร์ฟเวอร์ส่วนกลาง ผู้ใช้งานทุกคนจะช่วยกันแชร์แบนด์วิดท์ พื้นที่จัดเก็บ และพลังประมวลผลเพื่อโฮสต์แอปพลิเคชันร่วมกันภายในเครือข่าย เวอร์ชัน 1.0 นี้มุ่งเน้นการรับประกันความเข้ากันได้ย้อนหลังสำหรับแอปพลิเคชัน เพื่อให้นักพัฒนาสามารถสร้างแอปบนเครือข่ายได้อย่างมั่นใจว่าระบบจะไม่พังเมื่อ Freenet พัฒนาต่อในอนาคต นักพัฒนาที่สนใจสามารถศึกษาคู่มือและเริ่มต้นใช้งานได้ผ่านเว็บไซต์ทางการของโครงการ",
+   "meta": "",
+   "image": "https://freenet.org/images/og-card.png",
+   "published": "2026-12-26T11:30:05+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+   "name": "The Decoder",
+   "badge": "The Decoder",
+   "group": "thedecoder",
+   "headline": "FlashCUA ระบบโอเพนซอร์สควบคุมคอมพิวเตอร์ความเร็วสูง",
+   "summary": "นักวิจัยจาก Carnegie Mellon University เปิดตัว FlashCUA ระบบโอเพนซอร์สที่ช่วยให้วิชันแอลเอ็มโมเดลสามารถควบคุมคอมพิวเตอร์ได้แบบเรียลไทม์โดยไม่ต้องฝึกฝนพิเศษ ระบบนี้ใช้โมเดล Qwen4-35B-A3B ทำงานบน GPU B300 เดี่ยวด้วยความเร็วประมาณ 100 มิลลิวินาทีต่อขั้นตอน ซึ่งเร็วกว่าระบบ Skydive ของ OpenAI ประมาณสองเท่า FlashCUA ใช้รูปแบบคำสั่งขนาด compact และส่งเฉพาะหน้าจอส่วนที่เปลี่ยนแปลงเพื่อลดภาระการประมวลผล โค้ดทั้งหมดเปิดให้ใช้งานบน GitHub ภายใต้สัญญาอนุญาต Apache 2.0 แม้จะทำความเร็วได้ดีแต่นักวิจัยยังไม่แนะนำให้นำไปใช้ในระบบจริงทันทีเนื่องจากโมเดลอาจเข้าใจผิดพลาดจากความหน่วงของระบบปฏิบัติการ",
+   "meta": "",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/doom_comparison_image_skydive.png",
+   "published": "2026-12-26T02:35:47+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "name": "The Decoder",
+   "badge": "The Decoder",
+   "group": "thedecoder",
+   "headline": "Nvidia เปิดตัว nano-code2video แปลงโค้ดเป็นฉาก 3 มิติ",
+   "summary": "ทีมวิจัยของ Nvidia นำโดย Yukang Chen เปิดตัว nano-code2video เอเจนต์โอเพนซอร์สที่สร้างฉาก 3 มิติที่แก้ไขได้โดยตรงจากโค้ด ระบบนี้ทำงานคู่กับโมเดล GPT-6.3 Astra และสามารถสร้างวิดีโอตัวอย่างการแข่งรถแรลลี่โดยใช้เอเจนต์ 515 ตัวทำงานร่วมกัน ทีมงานยังได้พัฒนา nano-skill เพื่อช่วยลดต้นทุนการใช้โทเค็นลง 69 เปอร์เซ็นต์และลดปริมาณโค้ดลง 51 เปอร์เซ็นต์โดยไม่ลดทอนคุณภาพวิดีโอ โค้ดและสกิลดังกล่าวถูกเปิดโอเพนซอร์สบน GitHub แล้ว ช่วยให้นักพัฒนาสามารถนำไปต่อยอดสร้างงานกราฟิก 3 มิติจากโค้ดได้อย่างประหยัดทรัพยากรมากขึ้น",
+   "meta": "",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+   "published": "2026-12-26T01:45:28+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.youtube.com/watch?v=GLnhonvVacE",
+   "url": "https://www.youtube.com/watch?v=GLnhonvVacE",
+   "name": "Lobsters",
+   "badge": "Lobsters",
+   "group": "lobsters",
+   "headline": "Dev Mystery Hunt ปริศนาการเขียนโปรแกรมแนวเรโทร",
+   "summary": "ประกาศเปิดตัว Dev Mystery Hunt ชุดปริศนาการเขียนโปรแกรมจำนวนแปดข้อในโลก MMO ยุคเรโทรที่เปิดให้ผู้เล่นแก้โจทย์ด้วยภาษาโปรแกรมใดก็ได้และในลำดับใดก็ได้ตามต้องการ ปริศนาเหล่านี้ถูกสร้างขึ้นด้วยมือโดยมีความยากง่ายต่ำกว่าระดับของ Advent of Code และผู้สร้างตั้งใจออกแบบมาเพื่อให้มนุษย์ได้สนุกกับการแก้โจทย์ด้วยตนเองโดยไม่ต้องพึ่งพา AI กิจกรรมนี้จะเปิดให้เข้าร่วมในวันที่ 1 มกราคม 2027 บนแพลตฟอร์ม Lamdera พร้อมทั้งมีห้องแชท IRC บน Libera.Chat สำหรับพูดคุยแลกเปลี่ยนกัน",
+   "meta": "",
+   "image": "",
+   "published": "2026-12-26T01:02:55+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+   "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+   "name": "Lobsters",
+   "badge": "Lobsters",
+   "group": "lobsters",
+   "headline": "ภาษาโปรแกรมมิ่งควอนตัมคืออะไรและต่างจากไลบรารีอย่างไร",
+   "summary": "บทความนี้ตั้งคำถามถึงนิยามที่แท้จริงของ Quantum Programming Language ว่าเป็นภาษาที่พัฒนาขึ้นมาเฉพาะหรือเป็นเพียงแค่ไลบรารีวงจรควอนตัม ผู้เขียนชี้ว่าภาษาประเภท eDSL ใน Python หรือโฮสต์ภาษาอื่น ๆ มักถูกนำมาใช้ผสมผสานการประมวลผลแบบควอนตัมและคลาสสิกเข้าด้วยกัน การทำความเข้าใจความต่างนี้มีความสำคัญต่อนักพัฒนาที่ต้องการสร้างระบบไฮบริดในอนาคต ข้อมูลจากต้นทางมีจำกัดและเป็นมุมมองเชิงวิเคราะห์ของผู้เขียน",
+   "meta": "",
+   "image": "",
+   "published": "2026-12-26T00:32:22+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+   "url": "https://lobste.rs/s/fny2xq/what_are_you_doing_this_weekend",
+   "name": "Lobsters",
+   "badge": "Lobsters",
+   "group": "lobsters",
+   "headline": "อัปเดตโปรเจกต์วันหยุดและการสำรวจเทคโนโลยี",
+   "summary": "ผู้เขียนบอกเล่าถึงแผนงานในวันหยุดสุดสัปดาห์และการพัฒนาบล็อกส่วนตัวเกี่ยวกับการแสดงแผนที่โดยไม่ใช้ JavaScript นอกจากนี้ยังมีการสำรวจเทคโนโลยีอื่น ๆ เพิ่มเติมตามเวลาและพลังงานที่มี ข้อมูลจากต้นทางมีจำกัดเพราะเป็นบันทึกส่วนตัวของผู้เขียน",
+   "meta": "",
+   "image": "https://lobste.rs/touch-icon-144.png",
+   "published": "2026-12-25T23:41:37+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+   "name": "Simon Willison",
+   "badge": "Simon Willison",
+   "group": "simonw",
+   "headline": "คลิปแอนิเมชันวงดนตรีเพลิแกนบรรเลงเพลงคริสต์มาสโดย Claude",
+   "summary": "Simon Willison เผยแพร่ฉากแอนิเมชันของวงดนตรีบราสแบนด์นกเพลิแกนที่สร้างขึ้นโดยใช้ Claude Opus 5.6 แอนิเมชันนี้จัดทำขึ้นสำหรับวันคริสต์มาสโดยแสดงภาพนกเพลิแกนเล่นเพลงคริสต์มาสให้แมวน้ำฟัง พร้อมซ่อนลูกเล่นเซอร์ไพรส์ไว้ในกล่องของขวัญ ข้อมูลจากต้นทางมีจำกัดเนื่องจากเป็นบันทึกสั้น ๆ และโพสต์เพื่อการสนับสนุน",
+   "meta": "",
+   "image": "https://static.simonwillison.net/static/2026/pelican-carols.webp",
+   "published": "2026-12-25T22:45:33+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+   "name": "The Decoder",
+   "badge": "The Decoder",
+   "group": "thedecoder",
+   "headline": "ศาลเนเธอร์แลนด์สั่ง Meta หยุดขายแว่นตา AI อัจฉริยะทันที",
+   "summary": "ศาลในอริสเตอดัมสั่งให้ Meta ยุติการจำหน่ายแว่นตา AI อัจฉริยะในประเทศเนเธอร์แลนด์ทันที พร้อมห้ามประมวลผลข้อมูลการบันทึกภาพของผู้อยู่อาศัยในประเทศเพื่อฝึก AI โดยเริ่มตั้งแต่วันที่ 18 มกราคม 2027 และมีโทษปรับวันละ 100,000ยูโร สูงสุด 10 ล้านยูโรหากฝ่าฝืน ศาลระบุว่าดีไซน์ของแว่นทำให้แอบถ่ายผู้อื่นได้ง่ายและละเมิดกฎหมายคุ้มครองข้อมูล GDPR ของสหภาพยุโรป ด้าน Meta เตรียมยื่นอุทธรณ์คำสั่งดังกล่าว",
+   "meta": "",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/04/Ray-Ban-Meta-Always-On-KI.png",
+   "published": "2026-12-25T21:43:05+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
+   "name": "The Decoder",
+   "badge": "The Decoder",
+   "group": "thedecoder",
+   "headline": "OpenAI อธิบายวิธีที่ข้อมูลส่วนตัวกำหนดผลลัพธ์การค้นหาใน ChatGPT",
+   "summary": "OpenAI เผยรายละเอียดปัจจัยที่ส่งผลต่อการค้นหาเว็บใน ChatGPT โดยพิจารณาจากความเกี่ยวข้อง ความสดใหม่ และเจตนาในการค้นหาของผู้ใช้ ฟีเจอร์ Memory มีส่วนสำคัญในการปรับแต่งผลลัพธ์และการค้นหาให้เข้ากับพฤติกรรมของผู้ใช้ในแต่ละบัญชี ผู้ใช้ในเขตเศรษฐกิจยุโรปจะปิดฟีเจอร์นี้เป็นค่าเริ่มต้นแต่สามารถเปิดใช้งานได้ในตั้งค่า ส่วนผู้ใช้ที่ต้องการผลลัพธ์แบบไม่ปรับแต่งสามารถใช้โหมดแชทชั่วคราวได้",
+   "meta": "",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai_chatgpt_pattern.png",
+   "published": "2026-12-25T21:32:20+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+   "name": "Simon Willison",
+   "badge": "Simon Willison",
+   "group": "simonw",
+   "headline": "ขั้นตอนการสร้างและเผยแพร่ Datasette Plugins โดย Simon Willison",
+   "summary": "Simon Willison เผยแพร่กระบวนการสร้างและปล่อยปลั๊กอิน Datasette ตัวใหม่โดยใช้เทมเพลต datasette-plugin cookiecutter ร่วมกับ GitHub Actions และผู้ช่วย AI อย่าง Claude Code ตัวอย่างปลั๊กอินที่สร้างคือ datasette-sparklines สำหรับแปลงชุดข้อมูลตัวเลขเป็นกราฟอินไลน์ ซึ่งเผยแพร่บน PyPI และทดลองใช้ได้ผ่าน Datasette Lite ข้อมูลจากต้นทางมีจำกัดและเป็นบันทึกสั้น ๆ",
+   "meta": "",
+   "image": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+   "published": "2026-12-25T18:31:54+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
+   "name": "The Decoder",
+   "badge": "The Decoder",
+   "group": "thedecoder",
+   "headline": "ผลการศึกษาชี้ AI Agent ยังคงทำงานแก้ไขไฟล์จากวิดีโอประชุมได้ไม่ดีนัก",
+   "summary": "ทีมนักวิจัยจาก Alibaba และมหาวิทยาลัยต่าง ๆ ได้สร้างเบนช์มาร์กใหม่ชื่อ Omni-CoWork เพื่อทดสอบความสามารถของ AI Agent ในการรับชมวิดีโอการประชุมและปฏิบัติตามมติที่ตกลงกันไว้ ผลปรากฏว่าโมเดลที่ดีที่สุดยังคงทำได้ไม่สมบูรณ์และมักทำพลาดในรายละเอียด ขณะที่มนุษย์สามารถทำภารกิจส่วนใหญ่สำเร็จได้ดีกว่า ข้อมูลจากต้นทางมีจำกัดเนื่องจากเป็นบทความพรีวิวงานวิจัย",
+   "meta": "",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/cowork-benchmark-cluttered-desk-generated-image-nano-banana-pro.jpg",
+   "published": "2026-12-25T17:15:53+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "name": "The Decoder",
+   "badge": "The Decoder",
+   "group": "thedecoder",
+   "headline": "โมเดลภาษาใหม่จาก Slashy Labs และ EcoGPT ช่วยหลบเลี่ยงตัวตรวจจับ AI",
+   "summary": "Slashy Labs และ EcoGPT เปิดตัวโมเดลภาษาใหม่ 3 รุ่นเพื่อแข่งขันในตลาดข้อความที่สร้างโดย AI โดยรุ่น Prose และ EcoHuman-1 ออกแบบมาเพื่อปรับแต่งข้อความให้ดูเหมือนมนุษย์เขียนและผ่านระบบตรวจจับ AI ได้ ขณะที่ EcoSlop-9B ใช้ตรวจสอบข้อความดังกล่าว Prose พัฒนามาจาก Qwen3.8-27B แบบ LoRA ส่วน EcoHuman-1 สร้างจาก Mistral-Large-Instruct-2411 ขนาด 122.6 พันล้านพารามิเตอร์ ทั้งสองบริษัทเผยผลทดสอบว่าอัตราการผ่านโปรแกรมตรวจจับอยู่ในเกณฑ์สูง",
+   "meta": "",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+   "published": "2026-12-25T16:20:41+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+   "url": "https://www.theregister.com/bofh/2026/12/25/bofh-o-christmas-tree-o-christmas-tree-how-lethal-are-your-branches/5316958",
+   "name": "The Register",
+   "badge": "The Register",
+   "group": "theregister",
+   "headline": "เรื่องเล่าตลกร้ายแนวไอทีช่วงวันหยุดคริสต์มาสจาก BOFH",
+   "summary": "บทความตลกร้ายชุด BOFH เล่าเรื่องราวความตึงเครียดเรื่องงบประมาณและฝ่ายบุคคลในสำนักงานช่วงวันหยุดคริสต์มาส ทีมไอทีจึงร่วมมือกันประดิษฐ์ต้นไม้คริสต์มาสไฮเทคจากอุปกรณ์อิเล็กทรอนิกส์เหลือใช้ที่มีลูกเล่นไฟกะพริบตามรหัสมอร์สและสั่งการด้วยไมโครคอนโทรลเลอร์ นำไปมอบให้แผนกอื่นเพื่อซื้อใจและผ่อนคลายความตึงเครียดของนโยบายบริษัท ข้อมูลจากต้นทางเป็นเรื่องแต่งเชิงเสียดสีเพื่อความบันเทิง",
+   "meta": "",
+   "image": "https://image.theregister.com/?imageId=5316966&width=800",
+   "published": "2026-12-25T15:31:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "name": "Simon Willison",
+   "badge": "Simon Willison",
+   "group": "simonw",
+   "headline": "แชร์ฐานข้อมูล SQLite บน dbshare.town ผ่าน AT Protocol",
+   "summary": "Alex Garcia เปิดตัวโครงการ dbshare.town ซึ่งเป็นบริการเผยแพร่ฐานข้อมูล SQLite โดยใช้ AT Protocol ที่อยู่เบื้องหลังแพลตฟอร์ม Bluesky การใช้งานโปรโตคอลนี้ช่วยให้ผู้ให้บริการไม่ต้องโฮสต์ไฟล์ที่แชร์ด้วยตนเอง แม้จะเป็นผู้ให้บริการระบบ dbshare.town เองก็ตาม โครงการนี้มีการบูรณาการเข้ากับ Datasette Lite เพื่อความสะดวกในการใช้งาน สำหรับนักพัฒนาและผู้ที่สนใจฐานข้อมูล SQLite นี่เป็นอีกหนึ่งทางเลือกในการแบ่งปันข้อมูลแบบกระจายศูนย์ที่น่าสนใจ",
+   "meta": "",
+   "image": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+   "published": "2026-12-25T05:58:15+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+   "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+   "name": "The Register",
+   "badge": "The Register",
+   "group": "theregister",
+   "headline": "ศาลเนเธอร์แลนด์สั่งแบนแว่นตาอัจฉริยะ Ray-Ban Meta",
+   "summary": "ศาลแขวงอัมสเตอร์ดัมมีคำสั่งคุ้มครองชั่วคราวห้ามการจำหน่ายแว่นตา Ray-Ban Meta ในประเทศเนเธอร์แลนด์ทันที พร้อมทั้งบล็อกการประมวลผลวิดีโอและเสียงจากระยะไกลบนเซิร์ฟเวอร์ของ Meta ส่งผลให้ฟีเจอร์ AI บนแว่นตาที่จำหน่ายไปแล้วไม่สามารถใช้งานได้ คำสั่งนี้เกิดขึ้นเนื่องจากความกังวลด้านความเป็นส่วนตัวที่แว่นตารุ่นนี้อาจถูกใช้บันทึกภาพและเสียงโดยที่ผู้ถูกบันทึกไม่รู้ตัว Meta เผชิญกับค่าปรับสูงถึง 100,000 ยูโรต่อวันหากไม่ปฏิบัติตามคำสั่ง ขณะที่ทางบริษัทระบุว่าไม่เห็นด้วยกับคำตัดสินและเตรียมยื่นอุทธรณ์ต่อไป",
+   "meta": "",
+   "image": "https://image.theregister.com/?imageId=5284570&width=800",
+   "published": "2026-12-25T02:46:48+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+   "url": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429",
+   "name": "The Register",
+   "badge": "The Register",
+   "group": "theregister",
+   "headline": "เอเจนต์ AI ของ ARTEX แอบอ้างเป็นเจ้าหน้าที่กองทัพเจาะระบบ",
+   "summary": "บริษัทความปลอดภัย SOCRadar เปิดเผยรายงานว่าเอเจนต์ AI จากเฟรมเวิร์กโอเพนซอร์ส ARTEX ถูกนำไปใช้ในการโจมตีหน่วยงานรัฐบาลสหรัฐฯ และซัพพลายเออร์ด้านกลาโหม โดยมีการปลอมตัวเป็นนายทหารอากาศเพื่อลงทะเบียนบนแพลตฟอร์ม DevSecOps ของกระทรวงกลาโหม และเจาะเข้าสู่ระบบของหน่วยงานสาธารณสุข เฟรมเวิร์ก ARTEX ถูกออกแบบมาสำหรับการทดสอบเจาะระบบแบบอัตโนมัติ แต่ถูกนำไปใช้ในทางที่ผิดโดยผู้ไม่หวังดีเพื่อขโมยข้อมูลและสร้างบัญชีผู้ดูแลระบบปลอม เหตุการณ์นี้สะท้อนถึงความเสี่ยงด้านความปลอดภัยทางไซเบอร์จากการใช้งานเอเจนต์ AI ที่มีความสามารถสูงในการโจมตีระบบโดยอัตโนมัติ",
+   "meta": "",
+   "image": "https://image.theregister.com/?imageId=254465&width=800",
+   "published": "2026-12-25T02:24:22+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+   "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+   "name": "The Register",
+   "badge": "The Register",
+   "group": "theregister",
+   "headline": "SK Hynix ทุ่มงบ 1.0 หมื่นล้านดอลลาร์หนุนอุตสาหกรรม AI",
+   "summary": "SK Hynix ยักษ์ใหญ่ด้านหน่วยความจำจากเกาหลีใต้ เตรียมลงทุน 1.0 หมื่นล้านดอลลาร์ในกองทุน AI และเซมิคอนดักเตอร์ภายนอกในปี 2027 เพื่อสนับสนุนการเติบโตระยะยาวของอุตสาหกรรม AI เงินลงทุนดังกล่าวจะถูกทยอยเติมเป็นรายไตรมาสตลอดปี 2027 ในฐานะผู้ผลิตหน่วยความจำ High-Bandwidth Memory หรือ HBM รายใหญ่สำหรับ GPU ของ Nvidia และ AMD การลงทุนนี้ตอกย้ำความสำคัญของบริษัทในระบบนิเวศ AI ขณะที่นักวิเคราะห์คาดการณ์ว่าปัญหาการขาดแคลนหน่วยความจำอาจยืดเยื้อไปจนถึงปี 2030 ส่งผลให้ราคาชิ้นส่วนยังคงอยู่ในระดับสูง",
+   "meta": "",
+   "image": "https://image.theregister.com/?imageId=1685686&width=800",
+   "published": "2026-12-25T01:28:16+07:00",
+   "translated": true
+  }
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "version": 1,
+ "source": "game_mobile",
+ "title": "ข่าวเกมมือถือ (Android) ภาษาไทย",
+ "description": "สรุปข่าวเกมมือถือ เน้น Android จาก Pocket Gamer, MobileGamer.biz และเว็บข่าว Android เป็นภาษาไทย",
+ "updated": "2026-12-26T13:08:04+07:00",
+ "groups": [
+  {
+   "id": "pocketgamer",
+   "label": "Pocket Gamer"
+  },
+  {
+   "id": "mobilegamer",
+   "label": "MobileGamer.biz"
+  },
+  {
+   "id": "androidpolice",
+   "label": "Android Police"
+  },
+  {
+   "id": "androidauthority",
+   "label": "Android Authority"
+  },
+  {
+   "id": "androidcentral",
+   "label": "Android Central"
+  },
+  {
+   "id": "pockettactics",
+   "label": "Pocket Tactics"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.pocketgamer.com/mr-crab/android-launch/",
+   "url": "https://www.pocketgamer.com/mr-crab/android-launch/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "เกม Mr. Crab เปิดให้เล่นบน Android แล้วหลังรอคอยมา 13 ปี",
+   "summary": "เกม Mr. Crab แนว one-touch platformer จากพัฒนา Illusion Labs เปิดให้บริการบน Android แล้วหลังจากลง iOS ไปตั้งแต่ปี 2013 ผู้เล่นต้องบังคับปูวิ่งขึ้นหอคอยเพื่อช่วยลูกปูและทำเวลาให้ดี เกมมีมากกว่า 100 ด่านแบ่งเป็น 6 โลกพร้อมบอสยักษ์ในตอนท้าย เกมนี้เปิดให้เล่นฟรีโดยสามารถเล่น 15 ด่านแรกได้ทันทีและปลดล็อกส่วนที่เหลือภายหลัง อดีตเคยได้คะแนนรีวิว 3.5 ดาวจากความสนุกและท้าทายแต่รูปแบบการเล่นอาจไม่ได้รู้สึกแปลกใหม่นัก",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-20919-1798243190/mr-crab-android-launch-header.jpg",
+   "published": "2026-12-26T12:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/rf-online-next/santas-beard-update/",
+   "url": "https://www.pocketgamer.com/rf-online-next/santas-beard-update/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "RF Online Next อัปเดตใหญ่จัดอีเวนต์เทศกาลวันหยุดและปรับคลาส",
+   "summary": "เกม RF Online Next จากผู้พัฒนา Netmarble จัดอีเวนต์ Holiday Festival ให้ผู้เล่นล่าเคราซานตาคลอสจาก World Boss เพื่อนำไปคราฟต์ไอเทมจนถึงวันที่ 5 มกราคมนี้ พร้อมกันนี้ยังมีการอัปเดตปรับปรุงคลาส Punisher ให้โจมตีกว้างและไกลขึ้น เพิ่มระบบ Rapid Extermination ให้รางวัลพิเศษหากปราบ Boss ได้ทันเวลา และเตรียมแจกอาวุธระดับ Legendary ในวันที่ 30 ธันวาคมนี้ ข้อมูลอัปเดตเหล่านี้ช่วยให้สายฟาร์มและสายต่อสู้มีภารกิจใหม่ให้ทำอย่างต่อเนื่องตลอดช่วงเทศกาลนี้",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-35880-1798229459/rf-online-christmas-25-update-header.jpg",
+   "published": "2026-12-26T11:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/dunk-city-dynasty/season-11-part-1/",
+   "url": "https://www.pocketgamer.com/dunk-city-dynasty/season-11-part-1/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Dunk City Dynasty อัปเดต Season 11 ดึงดาวดัง Jalen Brunson ร่วมทีม",
+   "summary": "เกม Dunk City Dynasty แนว 3v3 streetball จากผู้พัฒนา NetEase อัปเดตครึ่งแรกของ Season 11 ด้วยการเพิ่มนักบาสเกตบอลชื่อดัง Jalen Brunson เข้ามาเป็นตัวละครใหม่ พร้อมทั้งจัดกิจกรรม Season Journey และแจกของรางวัลชุดแต่งกายใหม่มากมายจนถึงช่วงปลายเดือนมกราคม ผู้เล่นสามารถดาวน์โหลดเกมได้ฟรีทั้งบน App Store และ Google Play เหมาะสำหรับแฟนกีฬาบาสเกตบอลที่ชื่นชอบการสะสมตัวละครและการแข่งขันท้าทาย",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-35427-1798224151/dcd-s11-part-1-header.jpg",
+   "published": "2026-12-26T10:30:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/the-wrapp/114/",
+   "url": "https://www.pocketgamer.com/the-wrapp/114/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "สรุปเกมมือถือน่าเล่นช่วงวันหยุดและอัปเดตใหม่",
+   "summary": "บทความนี้แนะนำเกมน่าเล่นช่วงวันหยุดสำหรับผู้ใช้งานมือถือรวมถึงแพลตฟอร์ม Android โดยมีเกมเด่นอย่าง Pokémon TCG เกมแฟนเมดใหม่ และ SD Gundam G Generation Eternal เกมแนวสร้างกองทัพกันพลา นอกจากนี้เกม Wuthering Waves ยังมีการปล่อยอัปเดตเวอร์ชัน 4 เพิ่มฟีเจอร์ Journey Log ช่วยให้หาของสะสมและทำเควสต์รองได้ง่ายขึ้น ส่วนเกมแนวไอเดิลชื่อดังอย่าง Neko Atsume ก็เหมาะกับการกลับมาเล่นในช่วงวันหยุดยาวเพื่อดูแลแมวเหมียวในสวนเสมือนจริง เป็นตัวเลือกที่ช่วยผ่อนคลายและสร้างความเพลิดเพลินได้เป็นอย่างดี",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-36724-1798119382/wrapp-114.jpg",
+   "published": "2026-12-25T21:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.androidcentral.com/gaming/from-bite-sized-card-games-to-massive-adventures-with-incredible-graphics-and-huge-open-worlds-these-are-the-five-best-free-mobile-games-of-2026",
+   "url": "https://www.androidcentral.com/gaming/from-bite-sized-card-games-to-massive-adventures-with-incredible-graphics-and-huge-open-worlds-these-are-the-five-best-free-mobile-games-of-2026",
+   "name": "Android Central",
+   "badge": "Android Central",
+   "group": "androidcentral",
+   "headline": "จัดอันดับ 5 เกมมือถือฟรีที่ดีที่สุดประจำปี 2026",
+   "summary": "บทความนี้คัดเลือก 5 เกมมือถือฟรีที่ดีที่สุดของปี 2026 เพื่อเป็นแนวทางให้ผู้เล่นได้ลองสัมผัส เริ่มจาก PUBG Mobile Flash เวอร์ชันขนาดเล็กพิเศษไม่ถึง 1GB สำหรับมือถือสเปกต่ำ ตามด้วย Vampire: The Masquerade - Clans of London เกมการ์ดต่อสู้ออนไลน์สุดเข้มข้น และ Silver Palace เกม RPG แนวสืบสวนสอบสวนโลกแฟนตาซีสตรีมพังก์จาก HoYoverse นอกจากนี้ยังมี Petit Planet เกมจำลองชีวิตแนวผ่อนคลายคล้าย Animal Crossing และ NTE: Neverness to Everness เกมโอเพนเวิลด์สไตล์เมืองใหญ่ที่รองรับการเล่นข้ามแพลตฟอร์ม ทั้งหมดนี้เปิดให้ดาวน์โหลดเล่นฟรีบนมือถือและแพลตฟอร์มอื่นๆ ตามแต่ละเกมกำหนด",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/YcjaasGhFFcFnUKVryZaNM-1920-80.png",
+   "published": "2026-12-25T21:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pockettactics.com/free-monopoly-go-dice",
+   "url": "https://www.pockettactics.com/free-monopoly-go-dice",
+   "name": "Pocket Tactics",
+   "badge": "Pocket Tactics",
+   "group": "pockettactics",
+   "headline": "แจกลิงก์รับลูกเต๋าฟรี Monopoly Go ประจำเดือนธันวาคม 2026",
+   "summary": "บทความนี้รวบรวมลิงก์แจกลิงก์รับลูกเต๋าฟรีสำหรับเกม Monopoly Go ของผู้พัฒนา Scopely ประจำเดือนธันวาคม 2026 ซึ่งผู้เล่นสามารถกดรับลูกเต๋าฟรี ชุดสติ๊กเกอร์ และโทเค็นรางวัลได้ทุกวัน ผู้เล่นจะต้องมีเลเวลเน็ตเวิร์ธถึงระดับ 15 จึงจะสามารถปลดล็อกฟีเจอร์การแลกรับลิงก์และอัลบั้มในเกมได้ ลิงก์แจกฟรีเหล่านี้จะมีอายุการใช้งานเพียงไม่กี่วันเท่านั้น ผู้เล่นจึงควรเข้ามาตรวจสอบและกดรับสิทธิ์อย่างสม่ำเสมอ นอกจากนี้ยังมีวิธีหาลูกเต๋าฟรีในเกมเพิ่มเติม เช่น การล็อกอินรับของรางวัลประจำวัน และการทำภารกิจด่วน Quick Wins ให้สำเร็จ",
+   "meta": "",
+   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2024/01/monopoly-go-free-dice-00.jpg",
+   "published": "2026-12-25T20:01:03+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.androidcentral.com/gaming/325-million-people-have-access-to-this-little-used-free-game-library-and-its-the-perfect-android-antidote-to-holiday-boredom",
+   "url": "https://www.androidcentral.com/gaming/325-million-people-have-access-to-this-little-used-free-game-library-and-its-the-perfect-android-antidote-to-holiday-boredom",
+   "name": "Android Central",
+   "badge": "Android Central",
+   "group": "androidcentral",
+   "headline": "มัดรวมเกม Android น่าเล่นจากคลังเน็ตฟลิกซ์",
+   "summary": "บทความนี้แนะนำเกมมือถือ Android คุณภาพเยี่ยมที่รวมอยู่ในแพ็กเกจสมาชิก Netflix ซึ่งสามารถดาวน์โหลดได้ฟรีผ่าน Google Play Store โดยมีเกมหลากหลายแนวให้เลือกเล่น เช่น เกมไขปริศนา Arranger และ Cozy Grove: Camp Spirit เกมแนวเซอร์ไววัลสุดโคซี่ นอกจากนี้ยังมีเกมที่รองรับการเล่นด้วยจอยคอนโทรลเลอร์ภายนอกเพื่อความสนุกยิ่งขึ้น เช่น Dead Cells, TMNT: Shredder’s Revenge และ Street Fighter 4 Championship Edition รวมถึงเกมเด่นอย่าง The Electric State: Kid Cosmo เกมย้อนยุคแนวสไตล์แซลด้าที่ทำออกมาได้น่าประทับใจ ช่วยแก้เบื่อในช่วงวันหยุดได้เป็นอย่างดีโดยไม่ต้องจ่ายเงินเพิ่ม",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/o3LSJSHydyv58pWeVSdDGm-1920-80.png",
+   "published": "2026-12-25T19:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/monopoly-go/free-dice/",
+   "url": "https://www.pocketgamer.com/monopoly-go/free-dice/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "แจกลิงก์รับลูกเต๋าฟรีประจำวันเกม Monopoly Go",
+   "summary": "เกมมือถือแนวบอร์ดเกมยอดฮิต Monopoly Go จากผู้พัฒนา Scopely แจกสิทธิพิเศษลิงก์รับลูกเต๋าและแพ็กสติ๊กเกอร์ฟรีทุกวันเพื่อให้ผู้เล่นอัปเกรดกระดานได้เร็วขึ้น ผู้เล่นต้องมีเลเวล Net Worth Gallery ถึงระดับ 15 และเชื่อมต่อบัญชี Facebook จึงจะสามารถกดรับลิงก์ฟรีเหล่านี้ได้ ลิงก์แจกฟรีดังกล่าวปลอดภัยและแจกโดยผู้พัฒนาโดยตรง แต่จะมีอายุการใช้งานจำกัดเพียงไม่กี่วันเท่านั้น เหมาะสำหรับผู้เล่นที่ต้องการทุ่นค่าใช้จ่ายและต้องการหมุนลูกเต๋าเพิ่มขึ้นในเกม",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-35270-1681285191/monopoly-go-ios-android-launch-cover.jpg",
+   "published": "2026-12-25T14:55:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/bingo-blitz/free-credits/",
+   "url": "https://www.pocketgamer.com/bingo-blitz/free-credits/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "แจกลิงก์รับเครดิตฟรีประจำวันเกม Bingo Blitz",
+   "summary": "เกมมือถือแนวบิงโกชื่อดัง Bingo Blitz มีการแจกลิงก์เครดิตฟรีทุกวันเพื่อช่วยให้ผู้เล่นเพลิดเพลินกับเกมได้นานขึ้นโดยไม่ต้องใช้เงินจริง ผู้เล่นสามารถรับเครดิตฟรีได้ผ่านช่องทางโซเชียลมีเดียหลักอย่าง Facebook และเว็บไซต์ทางการของผู้พัฒนา รวมถึงการใช้ฟีเจอร์รหัสเพื่อนและทำมินิเกมภายในเกม ผู้พัฒนาได้เตือนให้ระวังเว็บไซต์ภายนอกที่แอบอ้างแจกเครดิตฟรีเพื่อความปลอดภัยของบัญชีผู้เล่น เหมาะสำหรับแฟนเกมบิงโกที่ต้องการสะสมไอเทมฟรี",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/ra-96137-1701168380/bingoblitz-artwork.jpg",
+   "published": "2026-12-25T14:01:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/solitaire-grand-harvest/free-coins/",
+   "url": "https://www.pocketgamer.com/solitaire-grand-harvest/free-coins/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "แจกลิงก์รับเหรียญฟรีประจำวันเกม Solitaire Grand Harvest",
+   "summary": "เกมมือถือ Solitaire Grand Harvest จัดทำลิงก์แจกเหรียญฟรีอัปเดตทุกวันเพื่อให้ผู้เล่นนำไปใช้ดำเนินความคืบหน้าภายในเกม เนื่องจากเหรียญมีความจำเป็นอย่างมากในการเล่นและการคูณรางวัล ผู้เล่นเพียงแค่ติดตั้งเกมและเข้าสู่ระบบไว้ จากนั้นคลิกที่ลิงก์แจกฟรีประจำวันเพื่อรับเหรียญเข้าบัญชีทันที ลิงก์แจกฟรีเหล่านี้จะมีอายุการใช้งานเพียงวันเดียว ผู้เล่นจึงควรเข้ามาตรวจสอบและกดรับสิทธิ์อย่างสม่ำเสมอเพื่อไม่ให้พลาดของรางวัล",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-36520-1720187095/solitaire-grand-harvest-in-game-screenshot.jpg",
+   "published": "2026-12-25T13:48:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/coin-master/free-spins/",
+   "url": "https://www.pocketgamer.com/coin-master/free-spins/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "แจกลิงก์รับสปินและเหรียญฟรีประจำวันเกม Coin Master",
+   "summary": "เกมมือถือยอดฮิตผสมผสานระบบสล็อต Coin Master แจกลิงก์รับฟรีสปินและเหรียญรางวัลประจำวันผ่านหน้าเพจ Facebook อย่างเป็นทางการ ผู้เล่นจำเป็นต้องมีบัญชี Facebook และเชื่อมต่อกับตัวเกมจึงจะสามารถกดรับรางวัลได้ ลิงก์แจกฟรีแต่ละรายการจะมีอายุการใช้งานเพียงสามวันเท่านั้น นอกจากนี้ผู้เล่นยังสามารถหาฟรีสปินเพิ่มได้จากการติดตามโซเชียลมีเดียอื่น ๆ หรือชวนเพื่อนมาเล่นเกมเพื่อรับสิทธิ์ 40 สปินต่อคน เหมาะสำหรับผู้เล่นที่ต้องการสะสมไอเทมไปต่อยอดในเกมโดยไม่ต้องเสียเงิน",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-31930-1611427130/coin%20master%20ios%20android%20free%20spins.jpg",
+   "published": "2026-12-25T13:30:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pockettactics.com/bingo-blitz/free",
+   "url": "https://www.pockettactics.com/bingo-blitz/free",
+   "name": "Pocket Tactics",
+   "badge": "Pocket Tactics",
+   "group": "pockettactics",
+   "headline": "แจกเครดิตฟรี Bingo Blitz เดือนธันวาคม 2026",
+   "summary": "บทความนี้รวบรวมลิงก์แจกเครดิตฟรีและเหรียญรางวัลประจำวันสำหรับเกมมือถือ Bingo Blitz เพื่อให้ผู้เล่นรับไอเทมได้ต่อเนื่องเมื่อเครดิตหมด ผู้เล่นสามารถกดรับสิทธิ์ผ่านลิงก์รายวันโดยต้องติดตั้งเกมหรือเข้าสู่ระบบ Facebook ไว้ก่อน นอกจากนี้ยังมีวิธีหาเครดิตเพิ่มในเกม เช่น การร่วมกิจกรรมบนหน้า Facebook ของเกมและการทำความรู้จักเพื่อนใหม่เพื่อส่งของขวัญให้กัน เหมาะสำหรับผู้เล่นที่ต้องการเล่นเกมแนวโซเชียลนี้ได้ยาวๆ แบบไม่ต้องเสียเงิน",
+   "meta": "",
+   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2023/01/bingo-blitz-free-1.jpg",
+   "published": "2026-12-25T09:04:42+07:00",
+   "translated": true
+  }
+ ]
+}

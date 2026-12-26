@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Red Dot Design Award ภาษาไทย</title>
+    <link>https://www.red-dot.org/magazine</link>
+    <description>สรุปข่าวรางวัลออกแบบ Red Dot ผลงานที่ได้รางวัล และบทสัมภาษณ์นักออกแบบ เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 26 Dec 2026 13:09:19 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/reddot.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Red Dot] สรุปภาพรวมและผลงานเด่นจากเวที Red Dot Award ประจำปี 2026</title>
+      <link>https://www.red-dot.org/magazine/red-dot-year-in-review-2026</link>
+      <guid isPermaLink="false">https://www.red-dot.org/magazine/red-dot-year-in-review-2026</guid>
+      <pubDate>Mon, 21 Dec 2026 21:27:20 +0700</pubDate>
+      <description>&lt;p&gt;บทความนี้สรุปภาพรวมการประกวดออกแบบระดับโลก Red Dot Award ประจำปี 2026 ที่มีการตัดสินผลงานจาก 61 ประเทศทั่วโลกโดยคณะกรรมการผู้เชี่ยวชาญจาก 19 ประเทศ งานประกาศรางวัลจัดขึ้นที่ Aalto Theater ในเมือง Essen ประเทศเยอรมนี เพื่อมอบรางวัลให้กับผลงานและนักออกแบบในหลายสาขา ไฮไลต์สำคัญคือการมอบรางวัลเกียรติยศ Red Dot: Design Team of the Year 2026 ให้แก่ Epson Design จากผลงานที่ผสานความแม่นยำทางเทคโนโลยีเข้ากับการออกแบบที่เน้นมนุษย์เป็นศูนย์กลาง ภายใต้ปรัชญา Sho-Sho-Sei ของญี่ปุ่นที่เน้นความกะทัดรัดและมีประสิทธิภาพสูง การตัดสินในปีนี้เน้นการประเมินจากดีไซน์ ฟังก์ชัน คุณค่าในการใช้งาน และระดับของนวัตกรรม&lt;/p&gt;&lt;p&gt;ที่มา: Red Dot&lt;/p&gt;</description>
+      <enclosure url="https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261216_Jahresrueckblick_2026/2026_Header_Jahresrueckblick_fin.jpg" type="image/png" length="0" />
+      <media:content url="https://www.red-dot.org/fileadmin/bilder/Webnews_PMs/2026/20261216_Jahresrueckblick_2026/2026_Header_Jahresrueckblick_fin.jpg" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>
