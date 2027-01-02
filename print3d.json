@@ -1,0 +1,440 @@
+{
+ "version": 1,
+ "source": "print3d",
+ "title": "ข่าววงการ 3D Printing และการปั้นโมเดล 3 มิติ ภาษาไทย",
+ "description": "สรุปข่าวเครื่องพิมพ์ 3 มิติ วัสดุ เทคนิค และโปรแกรมปั้น/สร้างโมเดล (Blender, ZBrush ฯลฯ) จากสำนักข่าวต่างประเทศ เป็นภาษาไทย",
+ "updated": "2027-01-02T13:39:34+07:00",
+ "groups": [
+  {
+   "id": "3dpi",
+   "label": "3D Printing Industry"
+  },
+  {
+   "id": "3dprintcom",
+   "label": "3DPrint.com"
+  },
+  {
+   "id": "tomshw",
+   "label": "Tom's Hardware"
+  },
+  {
+   "id": "voxelmatters",
+   "label": "VoxelMatters"
+  },
+  {
+   "id": "3dnatives",
+   "label": "3Dnatives"
+  },
+  {
+   "id": "prusa",
+   "label": "Prusa Blog"
+  },
+  {
+   "id": "hackaday",
+   "label": "Hackaday"
+  },
+  {
+   "id": "bambulab",
+   "label": "Bambu Lab Blog"
+  },
+  {
+   "id": "elegoo",
+   "label": "Elegoo"
+  },
+  {
+   "id": "blendernation",
+   "label": "BlenderNation"
+  },
+  {
+   "id": "blender",
+   "label": "Blender.org"
+  },
+  {
+   "id": "80lv",
+   "label": "80 Level"
+  },
+  {
+   "id": "creativebloq",
+   "label": "Creative Bloq"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
+   "url": "https://80.lv/articles/creating-a-procedural-forest-creature-in-houdini-blender/",
+   "name": "80 Level",
+   "badge": "80 Level",
+   "group": "80lv",
+   "headline": "เบื้องหลังการสร้างสัตว์ป่าด้วย Houdini และ Blender",
+   "summary": "บทสัมภาษณ์ Oleg Mendelson ศิลปิน CG และ VFX อิสระเกี่ยวกับโปรเจกต์สร้างสัตว์ประหลาดในป่าด้วยวิธีพรอซีดิวรัล แทนการปั้นโมเดลแบบปกติ เริ่มต้นสร้างจากกระดูกโครงสร้างแล้วประกอบร่างขึ้นมาทีละส่วนโดยไม่ได้ใช้การ sculpt โมเดลเลยแม้แต่น้อย ใช้ Vellum จำลองเชือกและสิ่งสกปรกในโปรแกรม Houdini พร้อมทั้งทำก้านและฉากสภาพแวดล้อมโดยเน้นกระบวนการทำงานที่เรียบง่ายแต่ได้ผลลัพธ์สูง เหมาะสำหรับผู้ที่สนใจการสร้างโมเดลตัวละครและระบบจำลองภาพเคลื่อนไหวขั้นสูง งานนี้เริ่มต้นจากการทำเป็นโปรเจกต์ฝึกฝนส่วนตัวเพื่อทดลองสร้าง ไปจนถึงขั้นตอนการทำอนิเมชั่นและเรนเดอร์ภาพช็อตเดียวจบ",
+   "meta": "",
+   "image": "https://cdn.80.lv/api/upload/post/42780/images/6b2e4c9b8cb3e/cover_800x800.jpg",
+   "published": "2027-01-02T02:17:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2027/01/01/charmorph-0-4-3-and-vitruvian-2-0-released/",
+   "url": "https://www.blendernation.com/2027/01/01/charmorph-0-4-3-and-vitruvian-2-0-released/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "อัปเดต CharMorph 0.4.3 และ Vitruvian 2.0 สำหรับ Blender",
+   "summary": "The Blender Character Project ได้ปล่อยอัปเดต CharMorph เวอร์ชัน 0.4.3 และตัวละคร Vitruvian 2.0 แบบโอเพนซอร์สฟรี การอัปเดตนี้ช่วยเพิ่มความเร็วในการปรับแต่งและประกอบตัวละครโพลีกอนสูง พร้อมเพิ่มรองรับเส้นผมแบบ hair curves ควบคู่ไปกับระบบ particle hair แบบเดิม นักปั้นโมเดลและผู้ใช้งาน Blender สามารถดาวน์โหลดไปใช้งานได้ฟรีเพื่อช่วยให้การสร้างและปรับแต่งตัวละครทำได้รวดเร็วยิ่งขึ้น",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/SirenBN-800x450.png.webp",
+   "published": "2027-01-01T23:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
+   "url": "https://www.tomshardware.com/desktops/pc-building/modder-builds-real-life-kfc-console-gaming-pc-inside-a-7-5l-air-fryer-rtx-5050-blower-mod-keeps-fried-chicken-at-44-6c-during-30-minutes-of-cyberpunk-2077",
+   "name": "Tom's Hardware",
+   "badge": "Tom's Hardware",
+   "group": "tomshw",
+   "headline": "ม็อดเดอร์ประกอบพีซีเกมมิ่งในหม้อทอดไร้น้ำมันพร้อมอุ่นไก่ KFC",
+   "summary": "ม็อดเดอร์นำหม้อทอดไร้น้ำมันขนาด 7.5 ลิตรมาดัดแปลงเป็นเคสคอมพิวเตอร์เกมมิ่งที่สามารถใช้งานเล่นเกมได้จริง โดยติดตั้งเมนบอร์ด Mini ITX, ซีพียู Intel Core i9-12900K และการ์ดจอ Nvidia GeForce RTX 5050 ที่ปรับแต่งพัดลมเป่า ระบบระบายความร้อนถูกออกแบบให้เป่าลมร้อนลงไปในช่องใส่ไก่ ช่วยรักษาอุณหภูมิของไก่ให้ยังคงอุ่นอยู่ที่ราว 44.6 องศาเซลเซียสขณะเล่นเกม ผลงานนี้เป็นโปรเจกต์สนุกสนานของผู้ชื่นชอบการทำฮาร์ดแวร์ DIY และการพิมพ์ 3 มิติชิ้นส่วนท่อลม",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/EF2yPMnNhPeRZwq8f93mk8-1920-80.jpg",
+   "published": "2027-01-01T22:24:15+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.creativebloq.com/deals/with-up-to-usd400-off-at-creality-2027-is-the-year-to-finally-take-up-3d-printing",
+   "url": "https://www.creativebloq.com/deals/with-up-to-usd400-off-at-creality-2027-is-the-year-to-finally-take-up-3d-printing",
+   "name": "Creative Bloq",
+   "badge": "Creative Bloq",
+   "group": "creativebloq",
+   "headline": "Creality จัดโปรโมชันลดราคาเครื่องพิมพ์ 3 มิติรับปีใหม่",
+   "summary": "Creality จัดงานเซลรับปีใหม่ลดราคาเครื่องพิมพ์ 3 มิติสูงสุดถึง 400 ดอลลาร์ โดยมีรุ่นเด่นอย่าง Sparkx i7 Color Combo สำหรับพิมพ์หลายสีราคาเริ่มต้นที่ 359 ดอลลาร์ และ K2 Plus Combo เครื่องพิมพ์ขนาดใหญ่ที่ลดเหลือ 1,099 ดอลลาร์ พร้อมฟีเจอร์ปรับระดับเตียงอัตโนมัติและหัวฉีด Sprite 2 นอกจากนี้ยังมีเครื่องสแกน 3 มิติ Raptor ที่รองรับการสแกนวัตถุสีดำและผิวโลหะ เหมาะสำหรับผู้เริ่มต้นและมืออาชีพที่ต้องการอัปเกรดอุปกรณ์",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/R7TbfztoP96WkFUo4kKhTm-1920-80.jpg",
+   "published": "2027-01-01T22:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700/",
+   "url": "https://3dprintingindustry.com/news/titomic-to-supply-20-more-cold-spray-systems-for-repairs-in-ukraine-290700/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "Titomic ส่งระบบพ่นเย็นโลหะเพิ่ม 20 ชุดซ่อมแซมยุทโธปกรณ์ในยูเครน",
+   "summary": "บริษัท Titomic ผู้ให้บริการเทคโนโลยีการผลิตadditive manufacturing โลหะระดับอุตสาหกรรม เตรียมส่งเครื่องพ่นเย็นรุ่น TKF 523 จำนวน 20 ชุดไปยังยูเครนในปี 2027 ภายใต้มูลค่า 2.2 ล้านดอลลาร์ เทคโนโลยีนี้ใช้กระบวนการรวมอนุภาคโลหะเข้าด้วยกันโดยไม่ต้องหลอมละลาย ช่วยให้สามารถซ่อมแซมชิ้นส่วนโลหะและผสานโลหะต่างชนิดกันได้โดยไม่ต้องรอเปลี่ยนอะไหล่ใหม่ ช่วยลดเวลาในการซ่อมบำรุงเครื่องจักรและอุปกรณ์ภาคสนาม",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/T-Blog-Post-Image-TKF523-Rugged-360x240.jpg",
+   "published": "2027-01-01T20:56:47+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/northwestern-engineers-3d-print-self-sensing-artificial-muscles-in-one-step-290758/",
+   "url": "https://3dprintingindustry.com/news/northwestern-engineers-3d-print-self-sensing-artificial-muscles-in-one-step-290758/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "วิศวกร Northwestern พัฒนาการพิมพ์ 3 มิติกล้ามเนื้อเทียม",
+   "summary": "ทีมนักวิจัยจาก Northwestern University พัฒนากรรมวิธีพิมพ์ 3 มิติกล้ามเนื้อเทียมที่สามารถขึ้นรูปชั้นเปลือกซิลิโคนและแก้วเหลวอิเล็กโทรดได้ในขั้นตอนเดียว เส้นใยโปร่งใสนี้สามารถยืด หด และงอได้เมื่อได้รับแรงดันไฟฟ้า พร้อมทั้งสามารถตรวจจับการเคลื่อนไหวของตัวเองได้ งานนี้ช่วยลดขั้นตอนการผลิตแบบเดิมที่ซับซ้อน และเปิดโอกาสให้นำไปใช้สร้างหุ่นยนต์อ่อนตัวหรืออุปกรณ์ชีวการแพทย์ใต้น้ำได้",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/Screenshot-2026-12-24-at-12.02.56-360x240.jpg",
+   "published": "2027-01-01T20:50:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/",
+   "url": "https://3dprintingindustry.com/news/anthropic-launches-claude-3d-builds-to-turn-text-prompts-into-3d-printable-models-290761/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "Anthropic เปิดตัว Claude 3D Builds แปลงข้อความเป็นโมเดล 3 มิติ",
+   "summary": "Anthropic เปิดตัวเครื่องมือเบต้า Claude 3D Builds สำหรับสมาชิกแพลตฟอร์ม Claude เพื่อแปลงคำอธิบายข้อความ ภาพร่าง หรือไฟล์ CAD ให้เป็นโมเดล 3 มิติพร้อมพิมพ์ได้ทันที เครื่องมือนี้ช่วยจำลองฟิสิกส์ ทดสอบความเค้น และสร้างรายการชิ้นส่วนพร้อมคู่มือประกอบ รองรับการส่งออกไฟล์สกุล STL, 3MF และ STEP ช่วยให้ผู้ใช้งานสามารถออกแบบชิ้นงานสำหรับพิมพ์ 3 มิติหรือตัดเลเซอร์ได้ง่ายโดยไม่ต้องมีความรู้ด้าน CAD เชิงลึก",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/5f8e43799282d455ccef48b076d757967e30734d-360x240.jpg",
+   "published": "2027-01-01T20:40:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/rit-researchers-map-bioink-performance-to-pave-the-way-for-3d-bioprinted-skin-prosthetics-and-organs-290522/",
+   "url": "https://3dprintingindustry.com/news/rit-researchers-map-bioink-performance-to-pave-the-way-for-3d-bioprinted-skin-prosthetics-and-organs-290522/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "RIT วิจัยการทำงานไฮโดรเจลเพื่อปูทางสู่การพิมพ์ 3 มิติชีวภาพ",
+   "summary": "นักวิจัยจาก Rochester Institute of Technology กำลังทดสอบและเก็บข้อมูลพฤติกรรมของวัสดุไฮโดรเจลในงานพิมพ์ 3 มิติชีวภาพ เพื่อสร้างฐานข้อมูลสำหรับพัฒนาการพิมพ์ผิวหนัง เทียม และเนื้อเยื่ออวัยวะในอนาคต ทีมงานมุ่งแก้ปัญหาความแม่นยำในการพิมพ์บนพื้นผิวโค้งและไม่เรียบของร่างกายมนุษย์ งานนี้เป็นประโยชน์อย่างยิ่งในการพัฒนาเครื่องมือทางการแพทย์และชีวเวชศาสตร์",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/1795552414712-360x240.jpeg",
+   "published": "2027-01-01T20:30:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339521/additive-manufacturing-2027-inflection-point-part-1-data-rich-and-margin-poor/",
+   "url": "https://3dprint.com/339521/additive-manufacturing-2027-inflection-point-part-1-data-rich-and-margin-poor/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "ทิศทางอุตสาหกรรม Additive Manufacturing และการใช้เครื่องพิมพ์เดสก์ท็อป",
+   "summary": "บทวิเคราะห์อุตสาหกรรม Additive Manufacturing ปี 2027 แนะนำให้ธุรกิจต่างๆ ทดลองใช้งานฟาร์มเครื่องพิมพ์ 3 มิติแบบเดสก์ท็อปเพื่อประเมินผลกระทบต่อธุรกิจ ตลาดกำลังเปลี่ยนแปลงด้วยเครื่องพิมพ์ราคาประหยัด วัสดุใหม่ที่มีประสิทธิภาพสูง และระบบประมวลผลหลังการพิมพ์อัตโนมัติ การนำเซ็นเซอร์ การสแกน 3 มิติ และซอฟต์แวร์วิเคราะห์ข้อมูลมาใช้ร่วมกันจะช่วยเพิ่มความคุ้มค่าและความเร็วในการผลิตชิ้นงาน",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2024/11/IMG_6842-scaled.jpeg",
+   "published": "2027-01-01T20:00:25+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2027/01/01/led-sign-lightbox-maker-type-a-word-or-load-an-svg-in-blender-and-get-printable-led-channel-letters-with-the-strip-and-power-plan/",
+   "url": "https://www.blendernation.com/2027/01/01/led-sign-lightbox-maker-type-a-word-or-load-an-svg-in-blender-and-get-printable-led-channel-letters-with-the-strip-and-power-plan/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "add-on Blender สร้างป้ายไฟ LED และตัวอักษร 3 มิติพร้อมพิมพ์",
+   "summary": "LED Sign & Lightbox Maker เป็น add-on สำหรับโปรแกรม Blender ที่ช่วยให้ผู้ใช้งานพิมพ์คำสั่ง พิมพ์ข้อความ หรือโหลดไฟล์ SVG เพื่อสร้างป้ายไฟ LED และกล่องไฟแบบพร้อมพิมพ์ 3 มิติหรือตัดเลเซอร์ได้ทันที ระบบจะสร้างแผ่นหลัง ผนังกล่อง และตัวกระจายแสงตามขนาดมิลลิเมตรที่กำหนด พร้อมทั้งคำนวณแผนผังความยาวของแถบไฟ LED และแหล่งจ่ายไฟให้โดยอัตโนมัติ รองรับการทำงานแบบ live ที่สามารถปรับแก้ขนาดและข้อความได้ตลอดเวลา ผ่านการทดสอบบน Blender เวอร์ชัน 4.2 LTS และ 5.2 LTS",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/led-sign-maker-800x450.jpg.webp",
+   "published": "2027-01-01T19:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-november-2026-290913/",
+   "url": "https://3dprintingindustry.com/news/3d-printing-industry-review-of-the-year-november-2026-290913/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "สรุปข่าวอุตสาหกรรมพิมพ์ 3 มิติเดือนพฤศจิกายน 2026",
+   "summary": "รายงานสรุปเหตุการณ์ในวงการพิมพ์ 3 มิติอุตสาหกรรมระบุถึงการสั่งซื้อเครื่องพิมพ์โลหะรุ่น EOS M4 ONYX จำนวนมากถึง 200 เครื่องโดย VulcanForms เพื่อขยายกำลังการผลิต สะท้อนให้เห็นถึงความต้องการที่เติบโตขึ้นในภาคส่วนเซมิคอนดักเตอร์และพลังงาน พร้อมกับการแข่งขันของเทคโนโลยีเครื่องพิมพ์โลหะและการปรับตัวของห่วงโซ่อุปทานในการผลิตชิ้นส่วนอุตสาหกรรม",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/The-view-from-the-Palace-of-Westminster.-Photo-by-Michael-Petch-360x240.jpg",
+   "published": "2027-01-01T18:30:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+   "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+   "name": "Hackaday",
+   "badge": "Hackaday",
+   "group": "hackaday",
+   "headline": "Blendy แอปพลิเคชัน CAD สำหรับใช้งานบนระบบ Android",
+   "summary": "Blendy.app เป็นแอปพลิเคชัน CAD ฟรีสำหรับโทรศัพท์มือถือและแท็บเล็ต Android ที่พัฒนาขึ้นเพื่อใช้งานแบบออฟไลน์โดยไม่ต้องพึ่งอินเทอร์เน็ตหรือบัญชีออนไลน์ เหมาะสำหรับผู้เริ่มต้นเรียนรู้ทักษะการสร้างสรรค์งาน Maker แอปนี้รองรับการสร้างรูปทรงเรขาคณิต (CSG) การลงสี และการปั้นโมเดล พร้อมทั้งสามารถส่งออกไฟล์เป็นสกุล 3MF เพื่อนำไปเข้าโปรแกรม slicer และพิมพ์ 3 มิติได้ทันที",
+   "meta": "",
+   "image": "https://hackaday.com/wp-content/uploads/2026/12/blendy_montage.png",
+   "published": "2027-01-01T16:00:28+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2027/01/01/break-a-wall-only-where-it-gets-hit/",
+   "url": "https://www.blendernation.com/2027/01/01/break-a-wall-only-where-it-gets-hit/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "บทสอนฟรีวิธีทำเอฟเฟกต์แตกกำแพงเฉพาะจุดกระทบใน Blender",
+   "summary": "Fabian แจกฉากและบทสอนฟรีสำหรับการทำเอฟเฟกต์แตกกำแพงเฉพาะบริเวณที่วัตถุพุ่งชน โดยใช้เครื่องมือ Cell Fracture และระบบ rigid bodies ในโปรแกรม Blender ตั้งค่าชิ้นส่วนเล็กๆ บริเวณจุดกระทบและชิ้นส่วนใหญ่รอบข้าง พร้อมทั้งมี add-on ชื่อ Impact สำหรับช่วยทำเอฟเฟกต์ลักษณะเดียวกันผ่านแผงควบคุม ผู้สนใจสามารถดาวน์โหลดไฟล์ตัวอย่างและขั้นตอนการทำไปใช้งานได้ฟรี",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/blendernation1-800x450.jpg.webp",
+   "published": "2027-01-01T15:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprintingindustry.com/news/elegoo-to-launch-saturn-5-ultra-resin-3d-printer-at-ces-2027-290696/",
+   "url": "https://3dprintingindustry.com/news/elegoo-to-launch-saturn-5-ultra-resin-3d-printer-at-ces-2027-290696/",
+   "name": "3D Printing Industry",
+   "badge": "3D Printing Industry",
+   "group": "3dpi",
+   "headline": "ELEGOO เตรียมเปิดตัวเครื่องพิมพ์ 3 มิติ Saturn 5 Ultra ในงาน CES 2027",
+   "summary": "บริษัท ELEGOO เตรียมเปิดตัว Saturn 5 Ultra เครื่องพิมพ์ 3 มิติประเภท resin บนเดสก์ท็อปรุ่นล่าสุด ในงาน CES 2027 ที่ลาสเวกัสวันที่ 6 มกราคม 2027 นี้ ไฮไลต์สำคัญคือการเพิ่มระบบจัดการ resin อัจฉริยะที่คอยตรวจสอบระดับวัสดุและเติมอัตโนมัติ พร้อมกันนี้ยังมีการเปิดตัว Centauri X Ultra ซึ่งเป็นเครื่องพิมพ์แบบ FDM ที่เปลี่ยนหัวฉีดได้ 4 หัวอิสระเพื่อลดการสูญเสียวัสดุเมื่อเปลี่ยนสี สำหรับคนที่พิมพ์งานที่บ้านช่วยให้ใช้งานและบำรุงรักษาได้ง่ายขึ้น แต่ยังไม่มีการประกาศราคาและสเปกเต็มรูปแบบในประกาศนี้ ข้อมูลจากต้นทางมีจำกัด",
+   "meta": "",
+   "image": "https://3dprintingindustry.com/app/uploads/2026/12/assets_MS2057669_000001_20261222041309EST_image_1-360x240.jpeg",
+   "published": "2027-01-01T13:28:44+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/",
+   "url": "https://www.blendernation.com/2026/12/31/blender-annual-fundaiser-e270000-raised/",
+   "name": "BlenderNation",
+   "badge": "BlenderNation",
+   "group": "blendernation",
+   "headline": "กองทุน Blender ปิดระดมทุนประจำปีสำเร็จด้วยยอดเงิน 270,000 ยูโร",
+   "summary": "มูลนิธิ Blender ปิดแคมเปญระดมทุนประจำปีลงอย่างเป็นทางการโดยใช้เวลาเพียง 35 วัน ผู้ใช้งาน Blender เกือบ 20,000 คนทั่วโลกร่วมกันบริจาคเงินรวมได้ 270,000 ยูโร เพื่อสนับสนุนการพัฒนาโปรแกรมในปี 2027 เงินสนับสนุนนี้ช่วยให้โปรแกรมปั้นโมเดล 3 มิติระดับโลกยังคงใช้งานได้ฟรีสำหรับทุกคน ทั้งมือใหม่ ศิลปินอิสระ และสตูดิโอสร้างภาพยนตร์ ผู้ที่ชื่นชอบการปั้นโมเดล 3 มิติจะได้ประโยชน์โดยตรงจากการที่โปรแกรมพัฒนาอย่างต่อเนื่องโดยไม่มีค่าใช้จ่าย",
+   "meta": "",
+   "image": "https://www.blendernation.com/wp-content/uploads/2026/12/fundraiser-results-800x450.jpg.webp",
+   "published": "2027-01-01T03:00:55+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale",
+   "url": "https://www.tomshardware.com/3d-printing/get-44-percent-off-an-anycubic-kobra-4-3d-printer-with-a-four-color-filament-unit-now-usd279-snap-up-this-entry-level-printer-deal-in-a-limited-time-new-year-sale",
+   "name": "Tom's Hardware",
+   "badge": "Tom's Hardware",
+   "group": "tomshw",
+   "headline": "Anycubic Kobra 4 Combo ลดราคาเหลือ 279 ดอลลาร์",
+   "summary": "Anycubic จัดโปรโมชันลดราคาเครื่องพิมพ์ 3 มิติรุ่น Kobra 4 Combo เหลือเพียง 279.99 ดอลลาร์ พร้อมชุดพิมพ์ 4 สี ACE 2 Pro ที่รองรับการโหลด filament ได้พร้อมกัน 4 หลอดทันที ตัวเครื่องมีขนาดพื้นที่พิมพ์ 260 x 260 x 260 mm รองรับวัสดุ PLA, PETG และ TPU มีระบบปรับระดับเตียงอัตโนมัติ กล้อง 720p ตรวจจับความผิดพลาดด้วย AI และพิมพ์ได้เร็วสูงสุด 600 mm/s เหมาะสำหรับผู้เริ่มต้นพิมพ์ 3 มิติที่บ้าน โปรโมชันนี้มีผลถึงวันที่ 4 มกราคมนี้",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/gSgXhuVV8jtqaKCQxv9SaW-1920-80.jpg",
+   "published": "2026-12-31T21:43:40+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/335926/autonomous-warfare-part-2-combined-arms-without-arms/",
+   "url": "https://3dprint.com/335926/autonomous-warfare-part-2-combined-arms-without-arms/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "เจาะลึกอนาคตสงครามไร้คนขับและการใช้โดรนร่วมกับการพิมพ์ 3 มิติ",
+   "summary": "บทความวิเคราะห์การใช้ระบบอัตโนมัติและโดรนในสมรภูมิรบยุคใหม่ ซึ่งเชื่อมโยงกับการผลิตชิ้นส่วนด้วยการพิมพ์ 3 มิติในปริมาณมาก เช่น ส่วนประกอบโดรนและชิ้นส่วนจรวด เทยุทธวิธีทหารราบแบบดั้งเดิมเปลี่ยนไปเป็นการประสานงานกันระหว่างโดรนลาดตระเวน โดรน FPV ยานยนต์ภาคพื้นดินไร้คนขับ (UGV) และระบบสงครามอิเล็กทรอนิกส์ กองทัพยูเครนได้พิสูจน์ความสำเร็จในการใช้โดรนขนส่ง UGV ข้ามแนวรบเพื่อโจมตีจุดยุทธศาสตร์ของศัตรู โดยลดความเสี่ยงในการสูญเสียชีวิตของทหารราบ แนวโน้มนี้ชี้ให้เห็นว่าสงครามยุคใหม่อาจพึ่งพาหุ่นยนต์และระบบอัตโนมัติเกือบทั้งหมด",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/10/warfare2.png",
+   "published": "2026-12-31T20:30:01+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339022/top-10-3dprint-com-stories-of-2026/",
+   "url": "https://3dprint.com/339022/top-10-3dprint-com-stories-of-2026/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "สรุป 10 ข่าวเด่นวงการพิมพ์ 3 มิติประจำปี 2026 โดย 3DPrint.com",
+   "summary": "เว็บไซต์ 3DPrint.com รวบรวม 10 ข่าวยอดนิยมประจำปี 2026 ซึ่งสะท้อนการเติบโตของเครื่องพิมพ์ 3 มิติเดสก์ท็อป การผลิตทางทหาร และอุตสาหกรรมโลหะ ไฮไลท์สำคัญประกอบด้วยการที่ VulcanForms สั่งซื้อเครื่องพิมพ์ EOS M4 ONYX ถึง 200 เครื่อง, การเปิดตัวเครื่องพิมพ์ Monolith One ของ Divergent, การเติบโตของตลาดบริการการพิมพ์, และความท้าทายทางกฎหมายเกี่ยวกับข้อจำกัดในการพิมพ์ชิ้นส่วนอาวุธในรัฐวอชิงตัน นอกจากนี้ Bambu Lab ยังคงเติบโตอย่างโดดเด่นในฐานะบริษัทเครื่องพิมพ์ 3 มิติรายใหญ่ที่สุดในตลาดปัจจุบัน",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/06/System_EOS_M4_ONY_Front_w_noBG_web_169@2.37a91eea-1024x576.webp",
+   "published": "2026-12-31T20:00:23+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://blog.bambulab.com/lets-make-it-fund-toast-2026-a-year-measured-in-makers/",
+   "url": "https://blog.bambulab.com/lets-make-it-fund-toast-2026-a-year-measured-in-makers/",
+   "name": "Bambu Lab Blog",
+   "badge": "Bambu Lab Blog",
+   "group": "bambulab",
+   "headline": "Bambu Lab สรุปผลงานโครงการ Let's Make It Fund สนับสนุนเมกเกอร์ทั่วโลก",
+   "summary": "โครงการ Let's Make It Fund ของ Bambu Lab เผยผลงานตลอดปี 2026 ที่ผ่านมา โดยได้สนับสนุนไอเดียและโปรเจกต์จากเมกเกอร์ทั่วโลกมากกว่า 100 โครงการ ครอบคลุมตั้งแต่งานวิจัยชั้นบรรยากาศ อุปกรณ์การบินอวกาศ หุ่นยนต์ ไปจนถึงเครื่องมือช่วยเหลือผู้พิการ มีผู้สนใจส่งใบสมัครเข้ามามากกว่า 3,000 โครงการ โครงการนี้มอบเงินทุนสนับสนุนสูงสุดถึง 300,000 ดอลลาร์ พร้อมทั้งสนับสนุนเครื่องพิมพ์ 3 มิติ filament และความช่วยเหลือด้านวิศวกรรมสำหรับไอเดียที่ยอดเยี่ยม โดยเปิดรับสมัครตลอดทั้งปีเพื่อให้ครีเอเตอร์สามารถเปลี่ยนไอเดียให้กลายเป็นจริงได้",
+   "meta": "",
+   "image": "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/Frame-2147227002--1-.jpg",
+   "published": "2026-12-31T20:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://blog.bambulab.com/emanuel-lugo-and-the-arcane-arm-that-actually-plays-slots/",
+   "url": "https://blog.bambulab.com/emanuel-lugo-and-the-arcane-arm-that-actually-plays-slots/",
+   "name": "Bambu Lab Blog",
+   "badge": "Bambu Lab Blog",
+   "group": "bambulab",
+   "headline": "เมกเกอร์พอยต์สุดเจ๋ง พิมพ์ 3 มิติแขนกลคอสเพลย์ Sevika เล่นสล็อตได้จริง",
+   "summary": "Emanuel Lugo วิศวกรเครื่องกลและครีเอเตอร์ สร้างผลงานคอสเพลย์แขนกลของตัวละคร Sevika จากเรื่อง Arcane ที่ใช้งานได้จริงทุกกลไก โดยใช้เครื่องพิมพ์ 3 มิติเดสก์ท็อปพิมพ์โครงสร้างด้วยวัสดุ ASA และ PLA ชิ้นงานประกอบด้วยเครื่องสล็อตแมชชีนขนาดจิ๋วที่หมุนวงล้อและหยุดด้วยแม่เหล็กและเซ็นเซอร์ Hall effect, กรามขยับงับได้ด้วยมอเตอร์แรงบิดสูง, และระบบพ่นควันจำลอง ตัวโปรเจกต์ได้รับทุนสนับสนุนฮาร์ดแวร์จากโครงการ Let's Make It Fund ของ Bambu Lab ผลงานนี้แสดงให้เห็นว่าเครื่องพิมพ์ 3 มิติระดับเดสก์ท็อปสามารถสร้างชิ้นงานกลไกที่ซับซ้อนและใช้งานได้จริงโดยไม่ต้องพึ่งพาโรงงานอุตสาหกรรม",
+   "meta": "",
+   "image": "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/filename.jpeg",
+   "published": "2026-12-31T20:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://blog.bambulab.com/anil-monnier-and-the-eclipse-he-chased-toward-the-stratosphere/",
+   "url": "https://blog.bambulab.com/anil-monnier-and-the-eclipse-he-chased-toward-the-stratosphere/",
+   "name": "Bambu Lab Blog",
+   "badge": "Bambu Lab Blog",
+   "group": "bambulab",
+   "headline": "เมกเกอร์ฝรั่งเศสส่งแคปซูลพิมพ์ 3 มิติตามล่าสุริยุปราคาถึงชั้นบรรยากาศ",
+   "summary": "Anil Monnier ช่างภาพดาราศาสตร์ชาวฝรั่งเศส ออกแบบและพิมพ์ 3 มิติแคปซูลบรรจุกล้องเพื่อปล่อยขึ้นสู่ท้องฟ้าด้วยบอลลูนฮีเลียม ในช่วงสุริยุปราคาเต็มดวงที่ประเทศสเปน โครงสร้างแคปซูลถูกพิมพ์ขึ้นจากวัสดุเส้นพลาสติกเดสก์ท็อป 4 ชนิด เช่น PA6-GF และ ASA-Aero เพื่อให้ทนต่อความหนาวเย็นระดับ -70°C ในชั้นสตราโตสเฟียร์ แม้ว่าสภาพอากาศและอุณหภูมิความร้อนจะทำให้บอลลูนลอยตัวได้เพียง 2 กิโลเมตรและปิดกล้องหลักไปก่อน แต่ฟุตเทจจากกล้องสำรองก็บันทึกภาพแคปซูลพร้อมตุ๊กตาเรือใบ 3DBenchy ลอยล่องท่ามกลางก้อนเมฆได้อย่างสวยงาม โครงการนี้ได้รับการสนับสนุนจากโครงการ Let's Make It Fund ของ Bambu Lab เพื่อพิสูจน์ว่าเทคโนโลยีการพิมพ์ 3 มิติบนโต๊ะทำงานสามารถสร้างสรรค์ผลงานระดับอวกาศได้โดยไม่ต้องใช้งบประมาณสูงเหมือนองค์กรใหญ่",
+   "meta": "",
+   "image": "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/20261230-133929.jpg",
+   "published": "2026-12-31T20:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://blog.bambulab.com/same-sky-different-blueprints-when-three-makers-took-their-wildest-builds-offline/",
+   "url": "https://blog.bambulab.com/same-sky-different-blueprints-when-three-makers-took-their-wildest-builds-offline/",
+   "name": "Bambu Lab Blog",
+   "badge": "Bambu Lab Blog",
+   "group": "bambulab",
+   "headline": "เบื้องหลังโดรนความเร็วสูง 743 กม./ชม. จากโครงการ Bambu Lab",
+   "summary": "Bambu Lab ได้สนับสนุนเครื่องพิมพ์ 3D รุ่น H2D, H2C และ H3C พร้อมเส้น filament และทุนสนับสนุนให้กับนักสร้างโมเดลอิสระ 3 ทีม ได้แก่ Ben Biggs, ทีมพ่อลูก Luke และ Mike Bell และกลุ่มนักศึกษาจาก MIT นำโดย John Xu เพื่อมาพบปะและทดสอบสร้างโดรนความเร็วสูงร่วมกันที่แอฟริกาใต้ โดยเครื่องพิมพ์ 3D ช่วยให้พวกเขาสามารถขึ้นรูปโครงสร้างชิ้นส่วนที่ผสมผสานระหว่างคาร์บอนไฟเบอร์ไนลอน (PA6-CF), PETG และ TPU ได้อย่างรวดเร็ว ส่งผลให้ Ben Biggs สามารถทำความเร็วสูงสุดของโดรนได้ถึง 743 กม./ชม. ซึ่งทำลายสถิติโลกเดิมได้สำเร็จ โครงการนี้ช่วยให้คนทำของเล่นและงาน DIY ที่บ้านสามารถนำไอเดียทางวิศวกรรมมาทดลองพิมพ์ใช้งานจริงได้อย่างรวดเร็วโดยไม่ต้องใช้เครื่องมืออุตสาหกรรมราคาแพง",
+   "meta": "",
+   "image": "https://storage.ghost.io/c/8d/d9/8dd9f85b-21c3-4782-bba8-8778cd8f2f93/content/images/2026/12/With-Drones.jpg",
+   "published": "2026-12-31T20:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/",
+   "url": "https://80.lv/articles/create-custom-hair-partings-with-ease-in-blender/",
+   "name": "80 Level",
+   "badge": "80 Level",
+   "group": "80lv",
+   "headline": "เครื่องมือ Blender ช่วยสร้างแสกผม 3D สำหรับตัวละคร",
+   "summary": "Ebonix เปิดตัว Parting Placer Tool สำหรับโปรแกรม Blender เพื่อช่วยให้คนปั้นโมเดล 3D สร้างลวดลายแสกผม ถักเปีย และทรงผมอื่นๆ บนหนังศีรษะได้ง่ายขึ้น เพียงแค่วางเมาส์บน head mesh แล้วคลิก ระบบจะโปรเจกต์เส้นลงบนพื้นผิวทันทีโดยไม่ต้องกังวลเรื่อง mesh เสียรูปทรง รองรับการทำงานร่วมกับเกม และสามารถ bake ออกมาเป็น Texture maps ได้ เครื่องมือนี้ช่วยให้คนที่สร้างโมเดลตัวละครสำหรับเกม แอนิเมชัน หรือ VRChat ทำงานเสร็จเร็วขึ้น โดยต้องใช้ร่วมกับ Blender เวอร์ชัน 4.4 ขึ้นไป ข้อมูลจากต้นทางไม่ได้ระบุราคาอย่างชัดเจน",
+   "meta": "",
+   "image": "https://cdn.80.lv/api/upload/post/42712/images/6b291a41a755c/cover_800x800.jpg",
+   "published": "2026-12-31T08:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.3dnatives.com/en/3d-printing-industry-gun-legislation-31122026/",
+   "url": "https://www.3dnatives.com/en/3d-printing-industry-gun-legislation-31122026/",
+   "name": "3Dnatives",
+   "badge": "3Dnatives",
+   "group": "3dnatives",
+   "headline": "เดวิด โทบิน ขับรถ 600 กม. ค้านร่างกฎหมายคุมเครื่องพิมพ์ 3D",
+   "summary": "เดวิด โทบิน เดินทางไกลกว่า 600 กิโลเมตรไปยังเมืองหลวงซาคราเมนโต เพื่อเข้าร่วมการไต่สวนร่างกฎหมายควบคุมเครื่องพิมพ์ 3D ของรัฐแคลิฟอร์เนีย เขามองว่าอุตสาหกรรมการพิมพ์ 3D ควรมีสิทธิ์มีเสียงในการออกกฎหมายเกี่ยวกับอาวุธปืนด้วย เหตุการณ์นี้สะท้อนให้เห็นถึงความตึงเครียดระหว่างข้อบังคับทางกฎหมายและการเติบโตของเทคโนโลยีการพิมพ์ 3D ข้อมูลจากต้นทางมีจำกัดและไม่ได้ลงรายละเอียดสเปกเครื่องพิมพ์หรือราคา",
+   "meta": "",
+   "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/startup-of-the-year-1.jpg",
+   "published": "2026-12-31T06:01:42+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.3dnatives.com/en/epfl-self-healing-polymers-30122026/",
+   "url": "https://www.3dnatives.com/en/epfl-self-healing-polymers-30122026/",
+   "name": "3Dnatives",
+   "badge": "3Dnatives",
+   "group": "3dnatives",
+   "headline": "EPFL วิจัยโพลิเมอร์ซ่อมแซมตัวเองสำหรับโครงสร้างพิมพ์ 3D",
+   "summary": "นักวิจัยจากห้องปฏิบัติการ ALCHEMY ของ EPFL พัฒนาการใช้โพลิเมอร์ที่สามารถซ่อมแซมตัวเองได้ มาเป็นเครื่องมือออกแบบโครงสร้าง lattice ที่พิมพ์ด้วย 3D printer โดยปกติแล้วโครงสร้างพิมพ์ 3D จะมีคุณสมบัติทางกลคงที่ตลอดอายุการใช้งาน แต่งานวิจัยนี้ทำให้สามารถปรับเปลี่ยน เพิ่ม หรือลดการเชื่อมต่อภายในโครงสร้างได้ตามต้องการหลังการผลิต เทคโนโลยีนี้ช่วยเพิ่มความยืดหยุ่นในการออกแบบชิ้นงานอุตสาหกรรม ข้อมูลจากต้นทางมีจำกัดและยังไม่มีการระบุเครื่องพิมพ์ วัสดุ หรือราคาสำหรับใช้งานทั่วไป",
+   "meta": "",
+   "image": "https://www.3dnatives.com/en/wp-content/uploads/sites/2/2026/12/EPFL_cover-1-cover-version.jpg",
+   "published": "2026-12-31T01:47:50+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
+   "url": "https://www.tomshardware.com/tech-industry/drones/australian-engineer-takes-451-mph-drone-speed-world-record-with-3d-printed-bullet-shaped-quadcopter-acclaimed-drone-pilot-teamed-up-with-bambu-lab-to-secure-the-printers-and-funding-needed-to-realize-his-winning-design",
+   "name": "Tom's Hardware",
+   "badge": "Tom's Hardware",
+   "group": "tomshw",
+   "headline": "โดรน 3D-printed จาก Bambu Lab ทำลายสถิติโลกความเร็ว",
+   "summary": "วิศวกรชาวออสเตรเลียสร้างสถิติโลก Guinness World Record ด้วยโดรนรูปทรงกระสุนที่พิมพ์ด้วยเครื่องพิมพ์ 3 มิติจาก Bambu Lab โดรน Blackbird รุ่นอัปเกรดทำความเร็วสูงสุดได้ถึง 727.4 กิโลเมตรต่อชั่วโมงในการแข่งขันที่ได้รับการสนับสนุนจาก Bambu Lab การแข่งขันนี้จัดขึ้นเพื่อทดสอบขีดความสามารถของเครื่องพิมพ์ 3 มิติรุ่นใหม่ๆ เช่น H2D, H3C และ H2C ที่ช่วยให้ทีมแข่งสามารถผลิตและปรับแต่งชิ้นส่วนได้อย่างรวดเร็ว นับเป็นความสำเร็จที่แสดงให้เห็นว่าเครื่องพิมพ์ 3 มิติระดับเดสก์ท็อปสามารถสร้างงานวิศวกรรมความเร็วสูงระดับโลกได้จริง",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/EbmrpN292g8u4LR5iuGbbP-1920-80.jpg",
+   "published": "2026-12-31T00:09:48+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/338879/am-circular-economics-the-long-road-ahead/",
+   "url": "https://3dprint.com/338879/am-circular-economics-the-long-road-ahead/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "มุมมองเศรษฐกิจหมุนเวียนกับความท้าทายของ Additive Manufacturing",
+   "summary": "บทความวิเคราะห์ถึงความท้าทายด้านเศรษฐกิจหมุนเวียนและการจำกัดทางกายภาพของเทคโนโลยีในยุคปัจจุบัน แม้โลกจะมุ่งเน้นไปที่โลกเสมือน แต่ความเป็นจริงทางกายภาพและทรัพยากรยังคงเป็นสิ่งสำคัญ การพัฒนาทางด้าน 3D printing และกลยุทธ์เศรษฐกิจหมุนเวียนจึงต้องคำนึงถึงขีดจำกัดของวัสดุและกระบวนการผลิตอย่างยั่งยืน บทความนี้เป็นข้อคิดสำหรับผู้พิมพ์ 3 มิติและภาคอุตสาหกรรมให้ตระหนักถึงการจัดการวัสดุและขยะจากการพิมพ์ในระยะยาว",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/Greyhound-M2P-System.png",
+   "published": "2026-12-30T21:00:30+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339528/3d-printing-news-briefs-12-30-2026/",
+   "url": "https://3dprint.com/339528/3d-printing-news-briefs-12-30-2026/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "ข่าวสั้น 3D printing อัปเดตน้ำยา, ชิ้นส่วนกังหัน, และระบบความปลอดภัย",
+   "summary": "โพสต์รวมข่าวเด่น 3D printing สิ้นปี 2026 เริ่มจาก PostProcess Technologies ได้รับสิทธิบัตรที่ 60 สำหรับน้ำยาซักล้างเรซิน PLM-403 ซึ่งใช้แทน IPA ช่วยให้ปลอดภัยและใช้งานได้นานขึ้น บริษัท Instruct3D ได้รับทุนจาก ARIA ทำโครงการฝังคีย์ลับเข้ารหัสในโครงสร้างจุลภาคของชิ้นส่วนโลหะ LPBF เพื่อป้องกันการปลอมแปลงชิ้นส่วน ส่วน Parallax ซื้อเครื่องพิมพ์โลหะ Velo3D Sapphire XC สองเครื่องเพื่อทำชิ้นส่วนกังหันก๊าซ และ Aurora Labs ร่วมมือกับ Walkinshaw Group ผลิตระบบขับเคลื่อน ข้อมูลเหล่านี้เป็นประโยชน์ต่อผู้ทำพิมพ์เรซินและงานโลหะระดับอุตสาหกรรม",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/PLM-403-SUB.jpg",
+   "published": "2026-12-30T20:30:36+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://3dprint.com/339518/for-the-love-of-god-please-start-a-print-farm/",
+   "url": "https://3dprint.com/339518/for-the-love-of-god-please-start-a-print-farm/",
+   "name": "3DPrint.com",
+   "badge": "3DPrint.com",
+   "group": "3dprintcom",
+   "headline": "คำแนะนำในการตั้ง Print Farm สำหรับงานพิมพ์ 3 มิติเชิงพาณิชย์",
+   "summary": "บทความนี้แนะนำให้ธุรกิจและผู้ใช้งานหันมาเริ่มต้นสร้าง Print Farm ของตัวเองเพื่อเรียนรู้และทดลองผลิตชิ้นงานจริง โดยแนะนำให้ใช้เครื่องพิมพ์ระบบเดสก์ท็อป เช่น Prusa CORE One L หรือ Bambu P2S/P3C จำนวน 5 ถึง 10 เครื่อง พร้อมระบบจัดการความชื้นและตู้เก็บฟิลาเมนต์ที่ดี สำหรับวัสดุเริ่มต้นสามารถใช้ PLA หรือ PETG สำหรับงานทั่วไป หรือขยับไปใช้วัสดุวิศวกรรมอย่าง ASA, PC Blend และ PA CF สำหรับทำชิ้นส่วนเครื่อง 3 มิติและ jigs การมี Print Farm ช่วยให้ผู้ประกอบการเข้าใจต้นทุนการผลิตจริงและปรับตัวสู้กับความเปลี่ยนแปลงทางเทคโนโลยีได้ดีขึ้น",
+   "meta": "",
+   "image": "https://3dprint.com/wp-content/uploads/2026/12/2-print-farm-rows-printers-1024x683.webp",
+   "published": "2026-12-30T20:00:44+07:00",
+   "translated": true
+  }
+ ]
+}

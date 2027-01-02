@@ -1,0 +1,221 @@
+{
+ "version": 1,
+ "source": "game_pc",
+ "title": "ข่าวเกม PC ภาษาไทย",
+ "description": "สรุปข่าวเกมบน PC/Windows จาก PC Gamer, Rock Paper Shotgun, IGN และ DSOGaming เป็นภาษาไทย",
+ "updated": "2027-01-02T13:39:29+07:00",
+ "groups": [
+  {
+   "id": "pcgamer",
+   "label": "PC Gamer"
+  },
+  {
+   "id": "rps",
+   "label": "Rock Paper Shotgun"
+  },
+  {
+   "id": "ign_pc",
+   "label": "IGN"
+  },
+  {
+   "id": "dsogaming",
+   "label": "DSOGaming"
+  },
+  {
+   "id": "eurogamer",
+   "label": "Eurogamer"
+  },
+  {
+   "id": "vgc",
+   "label": "VGC"
+  },
+  {
+   "id": "gematsu",
+   "label": "Gematsu"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.dsogaming.com/pc-ports/street-fighter-champion-edition-hd-remastered-on-pc/",
+   "url": "https://www.dsogaming.com/pc-ports/street-fighter-champion-edition-hd-remastered-on-pc/",
+   "name": "DSOGaming",
+   "badge": "DSOGaming",
+   "group": "dsogaming",
+   "headline": "ปล่อยให้เล่นแล้ว Street Fighter 2: Champion Edition HD",
+   "summary": "เกม Street Fighter 2: Champion Edition HD Remastered บน PC ได้ปล่อยอัปเดตเวอร์ชัน 1.0.7 ออกมาแล้ว เป็นผลงานรีมาสเตอร์ที่สร้างโดยแฟนเกมและใช้ AI ช่วยปรับปรุงสไปรต์ทั้งหมดของเกมใหม่ให้คมชัดขึ้น ตัวเกมต้นฉบับนำมาจากเวอร์ชันอาร์เคดที่แฟนเกมต่อสู้คุ้นเคยกันดี การอัปเดตครั้งนี้ช่วยให้ภาพในเกมดูทันสมัยและน่าเล่นยิ่งขึ้นสำหรับแฟนๆ บน PC นับว่าเป็นโปรเจกต์จากแฟนเกมที่ทำออกมาเอาใจผู้เล่นที่ชื่นชอบความคลาสสิกแต่ต้องการภาพที่สวยขึ้น ข้อมูลจากต้นทางมีจำกัดเกี่ยวกับรายละเอียดการดาวน์โหลด",
+   "meta": "",
+   "image": "",
+   "published": "2027-01-02T13:28:23+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dsogaming.com/pc-ports/you-can-now-play-duke-nukem-time-to-kill-on-pc-with-kbm-in-first-person-and-third-person-modes/",
+   "url": "https://www.dsogaming.com/pc-ports/you-can-now-play-duke-nukem-time-to-kill-on-pc-with-kbm-in-first-person-and-third-person-modes/",
+   "name": "DSOGaming",
+   "badge": "DSOGaming",
+   "group": "dsogaming",
+   "headline": "เล่น Duke Nukem: Time to Kill บน PC ได้แล้ววันนี้",
+   "summary": "เกม Duke Nukem: Time to Kill ถูกพอร์ตมาให้เล่นบน PC โดยฝีมือของ MusicMonster ในชื่อ Duke Nukem: Time to Kill - Recompiled ซึ่งเดิมทีเคยเป็นเกมคอนโซลเอ็กซ์คลูซีฟ การพอร์ตครั้งนี้รองรับการเล่นด้วยคีย์บอร์ดและเมาส์อย่างสมบูรณ์ จุดเด่นสำคัญคือการเพิ่มโหมดมุมมองบุคคลที่หนึ่งซึ่งไม่มีในเวอร์ชันคอนโซลเดิมเข้ามาด้วย นอกจากนี้ยังคงโหมดมุมมองบุคคลที่สามไว้ให้เลือกเล่นตามความชอบ ผู้เล่นสายคลาสสิกจะได้สัมผัสประสบการณ์ความมันส์ในรูปแบบใหม่บน PC ข้อมูลจากต้นทางมีจำกัดเกี่ยวกับวันที่ปล่อยให้ดาวน์โหลดอย่างเป็นทางการ",
+   "meta": "",
+   "image": "",
+   "published": "2027-01-02T13:23:55+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+   "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
+   "name": "PC Gamer",
+   "badge": "PC Gamer",
+   "group": "pcgamer",
+   "headline": "สรุปฮาร์ดแวร์เกมมิ่งที่คาดว่าจะเปิดตัวในงาน CES 2027",
+   "summary": "งาน CES 2027 จะจัดขึ้นระหว่างวันที่ 6 ถึง 9 มกราคม 2027 ณ เมืองลาสเวกัส ประเทศสหรัฐอเมริกา โดยคาดว่าจะมีการเปิดตัวซีพียูรุ่นใหม่จาก Intel และ AMD รวมถึงจอภาพเกมมิ่ง OLED รุ่นล่าสุด นอกจากนี้ยังมีการคาดการณ์เรื่องชิปประมวลผลและการใช้งานเทคโนโลยี AI ในอุปกรณ์เกมมิ่งต่างๆ ข้อมูลจากต้นทางเน้นการคาดการณ์แนวโน้มและฮาร์ดแวร์ที่จะมาจัดแสดงในงานเป็นหลัก",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/7ppznTWShN7JvCshMWCZ4G-1920-80.jpg",
+   "published": "2027-01-02T01:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+   "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
+   "name": "PC Gamer",
+   "badge": "PC Gamer",
+   "group": "pcgamer",
+   "headline": "Skyblivion มอดรีเมค Oblivion บนเอนจิ้น Skyrim กำหนดวันปล่อยแล้ว",
+   "summary": "โปรเจกต์มอด Skyblivion ซึ่งเป็นการนำเกม The Elder Scrolls 4: Oblivion มาสร้างใหม่บนเอนจิ้นของ Skyrim ประกาศวันวางจำหน่ายอย่างเป็นทางการในวันที่ 20 มีนาคม 2027 ตัวมอดพัฒนาโดยทีมงานอิสระโดยไม่มีการใช้ระบบสุ่มสร้างฉาก และมีการขยายพื้นที่เมือง ป้อมปราการ รวมถึงปรับปรุงเควสต์เดิมเพิ่มเติม ทีมงานยังมีแผนสร้างเนื้อหาเสริมทั้งหมด 9 ตัวตามมาในอนาคตด้วย",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/faqUvjRi9B8N4ZNshXGQ7o-1920-80.jpg",
+   "published": "2027-01-02T00:50:25+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dsogaming.com/videotrailer-news/heres-an-extended-look-at-fallout-beijing/",
+   "url": "https://www.dsogaming.com/videotrailer-news/heres-an-extended-look-at-fallout-beijing/",
+   "name": "DSOGaming",
+   "badge": "DSOGaming",
+   "group": "dsogaming",
+   "headline": "เปิดคลิปเกมเพลย์ยาว 37 นาทีของ Fallout Beijing มอดแฟนเมดตัวใหม่",
+   "summary": "Donald Binks ครีเอเตอร์บน YouTube ได้เผยแพร่คลิปวิดีโอเกมเพลย์ความยาว 37 นาทีของ Fallout Beijing มอดแฟนเมดที่พยายามนำโลกของ Fallout ไปสู่บรรยากาศใหม่ๆ คลิปดังกล่าวแสดงให้เห็นสภาพแวดล้อมภายในเกมและระบบเควสต์ที่ถูกพัฒนาขึ้นมาเพิ่มเติมสำหรับโปรเจกต์นี้",
+   "meta": "",
+   "image": "",
+   "published": "2027-01-01T23:05:28+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+   "url": "https://www.pcgamer.com/games/pc-gamer-crusty-rpg-obsessive-ted-litchfields-top-10-games-of-the-year/",
+   "name": "PC Gamer",
+   "badge": "PC Gamer",
+   "group": "pcgamer",
+   "headline": "สรุป 10 เกมยอดเยี่ยมประจำปี 2026 ตามมุมมองบรรณาธิการ PC Gamer",
+   "summary": "บทความนี้รวบรวมรายชื่อ 10 เกมยอดเยี่ยมประจำปี 2026 จากมุมมองส่วนตัวของ Ted Litchfield บรรณาธิการสาย RPG ของ PC Gamer โดยมีเกมหลากหลายแนวตั้งแต่อดีตจนถึงปัจจุบันเข้ามาติดอันดับ เช่น Fallout: New Vegas, Esoteric Ebb และ Thief: The Dark Project ฉบับรีมาสเตอร์พร้อมมอดเสริม The Black Parade รายชื่อทั้งหมดสะท้อนรสนิยมความชอบส่วนบุคคลของผู้เขียนในการเล่นเกมบนพีซีและแพลตฟอร์มอื่น",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/aCn6GEeP9i6YWCxnXTRRcG-1920-80.jpg",
+   "published": "2027-01-01T22:57:33+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dsogaming.com/news/skyblivion-oblivion-fan-remake-in-skyrim-will-come-out-on-march-20/",
+   "url": "https://www.dsogaming.com/news/skyblivion-oblivion-fan-remake-in-skyrim-will-come-out-on-march-20/",
+   "name": "DSOGaming",
+   "badge": "DSOGaming",
+   "group": "dsogaming",
+   "headline": "Skyblivion มอดแฟนเมด Oblivion บน Skyrim พร้อมปล่อย 20 มีนาคมนี้",
+   "summary": "ทีมงานผู้พัฒนาโปรเจกต์มอด Skyblivion ยืนยันกำหนดการปล่อยตัวมอดรีเมค The Elder Scrolls IV: Oblivion บนเอนจิ้น The Elder Scrolls V: Skyrim Special Edition ในวันที่ 20 มีนาคมนี้ พร้อมปล่อยวิดีโอตัวอย่างชุดใหม่เพื่อเฉลิมฉลองการประกาศดังกล่าวให้แฟนๆ ได้รับชม",
+   "meta": "",
+   "image": "",
+   "published": "2027-01-01T22:52:28+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dsogaming.com/mods/heroes-of-might-and-magic-iii-got-a-3d-ray-tracing-fan-remaster/",
+   "url": "https://www.dsogaming.com/mods/heroes-of-might-and-magic-iii-got-a-3d-ray-tracing-fan-remaster/",
+   "name": "DSOGaming",
+   "badge": "DSOGaming",
+   "group": "dsogaming",
+   "headline": "Heroes of Might and Magic III ได้รับมอดรีมาสเตอร์ 3D พร้อม Ray Tracing",
+   "summary": "นักพัฒนาอิสระนามว่า flamacore ได้ปล่อยมอดตัวใหม่ในชื่อ Heroes3D ซึ่งเป็นการรีมาสเตอร์เกมกลยุทธ์คลาสสิก Heroes of Might and Magic III ให้แสดงผลเป็นภาพสามมิติเต็มรูปแบบ พร้อมทั้งรองรับเทคโนโลยี Ray Tracing มอดตัวนี้ถูกออกแบบมาให้ใช้งานร่วมกับตัวเกมฉบับดั้งเดิมได้",
+   "meta": "",
+   "image": "",
+   "published": "2027-01-01T22:41:39+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+   "url": "https://www.pcgamer.com/games/new-cozy-games-january-2027/",
+   "name": "PC Gamer",
+   "badge": "PC Gamer",
+   "group": "pcgamer",
+   "headline": "รวมเกมแนว Cozy เปิดตัวใหม่ในเดือนมกราคมเน้นจำลองสถานการณ์",
+   "summary": "เดือนมกราคมนี้มีเกมแนว Cozy หรือแนวจำลองสถานการณ์ผ่อนคลายจ่อคิววางจำหน่ายบนพีซีเป็นจำนวนมาก หนึ่งในเกมที่ผู้เล่นตั้งตารอบน Steam มากที่สุดคือ Witchbrook เกมจำลองการใช้ชีวิตในโรงเรียนเวทมนตร์ นอกจากนี้ยังมีเกมแนวจัดการและสร้างสิ่งก่อสร้างอื่นๆ อีกหลายタイトルที่เตรียมทยอยปล่อยออกมาให้เล่นกัน",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/D9EWzuXeFckn2c45DkaLpW-1920-80.jpg",
+   "published": "2027-01-01T22:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+   "url": "https://www.pcgamer.com/games/grand-theft-auto/does-gaming-finally-have-its-own-d-b-cooper-after-4-months-and-numerous-brazen-leaks-cyberleek-remains-anonymous-and-at-large/",
+   "name": "PC Gamer",
+   "badge": "PC Gamer",
+   "group": "pcgamer",
+   "headline": "ผ่านไป 4 เดือน ทางการและ Take-Two ยังตามจับตัว Cyberleek ผู้ปล่อยหลุด GTA 6 ไม่ได้",
+   "summary": "แม้เวลาจะผ่านไปหลายเดือนนับตั้งแต่เหตุการณ์ปล่อยข้อมูลและคลิปหลุดของเกม Grand Theft Auto 6 รวมถึงการนำบิวด์เกมเวอร์ชัน Xbox มาปล่อยบนอินเทอร์เน็ต แต่บุคคลหรือกลุ่มคนที่ใช้ชื่อว่า Cyberleek ก็ยังคงลอยนวลและไม่ถูกจับกุม เหตุการณ์นี้สร้างความกดดันให้กับ Take-Two Interactive เจ้าของแฟรนไชส์เกมฟอร์มยักษ์ เนื่องจากยังไม่สามารถหาตัวผู้กระทำผิดมารับโทษทางกฎหมายลิขสิทธิ์ได้",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/r3WBJp34y49n9WpsEZ3CnZ-1920-80.jpg",
+   "published": "2027-01-01T21:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+   "url": "https://www.pcgamer.com/games/mmo/everquest-legends-and-wow-forever-won-over-this-mmo-hater-by-recalling-the-best-parts-of-muds/",
+   "name": "PC Gamer",
+   "badge": "PC Gamer",
+   "group": "pcgamer",
+   "headline": "รีวิวความประทับใจเมื่อเกมเมอร์สายแข็งหันมาลองเล่น MMO ยุคเก่า",
+   "summary": "บทความนี้บอกเล่าประสบการณ์ของนักเขียนผู้ไม่เคยชื่นชอบเกมแนว MMO แต่กลับต้องใจกับกระแสการกลับมาของเกมแนวคลาสสิกอย่าง EverQuest Legends และ WoW: Forever ทั้งสองเกมนี้จงใจคงความโบราณและมีความยากในการทำความเข้าใจคล้ายกับเกมแนว MUD ในอดีต ซึ่งช่วยส่งเสริมให้เกิดการปฏิสัมพันธ์และการร่วมมือกันเล่นระหว่างผู้เล่นจริงได้อย่างลงตัว",
+   "meta": "",
+   "image": "https://cdn.mos.cms.futurecdn.net/CNzRgn74H9QnrYLSYCKvyA-1920-80.png",
+   "published": "2027-01-01T21:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion",
+   "url": "https://www.ign.com/articles/final-fantasy-resonance-map-and-guide-your-100-completion-companion",
+   "name": "IGN",
+   "badge": "IGN",
+   "group": "ign_pc",
+   "headline": "คู่มือและแผนที่สรุปการเล่นเกม Final Fantasy Resonance เพื่อเก็บ 100%",
+   "summary": "บทความจาก IGN นำเสนอแผนที่แบบอินเทอร์แอกทีฟและคู่มือสำหรับผู้เล่นเกม Final Fantasy Resonance ที่ต้องการเคลียร์เกมให้ได้ 100% หรือเก็บถ้วยรางวัลระดับ Platinum คู่มือดังกล่าวรวบรวมข้อมูลตำแหน่งไอเทมสะสม เควสต์รอง เทียร์ลิสต์ตัวละคร และกลยุทธ์การปราบ บอส รวมถึงศัตรูระดับยากในเกม เพื่อช่วยให้ผู้เล่นผ่านด่านต่างๆ ได้อย่างราบรื่น",
+   "meta": "",
+   "image": "https://assets-prd.ignimgs.com/2026/12/31/ff-resonance-guide-map-ign-1798686027736.jpg",
+   "published": "2027-01-01T21:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dsogaming.com/pc-ports/ghost-of-yotei-unofficial-pc-port-runs-at-over-40-fps/",
+   "url": "https://www.dsogaming.com/pc-ports/ghost-of-yotei-unofficial-pc-port-runs-at-over-40-fps/",
+   "name": "DSOGaming",
+   "badge": "DSOGaming",
+   "group": "dsogaming",
+   "headline": "Ghost of Yotei ฉบับพอร์ตเถื่อนบนพีซีรันความเร็วทะลุ 40 FPS แล้ว",
+   "summary": "แม้ว่าทาง Sony จะยังไม่มีแผนวางจำหน่ายเกม Ghost of Yotei บนแพลตฟอร์ม PC แต่ในขณะนี้กำลังมีทีมงานพัฒนาโปรเจกต์พอร์ตเกมแบบไม่เป็นทางการอยู่ ผลลัพธ์จากการทดสอบเวอร์ชันตัวอย่างล่าสุดโดยผู้ใช้งาน Reddit เผยให้เห็นว่าตัวเกมสามารถรันด้วยเฟรมเรตมากกว่า 40 FPS แม้จะอยู่ในพื้นที่ที่มีฉากแอ็กชันหนาแน่นก็ตาม",
+   "meta": "",
+   "image": "",
+   "published": "2027-01-01T19:43:17+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+   "url": "https://www.rockpapershotgun.com/the-final-rps-christmas-cracker-2026",
+   "name": "Rock Paper Shotgun",
+   "badge": "Rock Paper Shotgun",
+   "group": "rps",
+   "headline": "สรุปท้ายปีกับบทความพิเศษ The final RPS Christmas Cracker 2026",
+   "summary": "บทความพิเศษฉลองเทศกาลส่งท้ายปีจากทีมงาน Rock Paper Shotgun บนแพลตฟอร์ม PC นำเสนอเรื่องราวและมุกตลกส่งท้ายปีตามธรรมเนียมประจำปีของสำนักข่าว เนื้อหาในข่าวมีความยาวสั้นและไม่ได้ระบุรายละเอียดของเกม วันวางจำหน่าย หรือราคาแต่อย่างใด ข้อมูลจากต้นทางมีจำกัดจึงมีเนื้อหาเท่าที่ปรากฏ เปิดให้อ่านเพื่อความบันเทิงและคลายเครียดในช่วงเทศกาล",
+   "meta": "",
+   "image": "https://assetsio.gnwcdn.com/2026-Advent-Calendar-header.jpg?width=690&quality=85&format=jpg&auto=webp",
+   "published": "2027-01-01T17:00:00+07:00",
+   "translated": true
+  }
+ ]
+}

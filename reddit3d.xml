@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Reddit 3D Print และงานปั้นภาษาไทย</title>
+    <link>https://www.reddit.com/r/functionalprint/</link>
+    <description>สรุปโพสต์ยอดนิยมจาก r/functionalprint, r/PrintedMinis, r/ZBrush และ r/NomadSculpting เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 19 Dec 2026 22:59:18 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/reddit3d.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[r/PrintedMinis] ตามหามินิโมเดลแนวแฟนตาซีสุดแปลกตาสำหรับใช้วาดสี</title>
+      <link>https://www.reddit.com/r/PrintedMinis/comments/1yn95sq/looking_for_something_interesting_to_paint/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/PrintedMinis/comments/1yn95sq/looking_for_something_interesting_to_paint/</guid>
+      <pubDate>Fri, 18 Dec 2026 01:02:02 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นคำถามจากผู้ใช้งานที่กำลังมองหามินิโมเดลแนวแฟนตาซีที่มีความแปลกตาเพื่อนำมาฝึกระบายสี เจ้าของโพสต์ระบุว่าไม่ต้องการโมเดลที่เป็นกองทัพแต่เน้นชิ้นงานเดี่ยว ๆ ที่น่าสนใจ มีการแนบตัวอย่างภาพโมเดลที่ต้องการมาด้วยเพื่อให้คนอื่นช่วยแนะนำแหล่งดาวน์โหลดหรือซื้อไฟล์ ข้อมูลจากต้นทางมีจำกัดและเน้นการขอคำแนะนำจากคอมมูนิตี้&lt;/p&gt;&lt;p&gt;r/PrintedMinis · ⬆ 1 · 💬 0&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[r/PrintedMinis] อวดผลงานระบายสีมินิฟิกเกอร์และการเตรียมโปรเจกต์เรืออับปาง</title>
+      <link>https://www.reddit.com/r/PrintedMinis/comments/1yn68n1/another_one_painting_minifigs_is_pretty_fun/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/PrintedMinis/comments/1yn68n1/another_one_painting_minifigs_is_pretty_fun/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:04:15 +0700</pubDate>
+      <description>&lt;p&gt;โพสต์นี้เป็นการโชว์ผลงานการระบายสีมินิฟิกเกอร์ที่ผู้พิมพ์สนุกสนานกับการทำเป็นอย่างมาก เจ้าของโพสต์ระบุว่าเหลือชิ้นสุดท้ายก่อนที่จะเริ่มโปรเจกต์พิมพ์และระบายสีซากเรือสำเภาโบราณที่กำลังจะมาถึง ข้อมูลจากต้นทางมีจำกัดเน้นการแชร์ความคืบหน้าของงานอดิเรก คนในกลุ่มชื่นชอบผลงานการลงสีและติดตามผลงานชิ้นต่อไป&lt;/p&gt;&lt;p&gt;r/PrintedMinis · ⬆ 1 · 💬 0&lt;/p&gt;</description>
+      <enclosure url="https://preview.redd.it/apgu7up3858i1.jpeg?auto=webp&amp;s=898a071cf7beee82b57d43144be225c8a37b18a0" type="image/png" length="0" />
+      <media:content url="https://preview.redd.it/apgu7up3858i1.jpeg?auto=webp&amp;s=898a071cf7beee82b57d43144be225c8a37b18a0" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,361 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>ข่าวแกดเจ็ตภาษาไทย</title>
+    <link>https://www.theverge.com/tech</link>
+    <description>สรุปข่าวแกดเจ็ตจาก The Verge, GSMArena, Engadget, Ars Technica, Gizmochina, Notebookcheck, Huawei Central, Android Authority และ 9to5Google เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 02 Jan 2027 13:39:26 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/gadget.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GSMArena] Honor เผยโฉมภาพหลุดสมาร์ทโฟน Honor Power3 ดีไซน์สีเบอร์กันดี</title>
+      <link>https://www.gsmarena.com/honor_power3_handson_image_leaks_showing_off_its_burgundy_design-news-76146.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/honor_power3_handson_image_leaks_showing_off_its_burgundy_design-news-76146.php</guid>
+      <pubDate>Sat, 02 Jan 2027 13:02:02 +0700</pubDate>
+      <description>&lt;p&gt;Honor เผยภาพหลุดของสมาร์ทโฟน Honor Power3 ดีไซน์สีเบอร์กันดีที่คล้ายคลึงกับสมาร์ทโฟนเรือธงจากค่ายอื่น พร้อมกล้องหลังสามเลนส์และแฟลชขนาดใหญ่ ข้อมูลจาก Digital Chat Station ระบุว่ารุ่นนี้จะมาพร้อมแบตเตอรี่ความจุสูงสุดถึง 14,000 mAh ซึ่งถือว่าสูงที่สุดในกลุ่มผู้ผลิตสมาร์ทโฟนรายใหญ่ของจีน คาดว่าจะใช้หน้าจอขนาด 7 นิ้วความละเอียด 1.5K ชิปเซ็ต Dimensity 8500 และรองรับการชาร์จไว 90W โดยจะเริ่มเปิดให้จองในประเทศจีนวันที่ 14 มกราคมนี้ แต่ยังไม่มีการประกาศราคาและวันวางจำหน่ายอย่างเป็นทางการ เรื่องนี้น่าสนใจตรงที่เป็นการก้าวกระโดดครั้งใหญ่ของความจุแบตเตอรี่ในสมาร์ทโฟนกระแสหลัก&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/27/01/honor-power3-hands-on-image-leaks/-184x111/gsmarena_000.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/27/01/honor-power3-hands-on-image-leaks/-184x111/gsmarena_000.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] พอร์ตเกม Yoshi's Island เล่นบน PC และ Mac ได้ พร้อมความละเอียดจอไวด์สกรีน</title>
+      <link>https://www.notebookcheck.net/Free-Yoshi-s-Island-port-brings-widescreen-and-up-to-240-fps-to-PC-Mac-and-Android.1494361.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Free-Yoshi-s-Island-port-brings-widescreen-and-up-to-240-fps-to-PC-Mac-and-Android.1494361.0.html</guid>
+      <pubDate>Sat, 02 Jan 2027 12:46:24 +0700</pubDate>
+      <description>&lt;p&gt;นักพัฒนาสอิสระปล่อยพอร์ตเกม Super Mario World 2: Yoshi&amp;#x27;s Island ในชื่อ Island ให้เล่นฟรีบน Windows, macOS, Linux และ Android ตัวเกมดั้งเดิมบนเครื่อง SNES ที่มีอัตราส่วน 4:3 ถูกปรับให้รองรับหน้าจอไวด์สกรีน 16:10 และ 16:9 รวมถึงเฟรมเรตสูงตั้งแต่ 90 ถึง 240 fps ผู้เล่นต้องใช้ไฟล์เกมจากตลับของตัวเองเพื่อเล่น และตัวแอปพลิเคชันรองรับระบบปฏิบัติการหลากหลาย ช่วยให้ผู้เล่นยุคใหม่สามารถสัมผัสเกมคลาสสิกด้วยภาพที่ลื่นไหลขึ้นและฟีเจอร์เสริมมากมาย&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/yoshis-island-pc-port-widescreen-q82-w672-h.webp" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/yoshis-island-pc-port-widescreen-q82-w672-h.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] ม็อดผู้เล่นเดี่ยวของ Escape from Tarkov ต้องปิดตัวลงหลังโดนจดหมายเตือนทางกฎหมาย</title>
+      <link>https://www.notebookcheck.net/Popular-Escape-from-Tarkov-single-player-mod-is-shutting-down-as-team-cites-cease-and-desist-letter.1494362.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Popular-Escape-from-Tarkov-single-player-mod-is-shutting-down-as-team-cites-cease-and-desist-letter.1494362.0.html</guid>
+      <pubDate>Sat, 02 Jan 2027 12:30:28 +0700</pubDate>
+      <description>&lt;p&gt;ทีมพัฒนาโปรเจกต์ม็อดผู้เล่นเดี่ยว SPT ของเกม Escape from Tarkov จำเป็นต้องปิดตัวลงเนื่องจากได้รับจดหมายเตือนทางกฎหมายจากผู้พัฒนา Battlestate Games ม็อดดังกล่าวช่วยให้ผู้เล่นสามารถเล่นเกมคนเดียวแบบออฟไลน์บน PC ของตนเองได้โดยไม่ต้องเชื่อมต่อกับเซิร์ฟเวอร์หลัก เว็บไซต์ The Forge สำหรับดาวน์โหลดม็อดจะปิดตัวลงในวันที่ 14 มกราคม 2027 แม้ว่าผู้เล่นที่มีม็อดอยู่แล้วจะยังคงใช้งานต่อได้ แต่จะไม่มีการอัปเดตใหม่อีกต่อไป การปิดตัวครั้งนี้สร้างความเสียใจให้แก่แฟนเกมจำนวนมากเนื่องจากม็อดนี้มียอดดาวน์โหลดสูงถึงหลักล้านครั้ง&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/escape-from-tarkov-single-player-mod-q82-w672-h.webp" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/escape-from-tarkov-single-player-mod-q82-w672-h.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] การ์ดจอ GeForce RTX 3060 กลับมาครองแชมป์การ์ดจอยอดนิยมบน Steam อีกครั้ง</title>
+      <link>https://www.notebookcheck.net/Nearly-6-year-old-GeForce-RTX-3060-is-the-most-used-graphics-card-on-Steam-again.1494359.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Nearly-6-year-old-GeForce-RTX-3060-is-the-most-used-graphics-card-on-Steam-again.1494359.0.html</guid>
+      <pubDate>Sat, 02 Jan 2027 12:11:19 +0700</pubDate>
+      <description>&lt;p&gt;ผลสำรวจฮาร์ดแวร์จาก Steam ประจำเดือนธันวาคม 2026 ระบุว่า GeForce RTX 3060 กลับมาเป็นกราฟิกการ์ดที่มีผู้ใช้งานมากที่สุดอีกครั้งด้วยส่วนแบ่ง 3.72% เฉือนชนะ RTX 5070 ที่มีส่วนแบ่ง 3.69% แม้ว่าส่วนแบ่งของ RTX 3060 จะลดลงเล็กน้อย แต่คู่แข่งอย่าง RTX 5070 ลดลงมากกว่า นอกจากนี้ผลสำรวจยังชี้ให้เห็นว่าสัดส่วนของ PC ที่ใช้แรม 16 GB เพิ่มขึ้น ขณะที่แรม 32 GB ลดลง ซึ่งอาจเป็นผลมาจากราคาแรมที่ค่อนข้างสูงในปัจจุบัน ทำให้ผู้ใช้งานเลือกสเปกที่ประหยัดขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/geforce-rtx-3060-steam-survey-december-2026-q82-w672-h.webp" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/geforce-rtx-3060-steam-survey-december-2026-q82-w672-h.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] แอป Tips ของ Samsung หลุดข้อมูลแล็ปท็อป Android ทำงานร่วมกับมือถือ Galaxy</title>
+      <link>https://www.notebookcheck.net/Samsung-app-reveals-how-its-unannounced-Android-laptops-work-with-Galaxy-phones.1494360.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Samsung-app-reveals-how-its-unannounced-Android-laptops-work-with-Galaxy-phones.1494360.0.html</guid>
+      <pubDate>Sat, 02 Jan 2027 12:09:53 +0700</pubDate>
+      <description>&lt;p&gt;Samsung เตรียมเปิดตัวแล็ปท็อป Android รุ่นใหม่ที่มีข้อมูลหลุดออกมาผ่านแอปพลิเคชัน Tips โดยมีหน้าจอขนาด 14 นิ้วและ 16 นิ้ว แล็ปท็อปรุ่นนี้ออกแบบมาให้ทำงานร่วมกับสมาร์ทโฟน Galaxy ได้อย่างแนบเนียน รองรับฟีเจอร์ App streaming, Multi Control และการคัดลอกไฟล์ข้ามอุปกรณ์ ระบบปฏิบัติการ One UI ถูกปรับแต่งให้เหมาะกับหน้าจอเดสก์ท็อป พร้อมผสานการทำงานร่วมกับ AI ของ Google อย่าง Gemini และฟีเจอร์ Circle to Search คาดว่าจะเปิดตัวอย่างเป็นทางการในช่วงครึ่งแรกของปี 2027&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/samsung-android-laptop-symbolic-image-q82-w672-h.webp" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/samsung-android-laptop-symbolic-image-q82-w672-h.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] สรุปไฮไลท์สมาร์ทโฟน Xiaomi และแบรนด์ลูก Poco ประจำปี 2026</title>
+      <link>https://www.gsmarena.com/2026_winners_and_losers_xiaomi-news-75953.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/2026_winners_and_losers_xiaomi-news-75953.php</guid>
+      <pubDate>Sat, 02 Jan 2027 10:04:02 +0700</pubDate>
+      <description>&lt;p&gt;Xiaomi และ Poco มีความเคลื่อนไหวครั้งสำคัญในปี 2026 โดยสมาร์ทโฟนเรือธงขนาดกะทัดรัดอย่าง Xiaomi 18 Pro โดดเด่นด้วยหน้าจอ 6.4 นิ้ว แบตเตอรี่ขนาดใหญ่ถึง 7,000 mAh และฟีเจอร์ความเป็นส่วนตัว แม้จะมีราคาค่อนข้างสูงและจัดการความร้อนได้ปานกลาง ด้านแบรนด์ Poco ส่ง Poco F9 Ultra และ Poco X8 Pro Max ลงตลาดโดยเน้นความคุ้มค่าและแบตเตอรี่ความจุสูงถึง 8,500 mAh พร้อมระบบชาร์จไว 100W ทำให้เป็นตัวเลือกที่น่าสนใจในตลาดสมาร์ทโฟนระดับพรีเมียมและคุ้มราคา&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/26/12/2026-winners-losers-xiaomi/-184x111/gsmarena_00.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/26/12/2026-winners-losers-xiaomi/-184x111/gsmarena_00.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] Google ปรับขึ้นราคา Pixel 11 ในสหรัฐฯ สูงสุดถึง 350 ดอลลาร์</title>
+      <link>https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/google-pixel-11-price-hike-january-2027-3751268/</guid>
+      <pubDate>Sat, 02 Jan 2027 09:52:43 +0700</pubDate>
+      <description>&lt;p&gt;Google ปรับขึ้นราคาสมาร์ทโฟน Pixel 11 เกือบทุกรุ่นในสหรัฐอเมริกาเพิ่มขึ้น 80 ถึง 350 ดอลลาร์ หลังจากการเปิดตัวไปไม่ถึงห้าเดือน รุ่นที่ราคาพุ่งสูงที่สุดคือ Pixel 11 Pro และ Pixel 11 Pro Fold ความจุ 1TB ขณะที่รุ่นความจุ 256GB ยังคงราคาเดิม การปรับราคาครั้งนี้เกิดขึ้นในหลายประเทศเช่นกัน โดยทาง Google ยังไม่ได้ชี้แจงสาเหตุที่ชัดเจน แต่ก่อนหน้านี้เคยระบุถึงปัญหาต้นทุนชิ้นส่วนหน่วยความจำที่สูงขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Notebookcheck] ภาพกล่องเกม LEGO Star Wars: The Skywalker Saga สำหรับ Switch 2 หลุดที่ร้าน GameStop</title>
+      <link>https://www.notebookcheck.net/Unannounced-LEGO-Star-Wars-The-Skywalker-Saga-Switch-2-game-surfaces-at-GameStop.1494064.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Unannounced-LEGO-Star-Wars-The-Skywalker-Saga-Switch-2-game-surfaces-at-GameStop.1494064.0.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:26:00 +0700</pubDate>
+      <description>&lt;p&gt;มีผู้พบเห็นภาพกล่องบรรจุภัณฑ์เกม LEGO Star Wars: The Skywalker Saga สำหรับเครื่อง Nintendo Switch 2 ที่ร้านค้า GameStop ในสหรัฐอเมริกา แม้ว่าทางผู้จัดจำหน่าย Warner Bros. Games และผู้พัฒนา TT Games จะยังไม่ประกาศอย่างเป็นทางการ แต่มีข่าวลือว่าเกมซีรีส์ LEGO หลายภาคกำลังจะถูกพอร์ตมาลงเครื่องเกมพกพารุ่นใหม่นี้ เกมนี้เคยวางจำหน่ายบนแพลตฟอร์มอื่นในปี 2022 และการมาบน Switch 2 อาจช่วยแก้ปัญหาเรื่องเฟรมเรตและเพิ่มความละเอียดของภาพให้ดียิ่งขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/LEGOStarWarsSagaLukeSwitch2-q82-w672-h.webp" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/LEGOStarWarsSagaLukeSwitch2-q82-w672-h.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] Snap ยอมจ่าย 350 ล้านดอลลาร์เพื่อยุติคดี พร้อมเพิ่มมาตรการคุ้มครองเยาวชนบนแอป</title>
+      <link>https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/</guid>
+      <pubDate>Sat, 02 Jan 2027 08:39:00 +0700</pubDate>
+      <description>&lt;p&gt;Snapบรรลุข้อตกลงจ่ายเงิน 350 ล้านดอลลาร์แก่รัฐต่างๆ ในสหรัฐฯ เพื่อยุติข้อกล่าวหาเรื่องการออกแบบแอปพลิเคชันให้เสพติดและไม่ปกป้องเด็กจากผู้ไม่หวังดีออนไลน์ ภายใต้ข้อตกลงนี้ Snapchat จะปรับบัญชีของวัยรุ่นให้เป็นแบบส่วนตัวโดยอัตโนมัติ จำกัดการติดต่อจากผู้ใหญ่ และเพิ่มระบบเบลอภาพอัตโนมัติหากตรวจพบเนื้อหาภาพเปลือย นอกจากนี้ยังกำหนดจำกัดเวลาใช้งานวันละ 90 นาที เพื่อความปลอดภัยของผู้ใช้งานที่เป็นเยาวชน&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Notebookcheck] Archos เปิดตัวแท็บเล็ต Android ขนาด 10.1 นิ้ว ราคาประหยัด พร้อมความจุ MicroSD 1TB</title>
+      <link>https://www.notebookcheck.net/Affordable-10-1-inch-Android-tablet-available-with-8-core-processor-and-1-TB-microSD-support.1493452.0.html</link>
+      <guid isPermaLink="false">https://www.notebookcheck.net/Affordable-10-1-inch-Android-tablet-available-with-8-core-processor-and-1-TB-microSD-support.1493452.0.html</guid>
+      <pubDate>Sat, 02 Jan 2027 08:01:00 +0700</pubDate>
+      <description>&lt;p&gt;Archos เปิดตัวแท็บเล็ต Archos T101 FHD3 WiFi หน้าจอ IPS ขนาด 10.1 นิ้ว ความละเอียด 1,900 x 1,200 พิกเซล ขับเคลื่อนด้วยหน่วยประมวลผล Allwinner A523 แบบ 8-core แรม 4 GB และความจุภายใน 64 GB รองรับ MicroSD สูงสุด 1 TB ตัวเครื่องมาพร้อมแบตเตอรี่ 5,000 mAh รันระบบปฏิบัติการ Android 14 และรองรับการเชื่อมต่อ Wi-Fi 5 วางจำหน่ายในฝรั่งเศสด้วยราคา 169.99 ยูโร และมีชุดคีย์บอร์ดบลูทูธในราคา 199.99 ยูโร&lt;/p&gt;&lt;p&gt;ที่มา: Notebookcheck&lt;/p&gt;</description>
+      <enclosure url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/archos-t101-fhd3-wifi-webp-q82-w672-h.webp" type="image/png" length="0" />
+      <media:content url="https://www.notebookcheck.net/fileadmin/_processed_/webp/Notebooks/News/_nc5/archos-t101-fhd3-wifi-webp-q82-w672-h.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] ข้อมูลความจุแรมและพื้นที่เก็บข้อมูลของ Samsung Galaxy Z Fold9, Flip9 และ TriFold2 หลุดออกมาแล้ว</title>
+      <link>https://www.gsmarena.com/samsung_galaxy_z_fold9_flip9_and_trifold2_memory_options_leak-news-76145.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/samsung_galaxy_z_fold9_flip9_and_trifold2_memory_options_leak-news-76145.php</guid>
+      <pubDate>Sat, 02 Jan 2027 07:11:02 +0700</pubDate>
+      <description>&lt;p&gt;ข้อมูลหลุดเกี่ยวกับตัวเลือกแรมและพื้นที่เก็บข้อมูลของสมาร์ทโฟนจอพับ Samsung ปี 2027 เผยให้เห็นว่ารุ่น Galaxy Z Fold9 และ Fold9 Ultra จะมาพร้อมแรม 12GB และความจุ 256GB หรือ 512GB รวมถึงรุ่นท็อปแรม 16GB ความจุ 1TB ส่วน Galaxy Z Flip9 มีความจุ 256GB และ 512GB พร้อมแรม 12GB ขณะที่รุ่น TriFold2 มาพร้อมแรม 16GB และความจุเริ่มต้น 512GB แต่จะมีจำนวนการผลิตที่จำกัด คาดว่าซีรีส์ Z9 จะเปิดตัวในช่วงเดือนกรกฎาคมหรือสิงหาคมนี้&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/27/01/samsung-galaxy-z-fold9-fold9-ultra-flip9-trifold-2-memory/-184x111/gsmarena_000.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/27/01/samsung-galaxy-z-fold9-fold9-ultra-flip9-trifold-2-memory/-184x111/gsmarena_000.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] Casio เปิดตัวนาฬิกามินิมอลรุ่น MQ-27-1B น้ำหนักเบาเพียง 19 กรัม ในราคา 13 ดอลลาร์</title>
+      <link>https://www.gizmochina.com/2027/01/01/casio-mq-27-1b-watch-launched-specs-price/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2027/01/01/casio-mq-27-1b-watch-launched-specs-price/</guid>
+      <pubDate>Sat, 02 Jan 2027 06:38:15 +0700</pubDate>
+      <description>&lt;p&gt;Casio เปิดตัวนาฬิกาข้อมืออนาล็อกรุ่น MQ-27-1B ในประเทศญี่ปุ่นด้วยดีไซน์มินิมอลหน้าปัดสีดำ ตัวเรือนเรซิ่นขนาดกะทัดรัด 37.2 x 26.5 x 8 มิลลิเมตร และน้ำหนักเบาเพียง 19 กรัม นาฬิการุ่นนี้ใช้กลไกควอตซ์ที่มีความแม่นยำสูง แบตเตอรี่ใช้งานได้นานประมาณ 3 ปี และกันน้ำสำหรับการใช้งานทั่วไปในชีวิตประจำวัน เปิดให้จองล่วงหน้าผ่านเว็บไซต์ทางการของ Casio ในราคา 2,200 เยน หรือประมาณ 13 ดอลลาร์สหรัฐ&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2027/01/casio-launches-affordable-mq-27-1b-rectangular-watch-with-timeless-styling-3-300x169.png?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2027/01/casio-launches-affordable-mq-27-1b-rectangular-watch-with-timeless-styling-3-300x169.png?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] Anthropic เผยข้อมูลผู้ใช้ Claude รั่วไหลไปยังบริษัทตรวจจับทุจริต</title>
+      <link>https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor/</guid>
+      <pubDate>Sat, 02 Jan 2027 05:36:00 +0700</pubDate>
+      <description>&lt;p&gt;Anthropic ยอมรับว่าข้อมูลของผู้ใช้ Claude เช่น ชื่อแชท โปรเจกต์ และตำแหน่งที่ตั้งอุปกรณ์ถูกส่งไปยังบริษัท Sift โดยไม่ได้ตั้งใจ เหตุการณ์นี้เกิดขึ้นกับผู้ใช้ Claude บนเว็บและ Claude Desktop รวมถึง Claude Code และ Claude Duet ในช่วงเวลาที่แตกต่างกันตั้งแต่เดือนมิถุนายน 2024 ถึงธันวาคม 2026 ทางบริษัทระบุว่ากำลังแก้ไขปัญหาและให้ Sift ลบข้อมูลดังกล่าวออกจากระบบแล้ว พร้อมแนะนำให้ผู้ใช้บนมือถืออัปเดตแอปพลิเคชันเป็นเวอร์ชันล่าสุด และรีเฟรชแท็บหรือรีสตาร์ทแอปบนเดสก์ท็อปเพื่อความปลอดภัย&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/anthropic-says-some-user-data-was-unintentionally-sent-to-a-fraud-detection-vendor/l-intro-1798828277.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] ซัมซุงจัดโปรโมชั่นลดราคา Galaxy Z Fold8 สูงสุด 400 ดอลลาร์</title>
+      <link>https://www.gsmarena.com/deals_the_galaxy_z_fold8_is_300_off_while_the_z_fold8_ultra_is_400_off-news-76120.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/deals_the_galaxy_z_fold8_is_300_off_while_the_z_fold8_ultra_is_400_off-news-76120.php</guid>
+      <pubDate>Sat, 02 Jan 2027 05:02:02 +0700</pubDate>
+      <description>&lt;p&gt;สมาร์ทโฟนจอพับ Samsung Galaxy Z Fold8 และ Z Fold8 Ultra กำลังลดราคาพิเศษต้อนรับปีใหม่โดยรุ่นปกติลดลง 300 ดอลลาร์และรุ่น Ultra ลดลง 400 ดอลลาร์ ทำให้รุ่นเริ่มต้น 12/256GB เหลือราคา 1,600 ดอลลาร์ ขณะที่รุ่น Z Fold8 Ultra วางขายในราคา 1,700 ดอลลาร์ นอกจากนี้ยังมีตัวเลือกเครื่องรีฟอบิชจาก Walmart ที่ราคาถูกลงกว่าเดิม ส่วนสมาร์ทโฟนรุ่นอื่นๆ อย่าง Galaxy S26 FE ยังคงราคาอยู่ที่ 600 ดอลลาร์ ทำให้รุ่น Galaxy A57 ที่ราคาต่ำกว่า 400 ดอลลาร์เป็นอีกตัวเลือกที่น่าสนใจสำหรับผู้ที่ต้องการประหยัดงบ&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-30-us/-184x111/gsmarena_000.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/26/12/weekly-deals-30-us/-184x111/gsmarena_000.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] Plaud ประกาศเหตุการณ์ข้อมูลรั่วไหล แฮกเกอร์อาจเข้าถึงเสียงบันทึก</title>
+      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+      <guid isPermaLink="false">https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</guid>
+      <pubDate>Sat, 02 Jan 2027 04:08:31 +0700</pubDate>
+      <description>&lt;p&gt;Plaud แบรนด์อุปกรณ์บันทึกเสียงและสรุปการประชุมด้วย AI ยอดนิยม ประกาศว่าระบบถูกแฮกเกอร์เข้าถึงข้อมูลส่วนตัวของลูกค้าบางส่วน ซึ่งรวมถึงไฟล์บันทึกเสียง บทสนทนาที่ถอดข้อความ และสรุปจาก AI เหตุการณ์ดังกล่าวตรวจพบเมื่อวันที่ 15 ธันวาคมที่ผ่านมา โดยทางบริษัทได้ทำการปิดกั้นการเข้าถึง แจ้งเจ้าหน้าที่ตำรวจ และตรวจสอบความปลอดภัยของ AWS คลาวด์สตอเรจเรียบร้อยแล้ว บริษัทยังไม่เปิดเผยจำนวนผู้ใช้งานที่ได้รับผลกระทบที่แน่ชัด แต่ระบุว่าจะติดต่อแจ้งเตือนผู้ใช้ที่ได้รับผลกระทบโดยตรงพร้อมมอบบริการฟรีเพิ่มอีก 90 วัน&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] Casio เปิดตัว G-Shock ดีไซน์แนว Gorpcore แบตเตอรี่ใช้งานนาน 10 ปี</title>
+      <link>https://www.gizmochina.com/2027/01/01/casio-ga-010cg-and-gd-010cg-watches-launched-specs-price/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2027/01/01/casio-ga-010cg-and-gd-010cg-watches-launched-specs-price/</guid>
+      <pubDate>Sat, 02 Jan 2027 03:15:45 +0700</pubDate>
+      <description>&lt;p&gt;Casio เปิดตัวนาฬิกา G-Shock ซีรีส์ GA-010CG และ GD-010CG ใหม่ในญี่ปุ่น โดยเน้นดีไซน์สไตล์เอาต์ดอร์ผสมผสานโครงสร้างพลาสติกชีวภาพและแบตเตอรี่ที่ใช้งานได้ยาวนานถึง 10 ปี ตัวเรือนใช้โครงสร้าง Carbon Core Guard ป้องกันแรงกระแทกและกันน้ำลึก 200 เมตร มีให้เลือกในโทนสีน้ำเงินและสีเทาแบบด้าน รุ่นไฮบริด GA-010CG ราคา 20,350 เยน หรือประมาณ 125 ดอลลาร์ ส่วนรุ่นดิจิทัล GD-010CG ราคา 17,050 เยน หรือประมาณ 105 ดอลลาร์ ทั้งสองรุ่นเปิดให้พรีออเดอร์แล้วและพร้อมจัดส่งภายในเดือนนี้&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2027/01/casio-ga-010cg-and-gd-010cg-watches-3-300x188.png?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2027/01/casio-ga-010cg-and-gd-010cg-watches-3-300x188.png?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] Samsung Galaxy Buds On อาจเพิ่ม 2 สีใหม่ในตลาดยยุโรปต้นปีหน้า</title>
+      <link>https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/samsung_galaxy_buds_on_could_get_two_new_colors_for_europe-news-76143.php</guid>
+      <pubDate>Sat, 02 Jan 2027 03:01:03 +0700</pubDate>
+      <description>&lt;p&gt;หูฟังแบบคลิปออนรุ่นแรกของซัมซุงอย่าง Samsung Galaxy Buds On ซึ่งเดิมทีวางจำหน่ายเฉพาะสีดำในเกาหลีใต้และสหรัฐอเมริกา อาจมีตัวเลือกสีใหม่เพิ่มขึ้น ข้อมูลจากโค้ดใน One UI 9.5 Beta 3 เผยให้เห็นรหัสสี ABLE_BLACK, ABLE_WHITE และ ABLE_BEIGE ซึ่งยืนยันการมาของสีขาวและสีเบจเพิ่มเติม หูฟังรุ่นนี้มีกำหนดวางจำหน่ายในยุโรปช่วงต้นปี 2027 หรือสัปดาห์ที่สามของเดือนมกราคม ซึ่งคาดว่าจะเป็นจังหวะเวลาที่เหมาะสมในการเปิดตัวสีใหม่เหล่านี้&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/27/01/samsung-galaxy-buds-on-more-colors/-184x111/gsmarena_000.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/27/01/samsung-galaxy-buds-on-more-colors/-184x111/gsmarena_000.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[9to5Google] กูเกิลเผยมุมมองการเปิดตัวฟีเจอร์ Pixel HiLight บนสมาร์ทโฟน Pixel</title>
+      <link>https://9to5google.com/2027/01/01/pixel-hilight-potential/</link>
+      <guid isPermaLink="false">https://9to5google.com/2027/01/01/pixel-hilight-potential/</guid>
+      <pubDate>Sat, 02 Jan 2027 03:00:00 +0700</pubDate>
+      <description>&lt;p&gt;ฟีเจอร์ไฟแจ้งเตือน HiLight บน Pixel 11 Pro, Pro XL และ Fold ได้รับเสียงสะท้อนว่าเริ่มต้นเปิดตัวด้วยฟีเจอร์ที่จำกัดเกินไป อย่างไรก็ตาม ฟีเจอร์นี้ได้กลายเป็นเครื่องมือที่ผู้ใช้งานได้ใช้เป็นประจำในเวลาต่อมา และมองว่ากูเกิลควรพัฒนาต่อยอดฟีเจอร์นี้ให้ดียิ่งขึ้น เพื่อให้มันกลายเป็นจุดเด่นสำคัญที่ช่วยสร้างความแตกต่างให้กับสมาร์ทโฟนตระกูล Pixel ในอนาคต&lt;/p&gt;&lt;p&gt;ที่มา: 9to5Google&lt;/p&gt;</description>
+      <enclosure url="https://9to5google.com/wp-content/uploads/sites/4/2026/08/Pixel-11-Pro-Hilight-Phone-Call.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/png" length="0" />
+      <media:content url="https://9to5google.com/wp-content/uploads/sites/4/2026/08/Pixel-11-Pro-Hilight-Phone-Call.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] ทีมนักวิจัยจีนใช้ฟองสบู่จำลองพฤติกรรมกระแสน้ำวนควอนตัมสุดขั้ว</title>
+      <link>https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/</link>
+      <guid isPermaLink="false">https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/</guid>
+      <pubDate>Sat, 02 Jan 2027 02:01:50 +0700</pubDate>
+      <description>&lt;p&gt;นักวิจัยจากมหาวิทยาลัยชิงหัวในปักกิ่งค้นพบวิธีจำลองพฤติกรรมของของไหลควอนตัมที่ซับซ้อนโดยใช้ฟองสบู่และฟิล์มน้ำยาล้างจาน เนื่องจากคลื่นขนาดเล็กในฟิล์มสบู่มีทางคณิตศาสตร์ที่สอดคล้องกับพฤติกรรมในของไหลควอนตัม การทดลองนี้นับเป็นการสร้างแบบจำลองลวดลายของคลื่นที่ปกติแล้วต้องอาศัยอุณหภูมิใกล้ศูนย์องศาสัมบูรณ์ ซึ่งจะช่วยให้นักฟิสิกส์สามารถศึกษาและเข้าใจระบบควอนตัมที่ซับซ้อนได้ง่ายและมีต้นทุนต่ำลงผ่านการทดลองบนโต๊ะทำงาน&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] Google ปรับขึ้นราคา Pixel 11 สูงสุดถึง 350 ดอลลาร์สหรัฐ</title>
+      <link>https://www.theverge.com/tech/1063999/google-pixel-11-price-hike</link>
+      <guid isPermaLink="false">https://www.theverge.com/tech/1063999/google-pixel-11-price-hike</guid>
+      <pubDate>Sat, 02 Jan 2027 01:03:32 +0700</pubDate>
+      <description>&lt;p&gt;Google ประกาศปรับขึ้นราคาสมาร์ทโฟนตระกูล Pixel 11 ทุกรุ่น โดยรุ่นพื้นฐานอย่าง Pixel 11 Pro ปรับราคาจาก 1,099 ดอลลาร์ เป็น 1,199 ดอลลาร์ และรุ่นความจุ 1TB สูงขึ้นถึง 350 ดอลลาร์ จากเดิม 1,449 ดอลลาร์ เป็น 1,799 ดอลลาร์ การปรับราคาครั้งนี้ยังส่งผลกระทบไปยังรุ่น Pixel 11 Pro XL และ Pixel 11 Pro Fold ด้วย สาเหตุหลักมาจากภาวะตลาดหน่วยความจำและสต็อกสินค้าที่ตึงตัวเนื่องจากความต้องการเทคโนโลยี AI ที่สูงขึ้น การขึ้นราคาทำให้สมาร์ทโฟนรุ่นนี้มีราคาสูงขึ้นกว่ารุ่นก่อนหน้าอย่างมากและกระทบต่อผู้บริโภคที่ต้องการซื้อเครื่องความจุสูง&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[GSMArena] Google ปรับขึ้นราคา Pixel 11 Series ทั่วโลกหนีต้นทุนหน่วยความจำพุ่ง</title>
+      <link>https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php</link>
+      <guid isPermaLink="false">https://www.gsmarena.com/google_pixel_11_series_prices_go_up_across_the_board-news-76142.php</guid>
+      <pubDate>Sat, 02 Jan 2027 01:01:02 +0700</pubDate>
+      <description>&lt;p&gt;Google ปรับขึ้นราคาสมาร์ทโฟน Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL และ Pixel 11 Pro Fold ในสหรัฐอเมริกา สหราชอาณาจักร สหภาพยุโรป และอินเดีย รุ่นที่ได้รับผลกระทบมากที่สุดคือ Pixel 11 Pro ในสหรัฐฯ ที่ราคาขยับขึ้นทุกความจุ โดยรุ่น 1TB พุ่งไปถึง 1,799 ดอลลาร์ สำหรับประเทศอินเดียราคาเพิ่มขึ้นราว 10,000 ถึง 15,000 รูปี ขณะที่ญี่ปุ่นรุ่นท็อปราคาพุ่งสูงขึ้นถึง 29% การปรับราคาครั้งนี้สอดคล้องกับคำเตือนของผู้บริหาร Google ก่อนหน้านี้ว่าต้นทุนหน่วยความจำที่สูงขึ้นจะส่งผลให้ต้องมีการปรับราคาตามความเป็นจริงของตลาด&lt;/p&gt;&lt;p&gt;ที่มา: GSMArena&lt;/p&gt;</description>
+      <enclosure url="https://fdn.gsmarena.com/imgroot/news/27/01/google-pixel-11-series-price-hike/-184x111/gsmarena_000.jpg" type="image/png" length="0" />
+      <media:content url="https://fdn.gsmarena.com/imgroot/news/27/01/google-pixel-11-series-price-hike/-184x111/gsmarena_000.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] ผลการศึกษาชี้เศษซากแบคทีเรียสามารถรีเซ็ตนาฬิกาชีวภาพในเซลล์ได้</title>
+      <link>https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/</link>
+      <guid isPermaLink="false">https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:01:02 +0700</pubDate>
+      <description>&lt;p&gt;ทีมนักชีววิทยาจากมหาวิทยาลัยเอดินบะระและมหาวิทยาลัยแคลิฟอร์เนีย ซานตาครูซ ค้นพบว่าเศษซากแบคทีเรียสามารถรีเซ็ตนาฬิกาภายในเซลล์ของสิ่งมีชีวิตได้ จากการทดลองในห้องปฏิบัติการพบว่าการสัมผัสกับแบคทีเรีย (รวมถึงแบคทีเรียที่ตายแล้ว) สามารถทำให้วงจรกำหนดเวลาของเซลล์ปอดหนูเปลี่ยนไปมากถึง 12 ชั่วโมง เซลล์ของมนุษย์ พืช และสาหร่ายก็ตอบสนองเช่นกันแต่น้อยกว่า ทีมนักวิจัยเชื่อว่าจุลินทรีย์รอบตัวอาจทำหน้าที่เป็นสัญญาณบอกเวลาที่ร่างกายมองข้ามไป การค้นพบนี้ช่วยให้เข้าใจกลไกการทำงานของนาฬิกาชีวภาพและอิทธิพลของจุลินทรีย์ที่มีต่อสุขภาพร่างกายมนุษย์มากขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2189065780-1152x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] Anthropic ยอมรับเผลอส่งข้อมูลแชทและพิกัดผู้ใช้ให้บริษัทอื่นนานกว่า 2 ปี</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+      <guid isPermaLink="false">https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
+      <pubDate>Fri, 01 Jan 2027 23:56:47 +0700</pubDate>
+      <description>&lt;p&gt;Anthropic เปิดเผยว่าระบบของ Claude ได้ส่งชื่อบทสนทนาและข้อมูลตำแหน่งที่ตั้งของผู้ใช้งานไปยัง Sift ซึ่งเป็นแพลตฟอร์มป้องกันการฉ้อโกงภายนอก โดยไม่ได้ตั้งใจติดต่อกันนานกว่าสองปี ข้อมูลที่รั่วไหลรวมถึงหัวข้อแชทจากเว็บและเดสก์ท็อป รวมถึงพิกัดตำแหน่งจากแอปมือถือในช่วงที่ผู้ใช้เปิดใช้งานสิทธิ์ การแชร์ข้อมูลนี้เกิดขึ้นตั้งแต่วันที่มิถุนายน 2024 ถึงธันวาคม 2026 ทางบริษัทกำลังร่วมมือกับ Sift เพื่อลบข้อมูลทั้งหมดทิ้งและยืนยันว่า Sift จะไม่นำข้อมูลไปใช้ฝึกฝนโมเดล เหตุการณ์นี้ส่งผลกระทบโดยตรงต่อความเป็นส่วนตัวของผู้ใช้และทำให้บริษัทต้องเร่งตรวจสอบความปลอดภัยของข้อมูลครั้งใหญ่&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] Plaud เผยข้อมูลบันทึกเสียงและสรุป AI ของลูกค้าบางส่วนถูกเจาะระบบ</title>
+      <link>https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/</guid>
+      <pubDate>Fri, 01 Jan 2027 23:50:29 +0700</pubDate>
+      <description>&lt;p&gt;บริษัทผู้พัฒนาเครื่องมือบันทึกเสียง AI อย่าง Plaud ออกมายอมรับว่าเกิดเหตุการณ์ความปลอดภัยทางไซเบอร์ โดยผู้ไม่ประสงค์ดีสามารถเข้าถึงไฟล์บันทึกเสียง ข้อความถอดเสียง และบทสรุป AI ของลูกค้าบางส่วนได้ เหตุการณ์ดังกล่าวถูกพบเมื่อวันที่ 15 ธันวาคม และส่งผลกระทบต่อพื้นที่จัดเก็บข้อมูลบนคลาวด์ AWS ในสัดส่วนจำกัด ทางบริษัทได้ดำเนินการแก้ไขปัญหาและแจ้งเตือนลูกค้าที่ได้รับผลกระทบผ่านทางอีเมลแล้ว พร้อมมอบสมาชิกฟรี 90 วันเพื่อเป็นการเยียวยา แม้จะยังไม่มีหลักฐานว่าข้อมูลถูกนำไปใช้ในทางที่ผิด แต่เหตุการณ์นี้สร้างความกังวลด้านความปลอดภัยของข้อมูลส่วนบุคคลสำหรับผู้ใช้งาน&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/l-intro-1798821958.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] หนังสือตีแผ่เรื่องราวเหล่านักเขียนโปรแกรมหญิงผู้ปิดทองหลังพระของ NSA</title>
+      <link>https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/</link>
+      <guid isPermaLink="false">https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/</guid>
+      <pubDate>Fri, 01 Jan 2027 23:21:15 +0700</pubDate>
+      <description>&lt;p&gt;อีลีน บัคโฮลทซ์ (Eileen Buckholtz) อดีตนักวิทยาศาสตร์คอมพิวเตอร์ของสำนักงานความมั่นคงแห่งชาติสหรัฐอเมริกา (NSA) ได้ตีพิมพ์หนังสือเล่มใหม่ชื่อ Queens of Code เพื่อบอกเล่าเรื่องราวของโปรแกรมเมอร์หญิงผู้มีบทบาทสำคัญในยุค 1960 ถึง 1980 ซึ่งมักถูกมองข้าม หนังสือเล่มนี้รวบรวมเรื่องราวผ่านแบบสอบถามที่ต้องผ่านการตรวจสอบความปลอดภัยอย่างเข้มงวดจาก NSA ถึง 8 รอบ เนื่องจากข้อมูลส่วนใหญ่ยังคงเป็นความลับระดับชาติ การตีพิมพ์ครั้งนี้ช่วยยกย่องความสามารถและเปิดเผยประวัติศาสตร์หน้าสำคัญของสตรีผู้บุกเบิกเทคโนโลยีคอมพิวเตอร์ที่เคยต้องเก็บงำความลับมานานหลายทศวรรษ&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/codequeensTOP-1152x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[9to5Google] Plaud แจ้งเตือนลูกค้าหลังเกิดเหตุการณ์ข้อมูลรั่วไหล</title>
+      <link>https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/</link>
+      <guid isPermaLink="false">https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/</guid>
+      <pubDate>Fri, 01 Jan 2027 23:18:19 +0700</pubDate>
+      <description>&lt;p&gt;Plaud ส่งจดหมายแจ้งเตือนผู้ใช้งานฮาร์ดแวร์บันทึกเสียงและสมัครสมาชิกข้อมูล หลังเกิดเหตุด้านความปลอดภัยทางไซเบอร์ เหตุการณ์ดังกล่าวส่งผลกระทบต่อไฟล์บันทึกเสียงของผู้ใช้และไฟล์ถอดเสียงที่จัดเก็บไว้ในแอปพลิเคชันของบริษัท ทั้งนี้ ทางบริษัทยังไม่ได้เปิดเผยรายละเอียดเชิงลึกเกี่ยวกับจำนวนผู้ได้รับผลกระทบหรือสาเหตุที่แน่ชัด การรั่วไหลนี้สร้างความกังวลเรื่องความเป็นส่วนตัวและความปลอดภัยของข้อมูลเสียงส่วนบุคคลของผู้ใช้งานอย่างมาก เนื่องจากเป็นข้อมูลที่มีความอ่อนไหวสูง&lt;/p&gt;&lt;p&gt;ที่มา: 9to5Google&lt;/p&gt;</description>
+      <enclosure url="https://9to5google.com/wp-content/uploads/sites/4/2025/06/Desk-Roundup-2025-Plaud-Note-2.jpg?quality=82&amp;strip=all&amp;w=1600" type="image/png" length="0" />
+      <media:content url="https://9to5google.com/wp-content/uploads/sites/4/2025/06/Desk-Roundup-2025-Plaud-Note-2.jpg?quality=82&amp;strip=all&amp;w=1600" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] Disney ปล่อยตัวอย่างเต็มซีรีส์ Ahsoka ซีซั่น 2</title>
+      <link>https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/</link>
+      <guid isPermaLink="false">https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/</guid>
+      <pubDate>Fri, 01 Jan 2027 21:11:07 +0700</pubDate>
+      <description>&lt;p&gt;Disney+ ปล่อยตัวอย่างเต็มความยาวของซีรีส์ Star Wars: Ahsoka ซีซั่น 2 ซึ่งมีกำหนดฉาย 2 ตอนแรกในวันที่ 20 มกราคม 2027 เรื่องราวในซีซั่นนี้จะติดตามการเดินทางของ Ahsoka และ Sabine ในต่างกาแล็กซี ขณะที่ผองเพื่อนต้องรับมือกับ Grand Admiral Thrawn ที่ฟื้นคืนกำลังพลเพื่อทำสงครามกับ New Republic นักแสดงหลักอย่าง Rosario Dawson และ Hayden Christensen กลับมารับบทเดิม พร้อมการเสริมทัพด้วยตัวละครใหม่และฉากแอ็กชันจัดเต็ม&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2027/01/ahsoka-1152x648-1798811831.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] แดรกคูลาและแฟรงเกนสไตน์เวอร์ชันภาพยนตร์ปี 1931 หลุดสู่สาธารณสมบัติ</title>
+      <link>https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein</link>
+      <guid isPermaLink="false">https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein</guid>
+      <pubDate>Fri, 01 Jan 2027 21:00:00 +0700</pubDate>
+      <description>&lt;p&gt;วันสาธารณสมบัติประจำปี 2027 ทำให้ผลงานภาพยนตร์คลาสสิกปี 1931 อย่าง Dracula ที่นำแสดงโดย Bela Lugosi และ Frankenstein ที่นำแสดงโดย Boris Karloff กลายเป็นสมบัติสาธารณะที่ทุกคนสามารถนำไปรีใช้และดัดแปลงได้อิสระในสหรัฐอเมริกา รวมถึงภาพยนตร์ Dr. Jekyll and Mr. Hyde และผลงานยุคแรกของ Dr. Seuss การปลดล็อกนี้เกิดขึ้นหลังจากถูกคุ้มครองตามกฎหมายลิขสิทธิ์มายาวนานหลายทศวรรษ แม้ว่าบริษัทอย่าง Universal จะยังคงถือเครื่องหมายการค้าอยู่ แต่บุคคลทั่วไปสามารถนำเนื้อหาต้นฉบับไปสร้างสรรค์ผลงานใหม่ได้แล้ว&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] Honor คอนเฟิร์มเปิดตัวสมาร์ทโฟนจอพับทรงกว้างรุ่นแรกในงาน MWC 2027</title>
+      <link>https://www.gizmochina.com/2027/01/01/honor-confirms-first-wide-foldable-mwc-2027/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2027/01/01/honor-confirms-first-wide-foldable-mwc-2027/</guid>
+      <pubDate>Fri, 01 Jan 2027 20:21:48 +0700</pubDate>
+      <description>&lt;p&gt;ซีอีโอ Honor นาม Li Jian ยืนยันว่าบริษัทเตรียมเปิดตัวสมาร์ทโฟนจอพับทรงกว้างรุ่นแรกของแบรนด์ พร้อมผลิตภัณฑ์ด้านการถ่ายภาพชิ้นใหม่ในงาน MWC 2027 ที่เมืองบาร์เซโลนา ประเทศสเปน ซึ่งจะจัดขึ้นระหว่างวันที่ 1 ถึง 4 มีนาคม 2027 มือถือจอพับรุ่นนี้จะมาพร้อมเทคโนโลยีสีสไตล์ภาพยนตร์จากความร่วมมือกับแบรนด์ ARRI และคำโปรยว่าหน้าจอจะไร้รอยพับโดยสิ้นเชิง บริษัทยังไม่เปิดเผยราคาและรายละเอียดสเปกแบบเต็มในขณะนี้&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2027/01/honor-wide-foldable-mwc-2027-featured-300x169.jpg?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2027/01/honor-wide-foldable-mwc-2027-featured-300x169.jpg?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] สหรัฐฯ บังคับใช้กฎหมายเทคโนโลยีใหม่ ควบคุม AI และโซเชียลมีเดีย</title>
+      <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+      <guid isPermaLink="false">https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 20:00:00 +0700</pubDate>
+      <description>&lt;p&gt;หลายรัฐในสหรัฐฯ เช่น แคลิฟอร์เนียและนิวยอร์ก เริ่มบังคับใช้กฎหมายเทคโนโลยีชุดใหม่ตั้งแต่วันที่ 1 มกราคม 2027 กฎหมายเหล่านี้มุ่งเน้นการจำกัดฟีดอัลกอริทึมโซเชียลมีเดียสำหรับเด็ก ควบคุมการใช้งาน AI แชทบอต และบังคับให้บริษัทผู้พัฒนาโมเดล AI ระดับแนวหน้าต้องมีความโปร่งใส รวมถึงกฎหมายความปลอดภัยด้านพลังงานสำหรับศูนย์ข้อมูล นอกจากนี้ยังมีการออกกฎหมายกำหนดให้แพลตฟอร์มต้องติดป้ายกำกับคอนเทนต์ที่สร้างจาก AI อย่างชัดเจนเพื่อป้องกันปัญหาเฟคนิวส์&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[The Verge] คาดการณ์ทิศทางเทคโนโลยีในงานจัดแสดง CES 2027</title>
+      <link>https://www.theverge.com/tech/1063871/ces-2027-what-to-expect</link>
+      <guid isPermaLink="false">https://www.theverge.com/tech/1063871/ces-2027-what-to-expect</guid>
+      <pubDate>Fri, 01 Jan 2027 20:00:00 +0700</pubDate>
+      <description>&lt;p&gt;มหกรรมเทคโนโลยี CES 2027 เตรียมเปิดฉากขึ้นที่ลาสเวกัส สัปดาห์นี้จะเต็มไปด้วยการเปิดตัวแล็ปท็อป ทีวี หุ่นยนต์อัจฉริยะ และเทคโนโลยีด้านสุขภาพ ตลาดแล็ปท็อปในปีนี้คาดว่าจะเน้นรุ่นราคาประหยัดและความคุ้มค่าท่ามกลางวิกฤตราคาหน่วยความจำ พร้อมกับการปรับปรุงซอฟต์แวร์และการประมวลผล AI บนอุปกรณ์ ขณะที่ฝั่งสมาร์ตโฮมจะเน้นเทคโนโลยีที่ตรวจจับผู้ใช้งานภายในบ้านอย่างแม่นยำยิ่งขึ้น พร้อมทั้งมีการคาดการณ์ว่าจะได้เห็นหุ่นยนต์และแกดเจ็ตแปลกใหม่ตบเท้าเข้าร่วมงานเป็นจำนวนมาก&lt;/p&gt;&lt;p&gt;ที่มา: The Verge&lt;/p&gt;</description>
+      <enclosure url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" type="image/png" length="0" />
+      <media:content url="https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&amp;strip=all&amp;crop=0,0,100,100" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] นักบรรพชีวินวิทยาค้นพบซากดึกดำบรรพ์หมึกโบราณขนาดมหึมา</title>
+      <link>https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/</link>
+      <guid isPermaLink="false">https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/</guid>
+      <pubDate>Fri, 01 Jan 2027 20:00:00 +0700</pubDate>
+      <description>&lt;p&gt;ทีมนักวิทยาศาสตร์ขุดพบซากโครงกระดูกภายในหรือ rostrum ของหมึกโบราณสายพันธุ์ใหม่ในชั้นหิน formazione Sundance รัฐไวโอมิง สัตว์ดึกดำบรรพ์ชนิดนี้มีชื่อวิทยาศาสตร์ว่า Wyoteuthis linsterorum มีชีวิตอยู่ในช่วงยุคจูราสสิกเมื่อประมาณ 168 ถึง 157 ล้านปีก่อน จุดเด่นคือส่วนประกอบกระดูกมีความหนาและกว้างที่สุดเท่าที่เคยพบในกลุ่มบีเลมนิตหรือบรรพบุรุษหมึกโบราณ การใช้เทคโนโลยี CT Scan ช่วยให้ทีมนักวิจัยสามารถศึกษาโครงสร้างภายในโดยไม่ทำลายตัวอย่างฟอสซิลหายากนี้ได้&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-523669038-1152x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] Vivo เปิดตัวพาวเวอร์แบงค์ 33W ความจุ 20,000mAh สีฟ้าใหม่ล่าสุด</title>
+      <link>https://www.gizmochina.com/2027/01/01/vivo-clear-sky-blue-power-bank-20000mah-33w-launched-specs-price/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2027/01/01/vivo-clear-sky-blue-power-bank-20000mah-33w-launched-specs-price/</guid>
+      <pubDate>Fri, 01 Jan 2027 19:49:03 +0700</pubDate>
+      <description>&lt;p&gt;Vivo เพิ่มตัวเลือกสีฟ้า Clear Sky Blue ให้กับพาวเวอร์แบงค์ความจุ 20,000mAh รุ่นความเร็ว 33W โดยวางจำหน่ายในราคาโปรโมชั่น 189 หยวน หรือประมาณ 28 ดอลลาร์สหรัฐ ตัวเครื่องใช้วัสดุกันไฟ บรรจุแบตเตอรี่ลิเธียมไอออนโพลิเมอร์ 74Wh ซึ่งผ่านเกณฑ์สามารถนำขึ้นเครื่องบินได้ มีพอร์ตเชื่อมต่อและสายชาร์จ USB-C ในตัว รองรับการชาร์จเร็วสูงสุด 33W และชาร์จอุปกรณ์พร้อมกันได้สูงสุด 3 เครื่อง พร้อมหน้าจอดิจิทัลแสดงสถานะแบตเตอรี่และระบบความปลอดภัยมาตรฐานครบถ้วน&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2027/01/vivo-clear-sky-blue-color-power-bank-300x188.png?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2027/01/vivo-clear-sky-blue-color-power-bank-300x188.png?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] Google ปรับขึ้นราคา Pixel 11 Pro ในหลายประเทศทั่วโลก</title>
+      <link>https://www.gizmochina.com/2027/01/01/pixel-11-pro-price-hike-us-uk-germany-japan/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2027/01/01/pixel-11-pro-price-hike-us-uk-germany-japan/</guid>
+      <pubDate>Fri, 01 Jan 2027 19:32:17 +0700</pubDate>
+      <description>&lt;p&gt;Google ประกาศปรับขึ้นราคาสมาร์ตโฟน Pixel 11 Pro บน Google Store อย่างเป็นทางการในสหรัฐอเมริกา สหราชอาณาจักร เยอรมนี และญี่ปุ่น โดยรุ่นเริ่มต้น 256GB ในสหรัฐฯ ปรับขึ้น 100 ดอลลาร์ เป็น 1,199 ดอลลาร์ ขณะที่รุ่นความจุสูงในญี่ปุ่นอย่าง 1TB ราคาพุ่งขึ้นราว 29% ส่วนรุ่นพับได้อย่าง Pixel 11 Pro Fold ก็ปรับราคาเริ่มต้นเป็น 1,999 ดอลลาร์เช่นกัน การปรับขึ้นราคาครั้งนี้สอดคล้องกับคำเตือนของผู้บริหาร Google ก่อนหน้านี้เกี่ยวกับต้นทุนชิ้นส่วนหน่วยความจำที่มีราคาสูงขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2027/01/google-pixel-11-pro-colors-featured-300x169.jpg?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2027/01/google-pixel-11-pro-colors-featured-300x169.jpg?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Ars Technica] ปีแห่งความก้าวหน้าของ Physical AI แต่ยังคงมีความท้าทาย</title>
+      <link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</link>
+      <guid isPermaLink="false">https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</guid>
+      <pubDate>Fri, 01 Jan 2027 19:00:59 +0700</pubDate>
+      <description>&lt;p&gt;ปี 2026 ถือเป็นปีทองของเทคโนโลยี Physical AI ทั้งการใช้งานหุ่นยนต์และโดรนอัตโนมัติในภารกิจภาคสนาม การจัดส่งสินค้าของ Amazon ตลอดจนหุ่นยนต์ฮิวแมนนอยด์จากบริษัทชั้นนำอย่าง Tesla, Nvidia และ Boston Dynamics อย่างไรก็ตาม ระบบเหล่านี้ยังมีข้อจำกัดด้านความซับซ้อนในการจัดการสถานการณ์จริง ข้อมูลสำหรับฝึกสอนที่ไม่เพียงพอ พลังงานแบตเตอรี่ และต้นทุนการพัฒนาที่สูง ทำให้หุ่นยนต์จำนวนมากยังต้องอาศัยการควบคุมจากมนุษย์ และเป็นบทเรียนสำคัญก่อนก้าวสู่ปี 2027&lt;/p&gt;&lt;p&gt;ที่มา: Ars Technica&lt;/p&gt;</description>
+      <enclosure url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg" type="image/png" length="0" />
+      <media:content url="https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-drones-in-Papillon-1152x648.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Gizmochina] Seiko เปิดตัวนาฬิกาใหม่เดือนมกราคม 2027 โดดเด่นด้วยหน้าปัดฟ้า</title>
+      <link>https://www.gizmochina.com/2027/01/01/seiko-january-2027-watches-5-sports-turquoise-dial/</link>
+      <guid isPermaLink="false">https://www.gizmochina.com/2027/01/01/seiko-january-2027-watches-5-sports-turquoise-dial/</guid>
+      <pubDate>Fri, 01 Jan 2027 18:43:28 +0700</pubDate>
+      <description>&lt;p&gt;Seiko เตรียมวางจำหน่ายนาฬิกาข้อมือรุ่นใหม่ 5 รุ่นในเดือนมกราคม 2027 โดยมีรุ่นเด่นคือ Seiko 5 Sports หน้าปัดสีฟ้าเทอร์ควอยซ์สไตล์สปอร์ตยุค 80s ตัวเรือนสแตนเลสสตีลมีให้เลือกขนาด 37.4 มม. และ 32 มม. พร้อมกลไกออโตเมติก นอกจากนี้ยังมีรุ่น Presage ดีไซน์สวนญี่ปุ่นยามหิมะตกและนาฬิกาโครโนグラフแบบควอตซ์ ราคาเริ่มต้นในอังกฤษอยู่ที่ประมาณ 330 ถึง 490 ปอนด์ เรื่องนี้น่าสนใจสำหรับผู้ที่ชื่นชอบนาฬิกาแฟชั่นกลิ่นอายคลาสสิกที่ได้วัสดุและกลไกคุณภาพสูงจากแบรนด์ญี่ปุ่นชั้นนำ&lt;/p&gt;&lt;p&gt;ที่มา: Gizmochina&lt;/p&gt;</description>
+      <enclosure url="https://www.gizmochina.com/wp-content/uploads/2027/01/seiko-january-2027-five-watches-featured-300x169.jpg?x77172" type="image/png" length="0" />
+      <media:content url="https://www.gizmochina.com/wp-content/uploads/2027/01/seiko-january-2027-five-watches-featured-300x169.jpg?x77172" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Android Authority] แนะนำ 3 ทางเลือกฟรีสำหรับเชื่อมต่อมือถือกับพีซีโดยไม่ต้องใช้บัญชีไมโครซอฟท์</title>
+      <link>https://www.androidauthority.com/phone-link-alternatives-android-windows-integration-3750582/</link>
+      <guid isPermaLink="false">https://www.androidauthority.com/phone-link-alternatives-android-windows-integration-3750582/</guid>
+      <pubDate>Fri, 01 Jan 2027 17:00:46 +0700</pubDate>
+      <description>&lt;p&gt;แอปพลิเคชัน Phone Link ของไมโครซอฟท์อาจเป็นวิธีหลักในการเชื่อมต่อโทรศัพท์ Android เข้ากับคอมพิวเตอร์ Windows แต่มีข้อจำกัดเรื่องการบังคับใช้บัญชีไมโครซอฟท์และฟีเจอร์ที่ไม่ครอบคลุมสำหรับทุกคน บทความนี้ได้แนะนำทางเลือกอื่นจำนวน 3 แอปพลิเคชันซึ่งใช้งานได้ฟรี เป็นโอเพนซอร์ส และไม่ต้องสมัครบัญชีใดๆ ทั้งสิ้น ตัวเลือกเหล่านี้ออกแบบมาเพื่อแก้ปัญหาการเชื่อมต่อในรูปแบบที่แตกต่างกันออกไป ทำให้ผู้ใช้งานมีความยืดหยุ่นและเป็นส่วนตัวในการโอนย้ายข้อมูลระหว่างมือถือและคอมพิวเตอร์มากขึ้น&lt;/p&gt;&lt;p&gt;ที่มา: Android Authority&lt;/p&gt;</description>
+      <enclosure url="https://www.androidauthority.com/wp-content/uploads/2026/12/Sefirah-KDE-Connect-and-PlainApp-open-on-a-Windows-11-laptop-scaled.jpg" type="image/png" length="0" />
+      <media:content url="https://www.androidauthority.com/wp-content/uploads/2026/12/Sefirah-KDE-Connect-and-PlainApp-open-on-a-Windows-11-laptop-scaled.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] FCC ไฟเขียวบริษัท Starcloud สร้างศูนย์ข้อมูล AI บนอวกาศ</title>
+      <link>https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/</guid>
+      <pubDate>Fri, 01 Jan 2027 10:39:33 +0700</pubDate>
+      <description>&lt;p&gt;คณะกรรมการกิจการสื่อสารแห่งชาติสหรัฐอเมริกาหรือ FCC อนุมัติให้บริษัท Starcloud ดำเนินการปล่อยดาวเทียมจำนวนสูงสุด 88,000 ดวง เพื่อสร้างศูนย์ข้อมูล AI บนวงโคจรต่ำของโลก โครงการนี้มีเป้าหมายเพื่อรองรับความต้องการประมวลผล AI ที่เติบโตอย่างรวดเร็ว โดยกำหนดกรอบเวลาให้เริ่มปล่อยดาวเทียมได้ภายในปี 2033 และแล้วเสร็จภายในปี 2040 อย่างไรก็ตาม โครงการนี้ยังคงเผชิญเสียงวิจารณ์จากนักวิชาการเกี่ยวกับปัญหาการระบายความร้อนและความเสี่ยงเรื่องขยะอวกาศ&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Engadget] ทดสอบ Googlebook โน้ตบุ๊กพลัง Android แทนคอมพิวเตอร์ได้จริงหรือ</title>
+      <link>https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/</link>
+      <guid isPermaLink="false">https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/</guid>
+      <pubDate>Fri, 01 Jan 2027 04:00:00 +0700</pubDate>
+      <description>&lt;p&gt;การรีวิวแล็ปท็อป Googlebook ระบบปฏิบัติการ Android เผยให้เห็นผลลัพธ์ที่หลากหลายหลังวางจำหน่ายมาช่วงหนึ่ง โดยตัวเครื่องฮาร์ดแวร์มีความสวยงามและน่าสนใจ เช่น รุ่น Dell XPS Googlebook ที่ใช้ชิป Snapdragon X Elite และ Lenovo Googlebook 14 ที่ใช้ Intel Core Ultra 5 ข้อจำกัดสำคัญที่ผู้ใช้ยังต้องเจอคือการสนับสนุนแอปพลิเคชันเดสก์ท็อปที่ยังมีจำกัดและการเชื่อมต่อกับมือถือที่ยังไม่สมบูรณ์แบบนัก เรื่องนี้น่าสนใจสำหรับผู้ใช้สาย Android ตัวยง แต่อาจยังไม่เหมาะกับผู้ที่ต้องการทำงานโปรหรือใช้งานแอปพลิเคชันสำนักงานทั่วไปอย่างเต็มรูปแบบ&lt;/p&gt;&lt;p&gt;ที่มา: Engadget&lt;/p&gt;</description>
+      <enclosure url="https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg" type="image/png" length="0" />
+      <media:content url="https://www.engadget.com/img/gallery/are-googlebooks-powerful-enough-to-replace-your-daily-laptop/l-intro-1798184470.jpg" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

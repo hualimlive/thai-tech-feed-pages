@@ -1,0 +1,172 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>Hacker News ภาษาไทย</title>
+    <link>https://news.ycombinator.com/</link>
+    <description>สรุปกระทู้ยอดนิยมบน Hacker News พร้อมความเห็นเด่น เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 02 Jan 2027 13:38:02 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/hackernews.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN] ไว้อาลัย สจ๊วต แบรนด์ ผู้ก่อตั้ง Whole Earth Catalog</title>
+      <link>https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html</link>
+      <guid isPermaLink="false">https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html</guid>
+      <pubDate>Sat, 02 Jan 2027 09:42:33 +0700</pubDate>
+      <description>&lt;p&gt;สจ๊วต แบรนด์ ผู้ทรงอิทธิพลทางวัฒนธรรมเทคโนโลยีและผู้ก่อตั้ง Whole Earth Catalog เสียชีวิตแล้วในวัย 88 ปี เขาเป็นที่จดจำจากแนวคิดการมองการณ์ไกล ข้ามศาสตร์ และคำคมเตือนสติเรื่องเทคโนโลยี คนในชุมชน Hacker News ร่วมแสดงความอาลัยและยกย่องให้เขาเป็นแรงบันดาลใจสำคัญที่เปลี่ยนชีวิตคนรุ่นก่อนจำนวนมาก&lt;/p&gt;&lt;p&gt;▲ 338 · 💬 55 · nytimes.com · กระทู้: https://news.ycombinator.com/item?id=51155532&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] กู้คืนตัวเกม StarCraft Ghost สำเร็จหลังจากถูกพับโปรเจกต์</title>
+      <link>https://ghost.hack.build</link>
+      <guid isPermaLink="false">https://ghost.hack.build</guid>
+      <pubDate>Sat, 02 Jan 2027 11:13:42 +0700</pubDate>
+      <description>&lt;p&gt;มีผู้กู้คืนไฟล์ตัวเกม StarCraft Ghost รุ่นปี 2004 ที่เกือบจะสูญหายไปแล้วให้กลับมาเล่นได้อีกครั้ง เกมนี้เป็นแนวแอ็กชันที่พัฒนาโดย Blizzard ก่อนจะถูกยกเลิกไปในปี 2006 ประเด็นนี้ทำให้ชุมชนพูดคุยถึงความคุ้มค่าในการนำเกมเก่าที่เคยถูกพับโครงการกลับมารีมาสเตอร์ และความหวังที่จะได้เห็นโปรเจกต์โบราณอื่น ๆ กลับมามีชีวิตอีกครั้ง&lt;/p&gt;&lt;p&gt;▲ 81 · 💬 22 · ghost.hack.build · กระทู้: https://news.ycombinator.com/item?id=51156201&lt;/p&gt;</description>
+      <enclosure url="https://ghost.hack.build/view/pictures/front/title.webp" type="image/png" length="0" />
+      <media:content url="https://ghost.hack.build/view/pictures/front/title.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] ถาม-ตอบ HN: เครื่องมืออะไรที่จะช่วยเลี่ยงการติดล็อกค่าย AI</title>
+      <link>https://news.ycombinator.com/item?id=51147014</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51147014</guid>
+      <pubDate>Fri, 01 Jan 2027 21:12:19 +0700</pubDate>
+      <description>&lt;p&gt;กระทู้พูดคุยถึงความกังวลเรื่องการพึ่งพาผู้ให้บริการ AI รายเดียวในงานพัฒนาซอฟต์แวร์ ท่ามกลางตลาดที่มีความผันผวนสูงและโมเดลใหม่ ๆ ที่ทยอยเปิดตัวตลอดเวลา ผู้ใช้บนเว็บไซต์เสนอแนะให้สร้างตัวครอบหรือ harness ของตัวเองเพื่อความยืดหยุ่นและความปลอดภัยทางธุรกิจ ขณะที่บางส่วนมองว่า LLM อาจไม่ได้มีความสำคัญถึงขั้นขาดไม่ได้ในโครงสร้างพื้นฐานอย่างที่หลายคนกล่าวอ้าง&lt;/p&gt;&lt;p&gt;▲ 455 · 💬 414 · news.ycombinator.com · กระทู้: https://news.ycombinator.com/item?id=51147014&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] สรุปปี 2026 ของ LLM ยุคทองของ AI Agent ที่ทำงานผ่านลูป</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="false">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+      <pubDate>Sat, 02 Jan 2027 08:14:47 +0700</pubDate>
+      <description>&lt;p&gt;บทความสรุปภาพรวมเทคโนโลยี LLM ในปี 2026 ชี้ว่าโมเดลปัญญาประดิษฐ์ได้พัฒนาจนกลายเป็น Agent ที่สามารถรันเครื่องมือผ่านลูปเพื่อแก้ปัญหาได้อย่างมีประสิทธิภาพ โมเดลระดับสูงเช่น Claude และ GPT ช่วยเปลี่ยนแปลงวิธีการเขียนโค้ดและการพัฒนาซอฟต์แวร์ไปอย่างสิ้นเชิง ความเห็นในกระทู้มองว่าในอนาคตวิศวกรซอฟต์แวร์จะต้องขยายขอบเขตความทะเยอทะยานให้มากขึ้น แต่ก็ยังมีความกังวลเรื่องกระแสที่อาจจะรวดเร็วเกินไป&lt;/p&gt;&lt;p&gt;▲ 164 · 💬 78 · simonwillison.net · กระทู้: https://news.ycombinator.com/item?id=51154827&lt;/p&gt;</description>
+      <enclosure url="https://static.simonwillison.net/static/2027/imagination-class-models.webp" type="image/png" length="0" />
+      <media:content url="https://static.simonwillison.net/static/2027/imagination-class-models.webp" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] TRELLIS.3 โมเดลสร้างภาพ 3D แบบใหม่ไม่ต้องใช้ VAE</title>
+      <link>https://microsoft.github.io/TRELLIS.3/</link>
+      <guid isPermaLink="false">https://microsoft.github.io/TRELLIS.3/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:06:58 +0700</pubDate>
+      <description>&lt;p&gt;TRELLIS.3 เป็นโมเดล 3D flow-matching แบบรวมศูนย์ที่ไม่ต้องใช้ VAE ทำงานบนรูปทรงเรขาคณิตชัดเจนเพื่อให้ครีเอเตอร์และเอเจนต์ประกอบเวิร์กโฟลว์ 3D ได้อย่างอิสระ โมเดลนี้ช่วยให้ระบบแยกการฝึกอบรมออกจากดีไซน์เวิร์กโฟลว์เพื่อสร้างหรือแก้ไขพื้นที่เฉพาะตามเงื่อนไขที่กำหนดได้ ความเห็นในกระทู้ตื่นเต้นกับการนำไปใช้สร้างโมเดล 3D สำหรับงานพิมพ์และเกม แต่บางส่วนรอดูกฎระเบียบเรื่องการปล่อยใช้งานโมเดล&lt;/p&gt;&lt;p&gt;▲ 765 · 💬 245 · microsoft.github.io · กระทู้: https://news.ycombinator.com/item?id=51148915&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] ชมผลงาน: OoOpsie จำลองการทำงานท่อส่งคำสั่งซีพียูแบบอินเทอร์แอกทีฟ</title>
+      <link>https://ooopsie.dev/</link>
+      <guid isPermaLink="false">https://ooopsie.dev/</guid>
+      <pubDate>Fri, 01 Jan 2027 20:29:19 +0700</pubDate>
+      <description>&lt;p&gt;นักพัฒนาปล่อยเว็บเครื่องมือจำลองการทำงานแบบ Out-of-order execution ของซีพียูที่ช่วยให้ผู้ใช้กดดูทีละขั้นตอนและศึกษาการจัดการคำสั่งภายในชิปสมัยใหม่ได้ง่ายขึ้น เว็บไซต์นี้เขียนขึ้นโดยมี AI ช่วยพัฒนาอย่างหนัก ชุมชนบน Hacker News ชื่นชมในความใส่ใจและมีการแชร์เครื่องมือคอมมานด์ไลน์อื่น ๆ ที่ทำหน้าที่ใกล้เคียงกันประกอบด้วย&lt;/p&gt;&lt;p&gt;▲ 213 · 💬 101 · ooopsie.dev · กระทู้: https://news.ycombinator.com/item?id=51146566&lt;/p&gt;</description>
+      <enclosure url="https://ooopsie.dev/preview.png" type="image/png" length="0" />
+      <media:content url="https://ooopsie.dev/preview.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] ช่องโหว่ร้ายแรงใน Vim ยอมให้รันคำสั่งอันตรายเมื่อเปิดไฟล์</title>
+      <link>https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh</link>
+      <guid isPermaLink="false">https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh</guid>
+      <pubDate>Tue, 29 Dec 2026 02:09:21 +0700</pubDate>
+      <description>&lt;p&gt;มีการพบช่องโหว่ CVE-2026-160591 ในโปรแกรมแก้ไขข้อความ Vim บน Linux และ macOS ซึ่งอนุญาตให้ไฟล์ข้อความธรรมดาสามารถรันคำสั่งระบบปฏิบัติการได้ทันทีที่เปิดไฟล์ผ่านการใช้ modeline ทีมงานได้ออกแพץช์แก้ปัญหาในเวอร์ชัน v9.2.1608 แล้ว คนในกระทู้แนะนำให้ปิดการใช้งาน modeline เป็นค่าเริ่มต้นเพื่อความปลอดภัยสูงสุด&lt;/p&gt;&lt;p&gt;▲ 203 · 💬 58 · github.com · กระทู้: https://news.ycombinator.com/item?id=51092557&lt;/p&gt;</description>
+      <enclosure url="https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh" type="image/png" length="0" />
+      <media:content url="https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] แจกไฟล์ ePub หนังสือสอนทำอาหารคลาสสิก Joy of Cooking ฉบับปี 1931</title>
+      <link>https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/</link>
+      <guid isPermaLink="false">https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/</guid>
+      <pubDate>Sat, 02 Jan 2027 03:14:16 +0700</pubDate>
+      <description>&lt;p&gt;Internet Archive ได้คัดเลือกหนังสือที่หมดลิขสิทธิ์จำนวน 50 เล่มมาทำเป็นไฟล์ ePub คุณภาพสูง รวมถึงหนังสือทำอาหารระดับตำนาน Joy of Cooking ฉบับพิมพ์ครั้งแรกปี 1931 ที่มีภาพประกอบน่ารักและฟีเจอร์อำนวยความสะดวกครบถ้วน ผู้อ่านในกระทู้ต่างพากันตื่นเต้นและแชร์สูตรอาหารแปลก ๆ จากยุคโบราณที่ปรากฏอยู่ในเล่ม&lt;/p&gt;&lt;p&gt;▲ 207 · 💬 68 · blog.archive.org · กระทู้: https://news.ycombinator.com/item?id=51151577&lt;/p&gt;</description>
+      <enclosure url="https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png" type="image/png" length="0" />
+      <media:content url="https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] วิกฤตซอฟต์แวร์ คอขวดอยู่ที่ความต้องการไม่ใช่การผลิต</title>
+      <link>https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</link>
+      <guid isPermaLink="false">https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/</guid>
+      <pubDate>Fri, 01 Jan 2027 22:43:02 +0700</pubDate>
+      <description>&lt;p&gt;ข้อมูล App Store เผยว่าแม้การสร้างซอฟต์แวร์จะเร็วและถูกลงด้วย AI แต่ยอดดาวน์โหลดและผู้ใช้งานกลับแทบไม่เพิ่มขึ้น สะท้อนว่าคอขวดที่แท้จริงคือฝั่งความต้องการของผู้ใช้ที่มีจำกัด ไม่ใช่ฝั่งการผลิตซอฟต์แวร์ บทความชี้ว่าการสร้างโค้ดเร็วขึ้นไม่ได้ช่วยอะไรหากไม่มีคนต้องการใช้งานจริง คนในกระทู้เห็นพ้องว่าปัญหาใหญ่สุดคือการหาโจทย์ที่มีคุณค่าแก้ปัญหาจริงมากกว่าจะเร่งสร้างโค้ดอย่างไร้ทิศทาง&lt;/p&gt;&lt;p&gt;▲ 553 · 💬 496 · codemanship.wordpress.com · กระทู้: https://news.ycombinator.com/item?id=51147917&lt;/p&gt;</description>
+      <enclosure url="https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png" type="image/png" length="0" />
+      <media:content url="https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] เปลี่ยนแผนผังระบบ Mermaid ให้กลายเป็นโลกดินน้ำมันสุดน่ารัก</title>
+      <link>https://suvirbhargav.github.io/claymaid/</link>
+      <guid isPermaLink="false">https://suvirbhargav.github.io/claymaid/</guid>
+      <pubDate>Thu, 31 Dec 2026 15:43:21 +0700</pubDate>
+      <description>&lt;p&gt;นักพัฒนาสร้างเครื่องมือแปลงแผนผังโครงสร้างสถาปัตยกรรมซอฟต์แวร์จากภาษา Mermaid ให้กลายเป็นภาพเคลื่อนไหวสไตล์แอนิเมชันดินน้ำมันที่มีข้อความวิ่งรับส่งกันไปมา ผู้ใช้บนเว็บไซต์เสียงแตกออกเป็นสองฝ่าย โดยกลุ่มหนึ่งมองว่าเป็นลูกเล่นที่สนุกสนานช่วยให้การนำเสนอมีชีวิตชีวา ขณะที่อีกกลุ่มมองว่าไม่เหมาะสมกับการใช้งานในระดับมืออาชีพที่จริงจัง&lt;/p&gt;&lt;p&gt;▲ 80 · 💬 7 · suvirbhargav.github.io · กระทู้: https://news.ycombinator.com/item?id=51130128&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] ระบบตรวจจับเสียงพูดขนาดจิ๋ว 18 KiB โดยไม่ต้องใช้ AI</title>
+      <link>https://arxiv.org/abs/2612.49265</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2612.49265</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:03 +0700</pubDate>
+      <description>&lt;p&gt;มีการเผยแพร่งานวิจัยและโค้ดภาษา C ขนาดเพียง 18 KiB ที่ใช้หลักการประมวลผลสัญญาณดิจิทัลเพื่อตรวจจับเสียงพูดหรือเสียงรอบข้างโดยไม่ต้องพึ่งพาโมเดลปัญญาประดิษฐ์ขนาดใหญ่ ความเห็นในกระทู้ช่วยกันวิเคราะห์และชี้แจงว่าแท้จริงแล้วมันคือระบบตรวจจับการมีอยู่ของเสียงหรือ Voice Activity Detection มากกว่าการแปลงเสียงเป็นข้อความ&lt;/p&gt;&lt;p&gt;▲ 199 · 💬 32 · arxiv.org · กระทู้: https://news.ycombinator.com/item?id=51152038&lt;/p&gt;</description>
+      <enclosure url="/static/browse/0.3.4/images/arxiv-logo-fb.png" type="image/png" length="0" />
+      <media:content url="/static/browse/0.3.4/images/arxiv-logo-fb.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] บัญชีใหม่บน Polymarket แห่แทงสวนประเด็นการโจมตีอิหร่านผิดปกติ</title>
+      <link>https://www.petervijeh.com/projects/iran-strike</link>
+      <guid isPermaLink="false">https://www.petervijeh.com/projects/iran-strike</guid>
+      <pubDate>Sat, 02 Jan 2027 08:59:26 +0700</pubDate>
+      <description>&lt;p&gt;ข้อมูลออนเชนชี้ว่ามีบัญชีผู้ใช้งานใหม่บนแพลตฟอร์มพยากรณ์ Polymarket จำนวนมากเข้ามาวางเดิมพันในทิศทางเดียวอย่างหนักก่อนที่จะมีรายงานข่าวการโจมตีทางอากาศในอิหร่านไม่นาน เกิดข้อถกเถียงในชุมชนว่าเหตุการณ์นี้เกิดจากการรั่วไหลของข้อมูลภายใน การใช้วงใน หรือเป็นเพียงการคาดการณ์จากสถานการณ์ทางการเมืองที่ประชาคมโลกสามารถประเมินได้ล่วงหน้า&lt;/p&gt;&lt;p&gt;▲ 221 · 💬 128 · petervijeh.com · กระทู้: https://news.ycombinator.com/item?id=51155182&lt;/p&gt;</description>
+      <enclosure url="https://petervijeh.com/projects/iran-strike/opengraph-image?d155b26a763be5c5" type="image/png" length="0" />
+      <media:content url="https://petervijeh.com/projects/iran-strike/opengraph-image?d155b26a763be5c5" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] โปรแกรมเมอร์จะย้ายไปทำอาชีพอะไรถ้า AI มาแทนที่?</title>
+      <link>https://news.ycombinator.com/item?id=51146328</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51146328</guid>
+      <pubDate>Fri, 01 Jan 2027 20:04:49 +0700</pubDate>
+      <description>&lt;p&gt;กระทู้ถามความเห็นถึงอนาคตของคนทำงานสายเทคว่าควรเตรียมตัวเปลี่ยนไปทำอาชีพอะไรหาก AI เข้ามาแทนที่งานเขียนโค้ดทั้งหมด ความเห็นในกระทู้มองว่าการย้ายไปทำอาชีพใช้แรงงานหรือช่างฝีมือไม่ใช่เรื่องง่ายเพราะร่างกายไม่เอื้ออำนวยและตลาดอาจล้นงาน ขณะที่บางส่วนมองว่าทักษะการแปลความต้องการที่คลุมเครือของมนุษย์ให้กลายเป็นกฎเกณฑ์ที่ชัดเจนจะยังคงเป็นที่ต้องการเสมอ&lt;/p&gt;&lt;p&gt;▲ 500 · 💬 992 · news.ycombinator.com · กระทู้: https://news.ycombinator.com/item?id=51146328&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] ถาม-ตอบ HN: โปรเจกต์ลับชิ้นไหนที่คุณพัฒนาขึ้นในปี 2026</title>
+      <link>https://news.ycombinator.com/item?id=51144935</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51144935</guid>
+      <pubDate>Fri, 01 Jan 2027 17:08:26 +0700</pubDate>
+      <description>&lt;p&gt;กระทู้เปิดพื้นที่ให้สมาชิกบนเว็บไซต์มาบอกเล่าผลงานซอฟต์แวร์ชิ้นเล็ก ๆ น้อย ๆ ที่พวกเขาพัฒนาขึ้นเองในปี 2026 แต่ไม่ค่อยเป็นที่รู้จัก มีผู้พัฒนาเข้ามาแชร์ผลงานน่าสนใจมากมาย เช่น แอปพลิเคชันติดตามแคลอรีที่ขับเคลื่อนด้วย AI ระบบแชทเข้ารหัสป้องกันการแฝงมัลแวร์ระดับฮาร์ดแวร์ และเครื่องมือดึงข้อมูลงบการเงินบริษัทมหาชนแบบฟรีไม่มีค่าใช้จ่าย&lt;/p&gt;&lt;p&gt;▲ 144 · 💬 321 · news.ycombinator.com · กระทู้: https://news.ycombinator.com/item?id=51144935&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] ความหงุดหงิดใจบน Show HN ในยุคที่ AI เฟื่องฟู</title>
+      <link>https://timjansen.id/p/feed/post/21</link>
+      <guid isPermaLink="false">https://timjansen.id/p/feed/post/21</guid>
+      <pubDate>Fri, 01 Jan 2027 22:42:20 +0700</pubDate>
+      <description>&lt;p&gt;บทความสะท้อนมุมมองปัญหาของการโพสต์ผลงานในหมวด Show HN บนเว็บ Hacker News ในยุคที่ปัญญาประดิษฐ์ (AI) เข้ามามีบทบาทสูง ประเด็นสำคัญคือผู้คนเริ่มรู้สึกว่าผลงานส่วนใหญ่ถูกสร้างขึ้นอย่างรวดเร็วด้วย AI โดยที่ผู้พัฒนาไม่ได้ลงแรงเขียนอธิบายรายละเอียดหรือแก้ปัญหาที่แท้จริง รายละเอียดระบุถึงความกังวลว่าคุณค่าของซอฟต์แวร์และแอปพลิเคชันกำลังลดลงเพราะสร้างทดแทนกันได้ง่าย คนในกระทู้มีความเห็นหลากหลาย บางคนเลิกเข้าดูเพราะบรรยากาศเปลี่ยนไป ขณะที่บางคนมองว่าความดังบนหน้าแรกของเว็บเป็นเรื่องบังเอิญ และตั้งคำถามลึกซึ้งถึงความคุ้มค่าในการพัฒนาซอฟต์แวร์ยุคนี้&lt;/p&gt;&lt;p&gt;▲ 351 · 💬 215 · timjansen.id · กระทู้: https://news.ycombinator.com/item?id=51147905&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] River-1-Base โมเดลภาษาขนาดใหญ่พารามิเตอร์ 2.66 ล้านล้าน</title>
+      <link>https://river.ai/river-1-base</link>
+      <guid isPermaLink="false">https://river.ai/river-1-base</guid>
+      <pubDate>Fri, 01 Jan 2027 01:35:42 +0700</pubDate>
+      <description>&lt;p&gt;River-1-Base เป็นโอเพนเวทโมเดลขนาด 2.66 ล้านล้านพารามิเตอร์ ที่พัฒนาโดยทีมงานขนาดเล็กเพียง 4 คน ใช้เวลาฝึกฝนราว 60 วัน ประเด็นหลักคือโมเดลนี้มีความสามารถสูงแต่ใช้ต้นทุนและพลังประมวลผลต่ำกว่าโมเดลทั่วไปหลายเท่า รายละเอียดน่าสนใจคือตัวโมเดลใช้สถาปัตยกรรมแบบเปิดใช้งานเฉพาะส่วนเพื่อประหยัดทรัพยากร และทำคะแนนทดสอบด้านการเขียนโค้ดและวิทยาศาสตร์ได้ดีเยี่ยม คนในกระทู้ตื่นเต้นกับประสิทธิภาพและความเร็วในการพัฒนา แต่อภิปรายกันว่าต้นทุนที่แท้จริงจะย้ายไปอยู่ที่ขั้นตอนการใช้งานจริงแทนหรือไม่&lt;/p&gt;&lt;p&gt;▲ 1098 · 💬 267 · river.ai · กระทู้: https://news.ycombinator.com/item?id=51136885&lt;/p&gt;</description>
+      <enclosure url="https://river.ai/assets/river-1-base-og.jpg?v=4" type="image/png" length="0" />
+      <media:content url="https://river.ai/assets/river-1-base-og.jpg?v=4" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] ยังมีลมหายใจไหมกับความฝันเรื่องพลังงานฟิวชันเย็น</title>
+      <link>https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</link>
+      <guid isPermaLink="false">https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/</guid>
+      <pubDate>Sat, 02 Jan 2027 05:25:11 +0700</pubDate>
+      <description>&lt;p&gt;บทความจาก Quanta Magazine สำรวจกระแสความสนใจเรื่องฟิวชันเย็น (Cold Fusion) อีกครั้ง หลังนักปรัชญาออกมาชี้ว่าวงการวิทยาศาสตร์อาจมีอคติและปฏิเสธแนวคิดนี้เร็วเกินไปนับตั้งแต่เกิดข้อกังขาในปี 1989 ความเห็นในกระทู้ส่วนใหญ่แสดงทัศนคติเชิงขบขันและมองว่าเรื่องดังกล่าวเป็นไปไม่ได้ในทางวิทยาศาสตร์ ขณะที่การทำฟิวชันร้อนยังคงเป็นโจทย์วิศวกรรมที่ยากยิ่งในปัจจุบัน&lt;/p&gt;&lt;p&gt;▲ 85 · 💬 138 · quantamagazine.org · กระทู้: https://news.ycombinator.com/item?id=51153027&lt;/p&gt;</description>
+      <enclosure url="https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg" type="image/png" length="0" />
+      <media:content url="https://www.quantamagazine.org/wp-content/uploads/2026/10/Qualia-Muon-Fussion-cr.Oleg-Borodin-Social.jpg" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[HN] Travis CI ประกาศปิดให้บริการในเดือนกรกฎาคม 2027</title>
+      <link>https://news.ycombinator.com/item?id=51150413</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51150413</guid>
+      <pubDate>Sat, 02 Jan 2027 01:48:35 +0700</pubDate>
+      <description>&lt;p&gt;Travis CI แพลตฟอร์ม CI/CD ยุคบุกเบิกประกาศปิดตัวลงอย่างเป็นทางการภายในสิ้นเดือนมิถุนายน 2027 เนื่องจากตลาดมีการแข่งขันสูงและสภาพแวดล้อมเปลี่ยนไปมาก การปิดตัวครั้งนี้ถือเป็นการสิ้นสุดยุคสมัยของเครื่องมือระดับตำนานที่นักพัฒนาสาย Open Source เคยใช้งานกันอย่างแพร่หลาย ผู้ใช้งานปัจจุบันยังคงใช้บริการได้ปกติจนถึงกำหนดปิดตัว คนในกระทู้ร่วมแสดงความอาลัยและมองย้อนกลับไปถึงความทรงจำยุคแรกเริ่ม ขณะที่บางส่วนได้ย้ายไปใช้ GitHub Actions หรือรันระบบ CI บนเซิร์ฟเวอร์ส่วนตัวแทนแล้ว&lt;/p&gt;&lt;p&gt;▲ 374 · 💬 97 · news.ycombinator.com · กระทู้: https://news.ycombinator.com/item?id=51150413&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] OpenAudible โปรแกรมจัดการ Audiobook ปิดตัวถาวร</title>
+      <link>https://openaudible.org/</link>
+      <guid isPermaLink="false">https://openaudible.org/</guid>
+      <pubDate>Sat, 02 Jan 2027 07:52:42 +0700</pubDate>
+      <description>&lt;p&gt;เครื่องมือยอดนิยมอย่าง OpenAudible ประกาศยุติการพัฒนาและปิดตัวลงอย่างเป็นทางการ โดยหยุดจำหน่ายสิทธิ์การใช้งานและถอดลิงก์ดาวน์โหลดทั้งหมดแล้ว โปรแกรมที่ซื้อไปแล้วจะยังคงใช้งานต่อไปได้แต่จะไม่มีการอัปเดตใหม่อีก ทำให้ฟีเจอร์ที่ต้องพึ่งพาบริการภายนอกอาจได้รับผลกระทบในอนาคต ผู้พัฒนาขอบคุณผู้ใช้งานทุกคนที่คอยสนับสนุนกันมาโดยตลอด คนในกระทู้พูดถึงทางเลือกอื่น เช่น การซื้อหนังสือเสียงไร้ DRM จากร้านค้าอื่นแทน รวมถึงมีการแนะนำเครื่องมือทางเลือกแบบ Open Source ตัวอื่นที่ยังใช้งานได้ทดแทนกัน&lt;/p&gt;&lt;p&gt;▲ 65 · 💬 32 · openaudible.org · กระทู้: https://news.ycombinator.com/item?id=51154626&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[HN] Ask HN: แนะนำนิตยสารสิ่งพิมพ์น่าอ่านเพื่อลดเวลาหน้าจอ</title>
+      <link>https://news.ycombinator.com/item?id=51149801</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51149801</guid>
+      <pubDate>Sat, 02 Jan 2027 01:06:48 +0700</pubDate>
+      <description>&lt;p&gt;สมาชิก Hacker News ตั้งกระทู้ขอคำแนะนำเกี่ยวกับนิตยสารสิ่งพิมพ์ที่น่าสนใจเพื่อเป็นทางเลือกในการลดเวลาการจ้องหน้าจอคอมพิวเตอร์และมือถือ โดยต้องการเลี่ยงนิตยสารที่มีแต่โฆษณาขายของ สมาชิกในชุมชนเข้ามาช่วยกันป้ายยาและแนะนำนิตยสารหลากหลายแนว ทั้งนิตยสารเศรษฐกิจและข่าวสารอย่าง The Economist, สิตยสารสายเทคโนโลยีและ Linux, วารสารรีวิวหนังสือ ไปจนถึงนิตยสารศิลปะและการออกแบบที่มีคุณภาพงานพิมพ์ดีเยี่ยม เพื่อช่วยให้อ่านเพลินและหลุดพ้นจากคอนเทนต์ประเภท Productivity บนโซเชียลมีเดีย&lt;/p&gt;&lt;p&gt;▲ 106 · 💬 159 · news.ycombinator.com · กระทู้: https://news.ycombinator.com/item?id=51149801&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

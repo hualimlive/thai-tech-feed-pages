@@ -1,0 +1,147 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+  <channel>
+    <title>GitHub Trending ภาษาไทย</title>
+    <link>https://github.com/trending</link>
+    <description>สรุป repo ที่กำลังมาแรงบน GitHub วันนี้ เป็นภาษาไทย</description>
+    <language>th</language>
+    <lastBuildDate>Sat, 02 Jan 2027 13:37:50 +0700</lastBuildDate>
+    <ttl>360</ttl>
+    <atom:link href="https://hualimlive.github.io/thai-tech-feed-pages/github.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Rust] nv-uefi-unlocker — เครื่องมือปลดล็อกประสิทธิภาพ GPU NVIDIA ผ่าน UEFI</title>
+      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+      <guid isPermaLink="false">https://github.com/physicsdolphin/nv-uefi-unlocker#2027-01-02</guid>
+      <pubDate>Thu, 31 Dec 2026 01:19:06 +0700</pubDate>
+      <description>&lt;p&gt;เครื่องมือสำหรับปลดล็อกข้อจำกัดด้านการคำนวณ Tensor บนการ์ดจอ NVIDIA ซีรีส์ GTX 16 และ RTX 20 ถึง 40 ผ่านระบบ UEFI ก่อนโหลดไดรเวอร์ แก้ปัญหาการจำกัดประสิทธิภาพการประมวลผล AI ของการ์ดจอบางรุ่น จุดเด่นคือเพิ่มความเร็วในการประมวลผล Tensor และไม่ต้องแฟลช VBIOS ใหม่ โดยจะคืนค่าเดิมเมื่อรีสตาร์ทเครื่อง เหมาะสำหรับนักพัฒนาสาย Deep Learning ที่ใช้ฮาร์ดแวร์ฝั่งคอนซูเมอร์ ข้อควรรู้คือไม่รองรับการ์ดจอบางรุ่น เช่น ตระกูล Pascal หรือ RTX 50&lt;/p&gt;&lt;p&gt;ภาษา: Rust · ⭐ +1,564 วันนี้ · physicsdolphin/nv-uefi-unlocker&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/physicsdolphin-nv-uefi-unlocker-667eb743d2.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/physicsdolphin-nv-uefi-unlocker-667eb743d2.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Shell] skills — ชุดทักษะและคำสั่งสำหรับ Coding Agent</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="false">https://github.com/mattpocock/skills#2027-01-02</guid>
+      <pubDate>Wed, 30 Dec 2026 01:47:33 +0700</pubDate>
+      <description>&lt;p&gt;skills เป็นชุดคำสั่งและทักษะเสริมที่ออกแบบมาเพื่อให้วิศวกรซอฟต์แวร์ใช้งานร่วมกับ Coding Agent เช่น Claude Code และ GitHub Copilot ช่วยแก้ปัญหาการสื่อสารที่ไม่ตรงกันระหว่างผู้ใช้กับ AI ทำให้ AI ถามคำถามรายละเอียดก่อนเริ่มงานจริง จุดเด่นคือขนาดเล็ก ปรับแต่งได้ง่าย และรองรับหลากหลายโมเดล เหมาะสำหรับนักพัฒนาซอฟต์แวร์ที่ต้องการควบคุมกระบวนการเขียนโค้ดด้วย AI อย่างแม่นยำ ข้อมูลจากต้นทางระบุวิธีการติดตั้งผ่านเครื่องมือ CLI ยอดนิยมได้อย่างสะดวกรวดเร็ว&lt;/p&gt;&lt;p&gt;ภาษา: Shell · ⭐ +1,051 วันนี้ · mattpocock/skills&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/mattpocock-skills-6ef6a81d18.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/mattpocock-skills-6ef6a81d18.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[TypeScript] firecrawl — Firecrawl โครงสร้างพื้นฐานเชื่อม AI เอเจนต์กับเว็บ</title>
+      <link>https://github.com/firecrawl/firecrawl</link>
+      <guid isPermaLink="false">https://github.com/firecrawl/firecrawl#2027-01-02</guid>
+      <pubDate>Thu, 31 Dec 2026 01:21:06 +0700</pubDate>
+      <description>&lt;p&gt;แพลตฟอร์มโครงสร้างพื้นฐานที่ช่วยเชื่อมโยง AI เอเจนต์เข้ากับหน้าเว็บและแหล่งข้อมูลภายนอก แก้ปัญหาการที่ AI เอเจนต์ไม่สามารถดึงข้อมูลสดหรือเข้าถึงเอกสารทางการได้ จุดเด่นคือสามารถแปลงหน้าเว็บที่ซับซ้อนให้เป็น Markdown ค้นหาข้อมูล และดึงเอกสารจากแหล่งต้นทางได้โดยตรง เหมาะสำหรับนักพัฒนาที่สร้าง AI เอเจนต์และต้องการระบบดึงข้อมูลเว็บที่แม่นยำ ข้อควรรู้คือมีทั้งเวอร์ชันรันบนเครื่องตัวเอง (Local) และบริการบนคลาวด์&lt;/p&gt;&lt;p&gt;ภาษา: TypeScript · ⭐ +909 วันนี้ · firecrawl/firecrawl&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/firecrawl-firecrawl-9c1a78a903.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/firecrawl-firecrawl-9c1a78a903.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Go] motty — Motty: โปรแกรมรวม SSH, SFTP และ AI ในหน้าต่างเดียว</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid isPermaLink="false">https://github.com/t8y2/motty#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:50:55 +0700</pubDate>
+      <description>&lt;p&gt;Motty เป็นโปรแกรมเดสก์ท็อปสำหรับนักพัฒนาที่รวมเอา SSH client, ตัวจัดการ SFTP, การทำ port forwarding, หน้าจอรีโมตเดสก์ท็อป และผู้ช่วย AI มาไว้ในหน้าต่างเดียว เครื่องมือนี้ช่วยแก้ปัญหาการเปิดใช้งานโปรแกรมแยกกันหลายตัวระหว่างจัดการเซิร์ฟเวอร์ จุดเด่นคือรองรับการเชื่อมต่อผ่านคีย์เข้ารหัสที่ปลอดภัย และมีโหมดรันผ่าน Docker ในเบราว์เซอร์สำหรับเครื่องที่ไม่มีหน้าจอเดสก์ท็อป เหมาะสำหรับแอดมินระบบและนักพัฒนาที่ต้องดูแลเซิร์ฟเวอร์ระยะไกลเป็นประจำ ทั้งนี้ ตัวโปรแกรมยังอยู่ในช่วงพัฒนา และควรตรวจสอบฟีเจอร์ของ VNC หรือ RDP จากเอกสารประกอบก่อนใช้งานจริง&lt;/p&gt;&lt;p&gt;ภาษา: Go · ⭐ +124 วันนี้ · t8y2/motty&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/t8y2-motty-16e19cb579.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/t8y2-motty-16e19cb579.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Rust] llmfit — LLMFit: เครื่องมือตรวจสอบสเปกฮาร์ดแวร์เพื่อรัน LLM</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <guid isPermaLink="false">https://github.com/AlexsJones/llmfit#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:49:55 +0700</pubDate>
+      <description>&lt;p&gt;LLMFit เป็นเครื่องมือบรรทัดคำสั่งสำหรับตรวจสอบซีพียู แรม และจีพียูในเครื่อง เพื่อแนะนำโมเดลภาษาขนาดใหญ่แบบโอเพนซอร์สที่เหมาะสมที่สุด เครื่องมือนี้ช่วยแก้ปัญหาความสับสนในการเลือกโมเดลที่ใหญ่เกินไปจนเครื่องรันไม่ไหว จุดเด่นคือมีระบบจำลองกลุ่มคลัสเตอร์ ระบบประเมินความเร็วในการประมวลผลจริง และรองรับการทำงานร่วมกับรันไทม์ยอดนิยมอย่าง Ollama หรือ llama.cpp เหมาะสำหรับนักพัฒนาที่ต้องการรัน AI บนฮาร์ดแวร์ของตนเองโดยไม่ต้องเดาสเปก ทั้งนี้ ผลลัพธ์ความเร็วอาจต้องอาศัยการทดสอบจริงบนเครื่องแต่ละประเภทเพิ่มเติม&lt;/p&gt;&lt;p&gt;ภาษา: Rust · ⭐ +45 วันนี้ · AlexsJones/llmfit&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/AlexsJones-llmfit-c1f92e2027.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/AlexsJones-llmfit-c1f92e2027.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] MiniCPM-o — MiniCPM-o โมเดล AI แบบ Omni-modal โต้ตอบได้สองทางแบบเรียลไทม์</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="false">https://github.com/OpenBMB/MiniCPM-o#2027-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 01:41:27 +0700</pubDate>
+      <description>&lt;p&gt;MiniCPM-o เป็นโมเดลเอเจนต์แบบ Omni-modal ที่มีความสามารถในการฟัง ดู และพูดพร้อมกับคิดและปฏิบัติงานได้ในเวลาเดียวกัน ช่วยแก้ปัญหาการโต้ตอบของ AI ที่ไม่เป็นธรรมชาติแบบเรียลไทม์ จุดเด่นคือการรองรับการทำงานแบบฟูลดูเพล็กซ์เต็มรูปแบบและการเรียกใช้เครื่องมือในตัว พร้อมทั้งทำงานบนอุปกรณ์ฮาร์ดแวร์ทั่วไปได้อย่างรวดเร็ว เหมาะสำหรับนักพัฒนาและผู้ใช้งานที่ต้องการสร้างแอปพลิเคชัน AI ที่มีปฏิสัมพันธ์รวดเร็วและเป็นธรรมชาติ&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +362 วันนี้ · OpenBMB/MiniCPM-o&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/OpenBMB-MiniCPM-o-3b9c6df585.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/OpenBMB-MiniCPM-o-3b9c6df585.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[TypeScript] shannon — Shannon ระบบ AI Pentester อัตโนมัติสำหรับเว็บและ API</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid isPermaLink="false">https://github.com/KeygraphHQ/shannon#2027-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 01:49:27 +0700</pubDate>
+      <description>&lt;p&gt;Shannon เป็นเครื่องมือ AI pentester แบบ open-source ที่รันบนคอมมานด์ไลน์ของคุณเพื่อทดสอบความปลอดภัยของเว็บแอปพลิเคชันและ API ช่วยแก้ไขปัญหาการทำ penetration test ที่มักทำแค่ปีละครั้ง ทำให้ทีมสามารถตรวจสอบช่องโหว่ได้อย่างต่อเนื่อง จุดเด่นคือวิเคราะห์ซอร์สโค้ดและรัน exploit จริงเพื่อยืนยันช่องโหว่ก่อนนำขึ้นระบบจริง เหมาะสำหรับทีมพัฒนาซอฟต์แวร์ที่ต้องการความปลอดภัยสูง ทั้งนี้เครื่องมือนี้เน้นการทำทดสอบอัตโนมัติและไม่ใช่การทดแทนผู้เชี่ยวชาญมนุษย์ทั้งหมด&lt;/p&gt;&lt;p&gt;ภาษา: TypeScript · ⭐ +444 วันนี้ · KeygraphHQ/shannon&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/KeygraphHQ-shannon-afc9060f1d.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/KeygraphHQ-shannon-afc9060f1d.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] maigret — Maigret เครื่องมือค้นหาข้อมูลบุคคลจาก Username ทั่วเว็บ</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <guid isPermaLink="false">https://github.com/soxoj/maigret#2027-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 01:47:27 +0700</pubDate>
+      <description>&lt;p&gt;Maigret เป็นเครื่องมือบรรทัดคำสั่งสำหรับรวบรวมข้อมูลและสร้างประวัติของบุคคลโดยใช้เพียง Username จากเว็บไซต์มากกว่า 30,000 แห่ง ช่วยแก้ปัญหาการตามหาบัญชีออนไลน์และการสืบสวนข้อมูลแบบ OSINT จุดเด่นคือไม่ต้องใช้ API key รองรับการค้นหาแบบรีเคอร์ซีฟและมีโหมดวิเคราะห์ด้วย AI เหมาะสำหรับนักสืบดิจิทัล นักวิจัยความมั่นคงปลอดภัย และผู้พัฒนาที่ต้องการฝังระบบค้นหาลงในโปรเจกต์ Python โดยรองรับการใช้งานผ่านคอมมานด์ไลน์และเว็บอินเทอร์เฟซ&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +684 วันนี้ · soxoj/maigret&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/soxoj-maigret-7d6728a71a.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/soxoj-maigret-7d6728a71a.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Go] osv-scanner — OSV-Scanner: เครื่องมือสแกนช่องโหว่ซอฟต์แวร์จาก OSV.dev</title>
+      <link>https://github.com/google/osv-scanner</link>
+      <guid isPermaLink="false">https://github.com/google/osv-scanner#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:45:55 +0700</pubDate>
+      <description>&lt;p&gt;OSV-Scanner เป็นโปรแกรมโอเพนซอร์สสำหรับค้นหาช่องโหว่ด้านความปลอดภัยในรายการไลบรารีและแพ็กเกจของโปรเจกต์ เครื่องมือนี้ช่วยแก้ปัญหาการใช้ไลบรารีเวอร์ชันเก่าที่มีช่องโหว่ไม่ให้เล็ดลอดเข้าไปในระบบ จุดเด่นคือดึงข้อมูลจากฐานข้อมูลกลาง OSV.dev ที่ครอบคลุมหลายภาษาโปรแกรมและระบบปฏิบัติการ พร้อมทั้งรองรับการสแกนคอนเทนเนอร์และให้คำแนะนำในการอัปเกรดเวอร์ชัน เหมาะสำหรับนักพัฒนาซอฟต์แวร์และทีมความปลอดภัยที่ต้องการตรวจความปลอดภัยในกระบวนการพัฒนา ข้อควรรู้คือโปรแกรมนี้มีทั้งรุ่นเบต้าและรุ่นเสถียรที่ต้องเลือกใช้งานตามความเหมาะสมของโปรเจกต์&lt;/p&gt;&lt;p&gt;ภาษา: Go · ⭐ +144 วันนี้ · google/osv-scanner&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/google-osv-scanner-e0293c0105.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/google-osv-scanner-e0293c0105.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Rust] ladybird — Ladybird: เว็บเบราว์เซอร์อิสระตัวใหม่ไม่พึ่งพาเครื่องยนต์เดิม</title>
+      <link>https://github.com/LadybirdBrowser/ladybird</link>
+      <guid isPermaLink="false">https://github.com/LadybirdBrowser/ladybird#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:44:55 +0700</pubDate>
+      <description>&lt;p&gt;Ladybird เป็นเว็บเบราว์เซอร์อิสระที่พัฒนาเอนจินประมวลผลเว็บขึ้นมาใหม่ทั้งหมดโดยไม่ใช้โค้ดจากเบราว์เซอร์กระแสหลัก เบราว์เซอร์นี้แก้ปัญหาการผูกขาดของเทคโนโลยีเอนจินเว็บในปัจจุบัน จุดเด่นคือใช้สถาปัตยกรรมแบบแยกกระบวนการทำงานเพื่อความปลอดภัยและความเสถียรในการเปิดเว็บไซต์ เหมาะสำหรับผู้ใช้ที่ต้องการทางเลือกใหม่และนักพัฒนาที่สนใจเบราว์เซอร์ทางเลือก ข้อควรรู้คือซอฟต์แวร์นี้ยังอยู่ในช่วงอัลฟา ทำให้บางเว็บไซต์อาจยังแสดงผลไม่สมบูรณ์และอาจมีอาการปิดตัวกะทันหันได้&lt;/p&gt;&lt;p&gt;ภาษา: Rust · ⭐ +161 วันนี้ · LadybirdBrowser/ladybird&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/LadybirdBrowser-ladybird-178bd20745.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/LadybirdBrowser-ladybird-178bd20745.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] unsloth — Unsloth: แอปเดสก์ท็อปสำหรับรันและเทรน AI ในเครื่องของคุณ</title>
+      <link>https://github.com/unslothai/unsloth</link>
+      <guid isPermaLink="false">https://github.com/unslothai/unsloth#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:43:55 +0700</pubDate>
+      <description>&lt;p&gt;Unsloth เป็นแอปพลิเคชันเดสก์ท็อปที่ออกแบบมาเพื่อให้ผู้ใช้สามารถรันและปรับแต่งโมเดล AI ได้โดยตรงบนเครื่องคอมพิวเตอร์ เครื่องมือนี้ช่วยแก้ปัญหาความยุ่งยากในการตั้งค่าสภาพแวดล้อมเพื่อใช้งานโมเดลภาษาขนาดใหญ่และโมเดลรูปภาพ จุดเด่นคือช่วยลดการใช้หน่วยความจำแรมของการ์ดจอลงและเพิ่มความเร็วในการประมวลผล เหมาะสำหรับนักพัฒนาและผู้ที่ต้องการใช้งาน AI แบบส่วนตัวโดยไม่ต้องพึ่งพาคลาวด์ภายนอก ข้อควรรู้คือประสิทธิภาพการทำงานจะขึ้นอยู่กับสเปกการ์ดจอและฮาร์ดแวร์ที่ใช้งานอยู่&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +200 วันนี้ · unslothai/unsloth&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/unslothai-unsloth-c9836a001c.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/unslothai-unsloth-c9836a001c.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] speech-to-speech — Speech-to-Speech: สร้างระบบเสียงสนทนา AI แบบโอเพนซอร์ส</title>
+      <link>https://github.com/huggingface/speech-to-speech</link>
+      <guid isPermaLink="false">https://github.com/huggingface/speech-to-speech#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:42:55 +0700</pubDate>
+      <description>&lt;p&gt;Speech-to-Speech เป็นชุดคำสั่งสำหรับสร้างระบบตัวแทนเสียงสนทนาอัจฉริยะที่ทำงานบนคอมพิวเตอร์ของผู้ใช้เองโดยไม่ต้องใช้บริการคลาวด์ เครื่องมือนี้ช่วยแก้ปัญหาการใช้งานระบบเสียงพูดคุยที่ต้องพึ่งพา API ราคาแพงจากภายนอก จุดเด่นคือใช้โมเดลโอเพนซอร์สหลายตัวเชื่อมต่อกันเป็นไปป์ไลน์ และสื่อสารผ่านโปรโตคอลมาตรฐานเพื่อให้ทำงานร่วมกับแอปพลิเคชันอื่นได้ง่าย เหมาะสำหรับนักพัฒนาที่ต้องการสร้างบอทสนทนาด้วยเสียง ข้อควรรู้คือการรันครั้งแรกจะต้องดาวน์โหลดโมเดลขนาดใหญ่และอาจต้องติดตั้งไลบรารีเสียงเพิ่มเติมตามระบบปฏิบัติการ&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +195 วันนี้ · huggingface/speech-to-speech&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/huggingface-speech-to-speech-ee53b3f72d.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/huggingface-speech-to-speech-ee53b3f72d.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Go] hatchet — Hatchet เอ็นจิ้นจัดการงานเบื้องหลังและเวิร์กโฟลว์ระดับองค์กร</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <guid isPermaLink="false">https://github.com/hatchet-dev/hatchet#2027-01-02</guid>
+      <pubDate>Fri, 01 Jan 2027 01:44:27 +0700</pubDate>
+      <description>&lt;p&gt;Hatchet เป็นแพลตฟอร์มสำหรับจัดการงานเบื้องหลัง AI agent และเวิร์กโฟลว์ระยะยาวในสเกลใหญ่ รองรับภาษา Python, TypeScript, Go และ Ruby ช่วยแก้ปัญหาความซับซ้อนในการรันระบบที่มีความน่าเชื่อถือสูง จุดเด่นคือมีความสามารถในการจัดคิว การลองทำใหม่อัตโนมัติ การจำกัดเรต และใช้ Postgres เป็นเลเยอร์เก็บสถานะทำให้ติดตั้งเองได้ง่าย เหมาะสำหรับทีมวิศวกรรมที่ต้องการระบบรันเวิร์กโฟลว์ที่มีความเสถียรและตรวจสอบย้อนหลังได้&lt;/p&gt;&lt;p&gt;ภาษา: Go · ⭐ +309 วันนี้ · hatchet-dev/hatchet&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/hatchet-dev-hatchet-97c3f2d8b0.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/hatchet-dev-hatchet-97c3f2d8b0.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[Python] SkillEvaluator — SkillEvaluator: เครื่องมือตรวจสอบคุณภาพและความปลอดภัยของ AI Skill</title>
+      <link>https://github.com/NVIDIA/SkillEvaluator</link>
+      <guid isPermaLink="false">https://github.com/NVIDIA/SkillEvaluator#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:40:55 +0700</pubDate>
+      <description>&lt;p&gt;SkillEvaluator เป็นเฟรมเวิร์กสำหรับประเมินทักษะและปลั๊กอินของตัวแทน AI ผ่านระบบอัตโนมัติ เครื่องมือนี้ช่วยแก้ปัญหาการนำเข้าสคริปต์หรือชุดคำสั่งเสริมที่ไม่ปลอดภัยหรือไม่รู้ผลกระทบต่อการทำงานของ AI จุดเด่นคือมีระบบตรวจสอบช่องโหว่ทางสถิติกว่า 500 รูปแบบและการทดสอบผลลัพธ์การทำงานจริงโดยไม่ต้องใช้คีย์ API ในเบื้องต้น เหมาะสำหรับนักพัฒนาที่สร้างส่วนเสริมสำหรับตัวแทน AI ข้อควรรู้คือการใช้งานบางระดับขั้นสูงอาจต้องใช้คีย์ API จากผู้ให้บริการร่วมด้วย&lt;/p&gt;&lt;p&gt;ภาษา: Python · ⭐ +177 วันนี้ · NVIDIA/SkillEvaluator&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/NVIDIA-SkillEvaluator-4876fc9e63.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/NVIDIA-SkillEvaluator-4876fc9e63.png" medium="image" type="image/png" />
+    </item>
+    <item>
+      <title>[JavaScript] react-bits — React Bits: คลังคอมโพเนนต์แอนิเมชันสำหรับ React และ Next.js</title>
+      <link>https://github.com/DavidHDev/react-bits</link>
+      <guid isPermaLink="false">https://github.com/DavidHDev/react-bits#2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 01:39:55 +0700</pubDate>
+      <description>&lt;p&gt;React Bits เป็นคลังรวมคอมโพเนนต์แอนิเมชันและพื้นหลังสำหรับไลบรารี React และ Next.js ที่เปิดให้ใช้งานฟรี เครื่องมือนี้ช่วยแก้ปัญหาการเขียนโค้ดแอนิเมชันหน้าเว็บไซต์ที่ซับซ้อนด้วยตนเองตั้งแต่ต้น จุดเด่นคือมีตัวอย่างพร้อมใช้ทั้งในแบบ JavaScript และ TypeScript รวมถึงรองรับการสั่งงานผ่าน AI โค딩เอเจนต์ได้ทันที เหมาะสำหรับนักพัฒนาเว็บที่ต้องการเพิ่มลูกเล่นและความสวยงามให้กับเว็บไซต์ ข้อควรรู้คือโปรแกรมนี้มีทั้งส่วนที่เปิดให้ใช้ฟรีและส่วนเสริมสำหรับมืออาชีพที่ต้องซื้อเพิ่ม&lt;/p&gt;&lt;p&gt;ภาษา: JavaScript · ⭐ +397 วันนี้ · DavidHDev/react-bits&lt;/p&gt;</description>
+      <enclosure url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/DavidHDev-react-bits-cf65b69a8f.png" type="image/png" length="0" />
+      <media:content url="https://hualimlive.github.io/thai-tech-feed-pages/img/github/DavidHDev-react-bits-cf65b69a8f.png" medium="image" type="image/png" />
+    </item>
+  </channel>
+</rss>

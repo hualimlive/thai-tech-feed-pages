@@ -1,0 +1,244 @@
+{
+ "version": 1,
+ "source": "market",
+ "title": "ข่าวที่กระทบทองคำและดอลลาร์",
+ "description": "สรุปข่าวเศรษฐกิจที่เกี่ยวกับทองคำและค่าเงินดอลลาร์สหรัฐ เป็นภาษาไทย (ไม่ใช่คำแนะนำการลงทุน)",
+ "updated": "2027-01-02T13:40:44+07:00",
+ "groups": [
+  {
+   "id": "investinglive",
+   "label": "investingLive"
+  },
+  {
+   "id": "cnbc",
+   "label": "CNBC"
+  },
+  {
+   "id": "cnbc_top",
+   "label": "CNBC Top News"
+  },
+  {
+   "id": "fxempire",
+   "label": "FXEmpire"
+  },
+  {
+   "id": "marketpulse",
+   "label": "MarketPulse"
+  },
+  {
+   "id": "livemint",
+   "label": "Mint Markets"
+  },
+  {
+   "id": "actionforex",
+   "label": "ActionForex"
+  },
+  {
+   "id": "babypips",
+   "label": "BabyPips"
+  },
+  {
+   "id": "mining",
+   "label": "Mining.com"
+  },
+  {
+   "id": "et_commodities",
+   "label": "Economic Times"
+  },
+  {
+   "id": "fed",
+   "label": "Federal Reserve"
+  },
+  {
+   "id": "fed_speeches",
+   "label": "Fed Speeches"
+  },
+  {
+   "id": "bea",
+   "label": "BEA (GDP/PCE)"
+  },
+  {
+   "id": "bls_cpi",
+   "label": "BLS (CPI)"
+  },
+  {
+   "id": "bls_jobs",
+   "label": "BLS (Jobs/NFP)"
+  },
+  {
+   "id": "kitco",
+   "label": "Kitco News"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+   "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html",
+   "name": "Mint Markets",
+   "badge": "ดอลลาร์",
+   "group": "livemint",
+   "headline": "มาตรการภาษีทองแดง 15% ของทรัมป์กระทบต้นทุนผู้ผลิตสายไฟอินเดีย",
+   "summary": "สหรัฐฯ ประกาศจัดเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่มตั้งแต่วันที่ 1 มกราคม 2027 และจะเพิ่มเป็น 30% ในปี 2028 เพื่อเสริมกำลังการผลิตในประเทศ การประกาศดังกล่าวทำให้นโยบายนี้ส่งผลให้ราคาทองแดงในตลาดโลกพุ่งสูงขึ้นอย่างรวดเร็วและสร้างแรงกดดันด้านต้นทุนวัตถุดิบต่อบริษัทผู้ผลิตสายเคเบิลและสายไฟในอินเดียอย่าง Polycab, KEI และ RR Kabel นักวิเคราะห์จาก Ewa Manthey และรายงานจาก Motilal Oswal ระบุว่าสถานการณ์นี้อาจช่วยปรับปรุงรายได้จากการขายให้ดีขึ้นแต่ก็สร้างความเสี่ยงต่ออัตรากำไรขั้นต้น ข่าวนี้เกี่ยวข้องกับตลาดโลหะและต้นทุนวัตถุดิบที่ส่งผลกระทบต่อเนื่องถึงภาคการผลิตที่เชื่อมโยงกับทิศทางราคาโลหะในตลาดโลก",
+   "meta": "",
+   "image": "https://www.livemint.com/lm-img/img/2027/01/01/1600x900/logo/copperrrrrr_1798818453931_stEW_1798818458525_uJwt_b74927a1-9afb-4b08-8d0b-19391aba3640_RPfG.png",
+   "published": "2027-01-01T23:08:07+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/",
+   "url": "https://investinglive.com/forex/the-us-dollar-was-the-runaway-winner-in-the-fx-market-in-2026/",
+   "name": "investingLive",
+   "badge": "ดอลลาร์",
+   "group": "investinglive",
+   "headline": "เงินดอลลาร์สหรัฐแข็งค่าสูงสุดในปี 2026 ท่ามกลางวิกฤตพลังงาน",
+   "summary": "ค่าเงินดอลลาร์สหรัฐปิดท้ายปี 2026 ด้วยความแข็งแกร่งโดยดัชนีค่าเงินดอลลาร์ปิดที่ระดับ 107.00 หรือเพิ่มขึ้น 8.9% ตลอดทั้งปี สหรัฐฯ ได้รับแรงหนุนสำคัญจากเหตุการณ์ความขัดแย้งในตะวันออกกลางที่ส่งผลให้ราคาน้ำมันพุ่งสูงขึ้น รวมถึงเงินลงทุนจำนวนมากที่ไหลเข้าสู่สหรัฐฯ เพื่อรองรับการเติบโตของปัญญาประดิษฐ์และศูนย์ข้อมูล ในขณะเดียวกันเงินยูโรได้รับผลกระทบหนักจากต้นทุนพลังงานและตกลงแตะระดับต่ำสุดในรอบ 21 เดือน Adam Button นักวิเคราะห์จาก investinglive.com ระบุว่าทิศทางค่าเงินในปี 2027 จะยังคงขึ้นอยู่กับสถานการณ์ความขัดแย้งและการคลี่คลายของพลังงาน ข่าวนี้เกี่ยวข้องโดยตรงกับค่าเงินดอลลาร์สหรัฐที่มีความผันผวนและตอบสนองต่อเหตุการณ์ภูมิรัฐศาสตร์และตลาดพลังงานโลก",
+   "meta": "",
+   "image": "https://investinglive.com/cms/media/Processed/Categories/featured/USD%20peace-featured-1798757477.jpg?width=960&format=webp",
+   "published": "2027-01-01T21:10:24+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://investinglive.com/commodities/silver-is-gaining-ground-on-gold-is-it-time-to-consider-a-pair-trade/",
+   "url": "https://investinglive.com/commodities/silver-is-gaining-ground-on-gold-is-it-time-to-consider-a-pair-trade/",
+   "name": "investingLive",
+   "badge": "ทองคำ",
+   "group": "investinglive",
+   "headline": "ราคาโลหะเงินเคลื่อนไหวเข้าใกล้ทองคำในเดือนธันวาคม 2026",
+   "summary": "ตลาดฟิวเจอร์สโลหะเงินแสดงสัญญาณความแข็งแกร่งเทียบกับทองคำในช่วงเดือนธันวาคม 2026 โดยอัตราส่วนราคาโลหะเงินต่อทองคำปิดท้ายปีอยู่ที่ 84.37 ลดลงจากระดับ 87.71 ในช่วงกลางเดือนเดียวกัน ข้อมูลจากการซื้อขายระบุว่าสัญญาฟิวเจอร์สทองคำเดือนกุมภาพันธ์ 2027 อยู่ที่ 3,588.90 ดอลลาร์ต่อออนซ์ และโลหะเงินเดือนมีนาคม 2027 อยู่ที่ 42.54 ดอลลาร์ต่อออนซ์ Itai Levitan ผู้เขียนบทความจาก investinglive.com ได้วิเคราะห์พฤติกรรมการเคลื่อนไหวของราคาและการทำธุรกรรมแบบ pair trade ระหว่างโลหะทั้งสองชนิด ข่าวนี้เกี่ยวข้องกับราคาทองคำและโลหะเงินโดยตรงผ่านการเปรียบเทียบอัตราส่วนมูลค่าตลาดและการเคลื่อนไหวของราคาโลหะมีค่าทั้งสองชนิด",
+   "meta": "",
+   "image": "https://investinglive.com/cms/media/Processed/Categories/featured/01-silver-vs-gold-featured-featured-1798811178-featured-1798811223.jpg?width=960&format=webp",
+   "published": "2027-01-01T20:47:18+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "name": "CNBC Top News",
+   "badge": "ดอลลาร์",
+   "group": "cnbc_top",
+   "headline": "ทรัมป์ขึ้นภาษีนำเข้ารถยนต์แคนาดาเป็น 35%",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ลงนามในประกาศขึ้นภาษีนำเข้ารถยนต์นั่งส่วนบุคคลจากประเทศแคนาดาจากเดิม 25% สู่ระดับ 35% เริ่มมีผลบังคับใช้ไม่เกินหนึ่งสัปดาห์หลังกระทรวงพาณิชย์ประกาศใน Federal Register ทำเนียบขาวระบุว่ามาตรการดังกล่าวตอบโต้การกระทำของแคนาดาที่บั่นทอนความมั่นคงแห่งชาติของอุตสาหกรรมยานยนต์สหรัฐฯ ด้านนายกรัฐมนตรี Mark Carney ของแคนาดาออกแถลงการณ์ประณามว่ามาตรการนี้ไม่มีเหตุผลอันสมควรและละเมิดข้อตกลงการค้าไตรภาคี ข่าวนี้ส่งผลกระทบต่อค่าเงินดอลลาร์และบรรยากาศการลงทุนในตลาดสินค้าโภคภัณฑ์",
+   "meta": "",
+   "image": "https://image.cnbcfm.com/api/v1/image/108579789-1798756159409-gettyimages-2208844252-CANADA-NIAGARA_FALLS-US-AUTO_IMPORTS-COUNTERMEASURES.jpeg?v=1798756290&w=1920&h=1080",
+   "published": "2027-01-01T06:22:08+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
+   "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-final-trading-day-2026-copper-tariffs-and",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "โลหะมีค่าพุ่งวันสุดท้ายปี 2026 จากภาษีทองแดงและความตึงเครียด",
+   "summary": "ราคาทองคำและโลหะมีค่าปรับตัวสูงขึ้นในการซื้อขายช่วงท้ายปี 2026 โดยทองคำสปอตอยู่ที่ 3,576.20 ดอลลาร์ต่อออนซ์ เพิ่มขึ้น 51.10 ดอลลาร์ ขณะที่ข้อมูลการจ้างงานสหรัฐฯ ระบุว่าผู้ยื่นขอสวัสดิการว่างงานครั้งแรกเพิ่มขึ้น 6,000 ราย สู่ระดับ 188,000 ราย สอดคล้องกับที่นักเศรษฐศาสตร์คาดการณ์ไว้ ตลาดการเงินประเมินโอกาสราว 87% ที่ธนาคารกลางสหรัฐฯ หรือ Fed จะปรับขึ้นอัตราดอกเบี้ยในการประชุมเดือนมกราคม 2027 ตามรายงานการประชุม FOMC และราคาน้ำมันดิบที่พุ่งสูงขึ้น ปัจจัยเหล่านี้ส่งผลให้ราคาทองคำปรับตัวเพิ่มขึ้นท่ามกลางความกังวลด้านภูมิรัฐศาสตร์และเงินเฟ้อ",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_0_0_1022_576,width_1200,enlarge,format_jpeg/icms/117547db-448b-4eaf-ac0a-3aeff85ccb01.webp",
+   "published": "2027-01-01T05:39:54+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
+   "url": "https://investinglive.com/news/it-s-a-wrap-2026-the-year-inflation-returned-yields-surged-and-the-ai-trade-lost-its-momentum/",
+   "name": "investingLive",
+   "badge": "ดอลลาร์",
+   "group": "investinglive",
+   "headline": "สรุปภาพรวมตลาดการเงินปี 2026 เงินเฟ้อและบอนด์ยิลด์พุ่ง",
+   "summary": "ปี 2026 เป็นปีที่ธนาคารกลางสหรัฐฯ ปรับขึ้นอัตราดอกเบี้ยสู่ระดับ 4.00%-4.25% ท่ามกลางภาวะเงินเฟ้อที่ยังคงทรงตัวในระดับสูง ดัชนีค่าเงินดอลลาร์สหรัฐฯ ปรับตัวเพิ่มขึ้นประมาณ 9.3% ซึ่งเป็นการทำผลงานรายปีที่ดีที่สุดนับตั้งแต่ปี 2015 อัตราผลตอบแทนพันธบัตรรัฐบาลสหรัฐฯ พุ่งสูงขึ้นตลอดทั้งปีจากความตึงเครียดทางภูมิรัฐศาสตร์และราคาน้ำมันที่ปรับตัวเพิ่มขึ้น ตลาดหุ้นสหรัฐฯ ปิดบวกเล็กน้อยแต่ยังคงอยู่ห่างจากจุดสูงสุดเดิม ด้านราคาทองคำเผชิญแรงขายอย่างต่อเนื่องจากอัตราผลตอบแทนพันธบัตรและค่าเงินดอลลาร์ที่แข็งค่าขึ้น",
+   "meta": "",
+   "image": "https://investinglive.com/cms/media/Processed/Categories/featured/2026-12-31_15-01-41-featured-1798754529.jpg?width=960&format=webp",
+   "published": "2027-01-01T05:02:17+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-31/gold-could-return-record-highs-2027-once-fed-blinks-auag-funds-eric-strand",
+   "url": "https://www.kitco.com/news/article/2026-12-31/gold-could-return-record-highs-2027-once-fed-blinks-auag-funds-eric-strand",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "ทองคำอาจกลับมาทำสถิติสูงสุดในปี 2027 ตามมุมมอง AuAg",
+   "summary": "Eric Strand ผู้จัดการพอร์ตโฟลิโอของ AuAg Funds เปิดเผยในบทสัมภาษณ์ว่า ปัจจัยพื้นฐานที่สนับสนุนตลาดกระทิงระยะยาวของทองคำมีความแข็งแกร่งขึ้น แม้ทองคำจะเผชิญกับการปรับฐานครั้งใหญ่ในปี 2026 เขาระบุว่าวิกฤตสงครามในอิหร่านและวิกฤตพลังงานทำให้ธนาคารกลางสหรัฐฯ ต้องใช้นโยบายการเงินที่เข้มงวดและหนุนให้ดอลลาร์แข็งค่าขึ้นชั่วคราว อย่างไรก็ตาม เมื่อธนาคารกลางสหรัฐฯ ยยุติวงจรการขึ้นดอกเบี้ยและหันมาผ่อนคลาย นโยบายดังกล่าวจะกลายเป็นแรงหนุนสำคัญให้ราคาทองคำกลับมาแตะระดับสูงสุดเป็นประวัติการณ์อีกครั้ง ข่าวนี้เกี่ยวข้องกับทิศทางราคาทองคำและดอลลาร์ผ่านมุมมองการคาดการณ์ของผู้จัดการกองทุน",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_159_0_905_508,width_1200,enlarge,format_jpeg/icms/33f82642-c2d7-486f-aef8-c50c74bd9b36.webp",
+   "published": "2027-01-01T03:09:52+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-30/gold-could-gain-20-2027-fed-risks-breaking-economy-thorsten-polleit",
+   "url": "https://www.kitco.com/news/article/2026-12-30/gold-could-gain-20-2027-fed-risks-breaking-economy-thorsten-polleit",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "ทองคำอาจพุ่ง 20% ในปี 2027 หาก Fed เสี่ยงทำให้เศรษฐกิจพัง",
+   "summary": "Thorsten Polleit ศาสตราจารย์กิตติคุณด้านเศรษฐศาสตร์จาก University of Bayreuth เปิดเผยว่า แม้นโยบายการเงินที่เข้มงวดของธนาคารกลางสหรัฐฯ จะกดดันราคาทองคำในปี 2026 แต่ความเสี่ยงที่ธนาคารกลางอาจผลักดันเศรษฐกิจเข้าสู่ภาวะถดถอยอาจกลายเป็นตัวเร่งให้ทองคำพุ่งขึ้น 10% ถึง 20% ในปี 2027 เขามีมุมมองเชิงบวกต่อราคาทองคำโดยประเมินราคาเป้าหมายไว้ที่ราว 4,500 ดอลลาร์ต่อออนซ์ และเชื่อว่าธนาคารกลางจะหันมาลดอัตราดอกเบี้ยและพิมพ์เงินเพิ่มเพื่อรักษาเสถียรภาพระบบการเงินเมื่อเกิดวิกฤต ข่าวนี้วิเคราะห์ผลกระทบของนโยบายดอกเบี้ยที่มีต่อทองคำและดอลลาร์",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_176_0_987_556,width_1200,enlarge,format_jpeg/icms/1b11b354-4e0a-40be-94d1-300d63359bcc.jpeg",
+   "published": "2027-01-01T02:22:49+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+   "name": "CNBC Top News",
+   "badge": "ดอลลาร์",
+   "group": "cnbc_top",
+   "headline": "ราคาทองแดงพุ่งหลังทรัมป์ประกาศเก็บภาษีสินค้านำเข้า 15%",
+   "summary": "ทำเนียบขาวประกาศเก็บภาษีนำเข้าทองแดงบริสุทธิ์ 15% เริ่มตั้งแต่วันที่ 1 มกราคม และจะเพิ่มขึ้นเป็น 30% ในวันที่ 1 มกราคม 2028 เพื่อกระตุ้นการผลิตภายในประเทศและลดการพึ่งพาต่างประเทศ สัญญาซื้อขายล่วงหน้าทองแดงในสหรัฐฯ ปรับตัวขึ้น 11.32% สู่ระดับ 6.097 ดอลลาร์ต่อปอนด์ ขณะที่ตลาดลอนดอนและเซี่ยงไฮ้ปรับตัวขึ้นสูงสุดราว 9% แดน โคตส์เวิร์ธ หัวหน้าฝ่ายตลาดของ AJ Bell ระบุว่า ผู้ซื้อในสหรัฐฯ รีบกว้านซื้อสินค้าคงคลังก่อนที่ภาษีจะมีผลบังคับใช้ ข่าวนี้เกี่ยวข้องกับดอลลาร์และราคาทองคำในแง่ที่ความกังวลด้านเงินเฟ้อจากราคาสินค้าโภคภัณฑ์ที่สูงขึ้นส่งผลต่อทิศทางนโยบายการเงินของธนาคารกลางสหรัฐฯ",
+   "meta": "",
+   "image": "https://image.cnbcfm.com/api/v1/image/106192906-1571659618719gettyimages-976188470.jpeg?v=1798722607&w=1920&h=1080",
+   "published": "2027-01-01T02:21:31+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-31/us-copper-tariffs-ignite-fresh-inflation-fears-creating-another-headwind",
+   "url": "https://www.kitco.com/news/article/2026-12-31/us-copper-tariffs-ignite-fresh-inflation-fears-creating-another-headwind",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "สหรัฐฯ ประกาศภาษีทองแดงจุดชนวนความกังวลเงินเฟ้อ",
+   "summary": "ประธานาธิบดีโดนัลด์ ทรัมป์ ลงนามคำสั่งบริหารกำหนดภาษีนำเข้าผลิตภัณฑ์ทองแดงกลั่นที่ 15% เริ่มมีผลวันที่ 1 มกราคม 2027 และจะเพิ่มเป็น 30% ในปี 2028 ส่งผลให้ราคาทองแดงในตลาดล่วงหน้าพุ่งสูงขึ้นอย่างรวดเร็ว Naeem Aslam ประธานเจ้าหน้าที่ฝ่ายลงทุนจาก Zaye Capital Markets ระบุว่ามาตรการปกป้องทางการค้านี้จะเพิ่มต้นทุนการนำเข้าและสร้างแรงกดดันเงินเฟ้อรอบใหม่ ข่าวนี้เกี่ยวข้องกับตลาดทองคำโดยตรง เนื่องจากต้นทุนและเงินเฟ้อที่สูงขึ้นอาจบังคับให้ธนาคารกลางสหรัฐฯ คงนโยบายดอกเบี้ยในระดับสูงและเป็นอุปสรรคต่อการฟื้นตัวของราคาทองคำ",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_253_0_1439_808,width_1200,enlarge,format_jpeg/icms/3ab59f49-3016-4806-a070-3990d202fdf1.png",
+   "published": "2027-01-01T02:17:14+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+   "url": "https://investinglive.com/news/us-yields-surge-in-2026-as-the-fed-markets-gets-it-wrong/",
+   "name": "investingLive",
+   "badge": "ดอลลาร์",
+   "group": "investinglive",
+   "headline": "บอนด์ยิลด์สหรัฐฯ พุ่งทะยานปี 2026 สะท้อนเงินเฟ้อดื้อรั้น",
+   "summary": "ตลาดพันธบัตรรัฐบาลสหรัฐฯ ปิดท้ายปี 2026 ด้วยอัตราผลตอบแทนที่ปรับตัวสูงขึ้นตลอดทั้งเส้นโค้ง โดยอัตราผลตอบแทนอายุ 2 ปีใกล้แตะระดับ 5.00% และอายุ 10 ปีทะยานเหนือ 5.20% การพุ่งขึ้นดังกล่าวได้รับแรงหนุนจากรายงานการประชุม FOMC ที่ส่งสัญญาณขึ้นดอกเบี้ยในปี 2027 ราคาน้ำมันดิบที่สูงขึ้นจากความตึงเครียดกับอิหร่าน และตลาดแรงงานที่ยังคงแข็งแกร่ง ส่งผลให้อัตราดอกเบี้ยเงินกู้และต้นทุนการกู้ยืมพุ่งสูงขึ้น ข่าวนี้มีความเกี่ยวข้องกับราคาทองคำและดอลลาร์ เนื่องจากอัตราผลตอบแทนพันธบัตรที่สูงขึ้นเพิ่มต้นทุนค่าเสียโอกาสในการถือครองทองคำและหนุนให้ดอลลาร์แข็งค่า",
+   "meta": "",
+   "image": "https://investinglive.com/cms/media/Processed/Categories/featured/2026-12-31_12-02-16-featured-1798744249.jpg?width=960&format=webp",
+   "published": "2027-01-01T02:10:53+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-31/gold-attracts-some-bargain-hunting-us-labor-market-remains-robust",
+   "url": "https://www.kitco.com/news/article/2026-12-31/gold-attracts-some-bargain-hunting-us-labor-market-remains-robust",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "ทองคำได้แรงหนุนจากนักช้อนซื้อหลังตลาดแรงงานสหรัฐฯ แกร่ง",
+   "summary": "ราคาทองคำสปอตซื้อขายอยู่ที่ระดับ 3,560.20 ดอลลาร์ต่อออนซ์ ปรับตัวเพิ่มขึ้นราว 1% ในวันซื้อขายสุดท้ายของปี 2026 เนื่องจากมีแรงซื้อสินทรัพย์ราคาถูกหลังจากราคาปรับตัวลดลงติดต่อกัน 3 วัน กระทรวงแรงงานสหรัฐฯ เปิดเผยตัวเลขผู้ขอรับสวัสดิการว่างงานครั้งแรกเพิ่มขึ้น 6,000 ราย สู่ระดับ 188,000 ราย ซึ่งสอดคล้องกับที่ตลาดคาดการณ์ไว้ Simon-Peter Massabni หัวหน้าฝ่ายพัฒนาธุรกิจจาก XS.com ระบุว่ารายงานการประชุมของธนาคารกลางสหรัฐฯ ยังคงมุ่งมั่นที่จะลดเงินเฟ้อลงสู่เป้าหมาย 2% ข่าวนี้ระบุว่าความแข็งแกร่งของตลาดแรงงานยังคงเป็นภัยคุกคามต่อทองคำ เนื่องจากเปิดทางให้ธนาคารกลางสหรัฐฯ สามารถปรับขึ้นอัตราดอกเบี้ยต่อไปได้",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_253_0_1439_808,width_1200,enlarge,format_jpeg/icms/ed2a4cd0-98d4-478b-b058-7ea59b92be43.webp",
+   "published": "2027-01-01T02:07:14+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import",
+   "url": "https://www.kitco.com/news/article/2026-12-31/precious-metals-rally-us-jobless-claims-rise-copper-surges-new-import",
+   "name": "Kitco News",
+   "badge": "ทองคำ",
+   "group": "kitco",
+   "headline": "โลหะมีค่าพุ่งขึ้นรับข่าวผู้ขอรับสวัสดิการว่างงานสหรัฐฯ เพิ่ม",
+   "summary": "ราคาทองคำและโลหะเงินปรับตัวสูงขึ้นในการซื้อขายช่วงเช้าวันพฤหัสบดี โดยโลหะเงินปรับตัวขึ้นโดดเด่นท่ามกลางความกังวลเรื่องการสู้รบในตะวันออกกลางและราคาทองแดงที่พุ่งสูงขึ้นจากภาษีนำเข้าใหม่ของสหรัฐฯ กระทรวงแรงงานสหรัฐฯ รายงานว่าตัวเลขผู้ขอรับสวัสดิการว่างงานครั้งแรกเพิ่มขึ้น 6,000 ราย สู่ระดับ 188,000 รายในสัปดาห์สิ้นสุดวันที่ 26 ธันวาคม ซึ่งสอดคล้องกับที่นักวิเคราะห์คาดการณ์ไว้ รายงานการประชุมของธนาคารกลางสหรัฐฯ ชี้ว่าเจ้าหน้าที่ส่วนใหญ่เห็นพ้องว่าการปรับขึ้นอัตราดอกเบี้ยเพิ่มเติมยังคงมีความเหมาะสม ข่าวนี้ตอกย้ำว่าทิศทางอัตราดอกเบี้ยของธนาคารกลางสหรัฐฯ และค่าเงินดอลลาร์ยังคงเป็นปัจจัยกำหนดทิศทางราคาของทองคำ",
+   "meta": "",
+   "image": "https://images.kitco.com/img/extract_0_0_1022_576,width_1200,enlarge,format_jpeg/icms/45a1b64b-4906-4495-8402-dd6cac12f285.webp",
+   "published": "2027-01-01T02:01:22+07:00",
+   "translated": true
+  }
+ ]
+}

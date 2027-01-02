@@ -1,0 +1,170 @@
+{
+ "version": 1,
+ "source": "designnews",
+ "title": "ข่าวงานออกแบบผลิตภัณฑ์ภาษาไทย",
+ "description": "สรุปข่าวงานออกแบบผลิตภัณฑ์และแกดเจ็ตจาก Yanko Design, Designboom และ Dezeen เป็นภาษาไทย",
+ "updated": "2027-01-02T13:40:41+07:00",
+ "groups": [
+  {
+   "id": "yanko",
+   "label": "Yanko Design"
+  },
+  {
+   "id": "designboom_tech",
+   "label": "Designboom"
+  },
+  {
+   "id": "designboom_design",
+   "label": "Designboom Design"
+  },
+  {
+   "id": "dezeen",
+   "label": "Dezeen"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.yankodesign.com/2027/01/01/the-next-big-revolution-in-consumer-tech-might-be-the-ability-to-upgrade-it/?utm_source=rss&utm_medium=rss&utm_campaign=the-next-big-revolution-in-consumer-tech-might-be-the-ability-to-upgrade-it",
+   "url": "https://www.yankodesign.com/2027/01/01/the-next-big-revolution-in-consumer-tech-might-be-the-ability-to-upgrade-it/?utm_source=rss&utm_medium=rss&utm_campaign=the-next-big-revolution-in-consumer-tech-might-be-the-ability-to-upgrade-it",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "เทรนด์แกดเจ็ตปรับแต่งซอฟต์แวร์และแฮกฮาร์ดแวร์เอง",
+   "summary": "บทความนี้พูดถึงกระแสการปรับแต่งแกดเจ็ตเดิมให้ทำอะไรได้มากกว่าที่ผู้ผลิตตั้งใจไว้ ผ่านโครงการชุมชนและการช่วยเหลือจาก AI เช่น การลง Android ให้ PlayStation Portal, ดัดแปลง Spotify Car Thing มาเป็นจอแสดงผลบนโต๊ะทำงาน, ทำจี้ AI 50 ดอลลาร์จากบอร์ด ESP32, เปลี่ยนกล่อง Rabbit R1 ให้รันแอป Android และการสร้างหน้าปัดนาฬิกา Pebble Round 2 ข้อมูลต้นทางระบุว่าเป็นโครงการดัดแปลงของนักพัฒนาอิสระและผู้ใช้งาน ไม่มีราคากลางเนื่องจากไม่ใช่สินค้าจำหน่ายอย่างเป็นทางการในรูปแบบนี้",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/the-next-big-upgrade-in-consumer-tech-might-be-the-ability-to-upgrade-it/upgradable_products_1.jpg",
+   "published": "2027-01-02T07:30:25+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2027/01/01/ceragems-9999-massage-bed-folds-down-to-look-like-living-room-furniture/?utm_source=rss&utm_medium=rss&utm_campaign=ceragems-9999-massage-bed-folds-down-to-look-like-living-room-furniture",
+   "url": "https://www.yankodesign.com/2027/01/01/ceragems-9999-massage-bed-folds-down-to-look-like-living-room-furniture/?utm_source=rss&utm_medium=rss&utm_campaign=ceragems-9999-massage-bed-folds-down-to-look-like-living-room-furniture",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "เตียงนวด CERAGEM Master V9 พับเก็บเป็นโซฟาได้",
+   "summary": "CERAGEM ร่วมมือกับ Citrusdesign ออกแบบ Master V9 เตียงนวดระบบความร้อนที่สามารถพับเก็บส่วนขาและปรับเอนหลังเพื่อแปลงร่างเป็นเบาะนั่งหรือโซฟาในห้องนั่งเล่นได้ จุดเด่นคือช่วยประหยัดพื้นที่ความยาวลงได้ถึง 38 เปอร์เซ็นต์เมื่อพับเก็บ พร้อมระบบสแกนกระดูกสันหลัง ลูกกลิ้งความร้อนปรับได้ 27 โหมด และฟังก์ชันนวดขาหรือประคบร้อนหน้าท้อง สินค้าชิ้นนี้วางจำหน่ายจริงแล้วในฐานะสินค้าเพื่อสุขภาพระดับพรีเมียม โดยมีราคาปกติอยู่ที่ 9,999 ดอลลาร์สหรัฐ",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2027/01/667429/ceragem_v9_massage_chair_1.jpeg",
+   "published": "2027-01-02T06:30:58+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2027/01/01/heading-to-ces-2027-heres-what-to-know-before-you-land-in-las-vegas/?utm_source=rss&utm_medium=rss&utm_campaign=heading-to-ces-2027-heres-what-to-know-before-you-land-in-las-vegas",
+   "url": "https://www.yankodesign.com/2027/01/01/heading-to-ces-2027-heres-what-to-know-before-you-land-in-las-vegas/?utm_source=rss&utm_medium=rss&utm_campaign=heading-to-ces-2027-heres-what-to-know-before-you-land-in-las-vegas",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "คู่มือเตรียมตัวเที่ยวงาน CES 2027 ที่ลาสเวกัส",
+   "summary": "บทความแนะนำข้อมูลและกำหนดการจัดงาน CES 2027 ซึ่งจัดขึ้นที่เมืองลาสเวกัส ประเทศสหรัฐอเมริกา ระหว่างวันที่ 6 ถึง 9 มกราคม งานนี้รวบรวมเทคโนโลยีผู้บริโภค ยานยนต์ หุ่นยนต์ เกม และปัญญาประดิษฐ์จากบริษัทชั้นนำทั่วโลก บทความระบุรายละเอียดเกี่ยวกับประเภทบัตรเข้าชม เช่น Standard Pass ราคา 350 ดอลลาร์ และ Premium Pass ราคา 1,750 ดอลลาร์ รวมถึงข้อมูลสถานที่จัดงานและการเดินทางภายในงาน นี่เป็นงานจัดแสดงเทคโนโลยีประจำปีระดับนานาชาติที่ต้องใช้บัตรเข้าชมและมีเงื่อนไขการลงทะเบียนล่วงหน้า",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/heading-to-ces-2027-heres-what-to-know-before-you-land-in-las-vegas/ces_2027_how_to_attend_1.jpg",
+   "published": "2027-01-01T21:20:29+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
+   "url": "https://www.designboom.com/design/self-locking-oyster-shell-bioconcrete-modules-artificial-coral-reef-system-china-waters-chengjun-li/",
+   "name": "Designboom Design",
+   "badge": "Designboom Design",
+   "group": "designboom_design",
+   "headline": "โมดูลคอนกรีตเปลือกหอยล็อกตัวเองได้สำหรับฟื้นฟูแนวปะการัง",
+   "summary": "ผลงาน XREEF ออกแบบโดย Chengjun Li เป็นระบบแนวปะการังเทียมแบบโมดูลาร์ที่พัฒนาขึ้นเพื่อช่วยฟื้นฟูระบบนิเวศแนวปะการังบริเวณเกาะเหอโจว ประเทศจีน โมดูลทำจากวัสดุไบโอคอนกรีตผสมเปลือกหอยนางรมเพื่อช่วยให้ตัวอ่อนปะการังเกาะติดได้ดีขึ้น ตัวโมดูลถูกออกแบบให้มีช่องว่างภายในและรูสำหรับปลูกปะการัง พร้อมระบบล็อกตัวเองเข้าหากันได้โดยไม่ต้องใช้วัสดุยึดติดโลหะ ผลงานนี้เป็นโครงการติดตั้งใช้งานจริงในทะเลเพื่อแก้ปัญหาความเสื่อมโทรมของแนวปะการัง",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2027/01/xreef-modular-artificial-coral-reef-system-china-weizhou-island-designboom-700-500x400-22b08q85r504.jpg",
+   "published": "2027-01-01T17:35:57+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/design/a-trace-of-dinner-transforms-bones-shells-and-glass-bottles-into-glazes-into-ceramic-glazes/",
+   "url": "https://www.designboom.com/design/a-trace-of-dinner-transforms-bones-shells-and-glass-bottles-into-glazes-into-ceramic-glazes/",
+   "name": "Designboom Design",
+   "badge": "Designboom Design",
+   "group": "designboom_design",
+   "headline": "งานวิจัยเปลี่ยนเศษอาหารและขวดแก้วให้เป็นเคลือบเซรามิก",
+   "summary": "ผลงาน A Trace_Dinner โดย Zizi Mitrou บัณฑิตจาก KABK เป็นโปรเจกต์ที่นำเศษอาหารจากร้านอาหาร เช่น กระดูกสัตว์ เปลือกไข่ เปลือกหอย และขวดแก้วไวน์ มาแปรรูปเป็นสารเคลือบสำหรับเครื่องปั้นดินเผา แนวคิดนี้มุ่งเน้นการสร้างวงจรร่วมกันระหว่างอาหารและภาชนะบนโต๊ะอาหารโดยใช้เศษเหลือจากห้องครัวในท้องถิ่น เพื่อลดผลกระทบต่อสิ่งแวดล้อมจากการใช้สารเคลือบเชิงพาณิชย์ ผลงานชิ้นนี้อยู่ในขั้นตอนวิทยานิพนธ์และการทดลองใช้งานจริงร่วมกับร้านอาหารในเนเธอร์แลนด์",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/trace-of-dinner-designboom-700-1-500x400-22b08q85r077.jpg",
+   "published": "2027-01-01T14:25:06+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
+   "url": "https://www.dezeen.com/2027/01/01/happy-new-year-2027/",
+   "name": "Dezeen",
+   "badge": "Dezeen",
+   "group": "dezeen",
+   "headline": "บทความสรุปสถาปัตยกรรมและการออกแบบยอดเยี่ยมประจำปี 2026",
+   "summary": "บทความต้อนรับปีใหม่จากกองบรรณาธิการ Dezeen แนะนำให้ผู้อ่านกลับไปติดตามอ่านบทความสรุปผลงานสถาปัตยกรรม การออกแบบ และงานตกแต่งภายในที่ดีที่สุดประจำปี 2026 สรุปนี้รวบรวมตึกระฟ้า บันได และแกดเจ็ตยอดเยี่ยมแห่งปี รวมถึงอาคารและงานดีไซน์ที่ทีมงานชื่นชอบเป็นพิเศษ ข้อมูลจากต้นทางมีจำกัดเนื่องจากเป็นบทความประกาศต้อนรับปีใหม่และแนะนำลิงก์อ่านย้อนหลังเท่านั้น",
+   "meta": "",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/sq-lore-supreme-christopher-benton-cutwork-miami-2026_dezeen_2364_col_5-1024x1024.jpg",
+   "published": "2027-01-01T13:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/31/this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text/?utm_source=rss&utm_medium=rss&utm_campaign=this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text",
+   "url": "https://www.yankodesign.com/2026/12/31/this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text/?utm_source=rss&utm_medium=rss&utm_campaign=this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "แหวนเพชร Nodia Ring ส่งสัญญาณบอกคิดถึงได้โดยไม่ต้องพิมพ์",
+   "summary": "Nodia Ring เป็นแหวนอัจฉริยะจากแบรนด์ Nodia ร่วมมือกับนักออกแบบเครื่องประดับ Darry Ring ผลงานชิ้นนี้โดดเด่นด้วยการฝังเพชรแท้เจียระไนทรงกุหลาบขนาดประมาณ 0.04 กะรัต บนตัวเรือนเซรามิกเซอร์โคเนียและเฟรมไทเทเนียมน้ำหนักเบา การใช้งานหลักคือเมื่อจับคู่แหวนสองวงผ่านแอปพลิเคชัน การเคาะแหวนของตนเองสามครั้งจะทำให้แหวนของอีกฝ่ายสั่นเบา ๆ สามครั้งเสมือนการบีบมือ รวมถึงมีฟีเจอร์แชร์อัตราการเต้นของหัวใจ สินค้าชิ้นนี้มีกำหนดเปิดแคมเปญระดมทุนในวันที่ 12 มกราคม 2027 และยังไม่มีการระบุราคาอย่างเป็นทางการในบทความ",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/this-smart-diamond-ring-lets-you-say-i-miss-you-without-sending-a-text/ring.jpg",
+   "published": "2027-01-01T09:45:57+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.yankodesign.com/2026/12/31/this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break/?utm_source=rss&utm_medium=rss&utm_campaign=this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break",
+   "url": "https://www.yankodesign.com/2026/12/31/this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break/?utm_source=rss&utm_medium=rss&utm_campaign=this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break",
+   "name": "Yanko Design",
+   "badge": "Yanko Design",
+   "group": "yanko",
+   "headline": "VidaSnap หน้าจอย่อยติดหลัง iPhone สำหรับพักผ่อนสายตา",
+   "summary": "VidaSnap เป็นอุปกรณ์เสริมหน้าจอที่สองจากแบรนด์ VidaEKO สำหรับติดไว้ที่ด้านหลังของ iPhone ที่รองรับการใช้งาน ตัวเครื่องมีหน้า ขนาด 3.5 นิ้ว พร้อมปุ่มกดจริงเพื่อใช้สำหรับกิจกรรมผ่อนคลาย เช่น การฝึกหายใจ 90 秒 หรือการทำสมาธิ โดยเชื่อมต่อผ่าน Bluetooth และต้องใช้คู่กับแอปพลิเคชัน สินค้าชิ้นนี้อยู่ในสถานะเปิดให้สั่งซื้อล่วงหน้า (preorder) โดยมีราคาเปิดตัวสำหรับคำสั่งซื้อล่วงหน้าที่เข้าเงื่อนไขอยู่ที่ 129 ดอลลาร์สหรัฐ แต่อาจมีค่าบริการรายเดือนสำหรับฟีเจอร์บางระดับเพิ่มเติม",
+   "meta": "",
+   "image": "https://www.yankodesign.com/images/design_news/2026/12/this-iphone-accessory-adds-a-second-screen-just-for-taking-a-break/vidaeko-vidasnap-05.jpg",
+   "published": "2027-01-01T03:15:31+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/design/intimacy-spoons-how-changes-taste-food-cutlery/",
+   "url": "https://www.designboom.com/design/intimacy-spoons-how-changes-taste-food-cutlery/",
+   "name": "Designboom Design",
+   "badge": "Designboom Design",
+   "group": "designboom_design",
+   "headline": "ผลงานการออกแบบช้อนและอุปกรณ์รับประทานอาหารที่เปลี่ยนรสชาต",
+   "summary": "บทความนี้สำรวจงานออกแบบช้อนและภาชนะรับประทานอาหารจากนักออกแบบหลายราย เช่น ช้อนกระตุ้นประสาทสัมผัสของ Jinhyun Jeon, Mouth Watering Spoon ของ Marije Vogelzang และอุปกรณ์ชิมน้ำผึ้ง Goûte โดย Michel และ Fabian งานเหล่านี้ทดลองใช้วัสดุ น้ำหนัก และพื้นผิวที่แตกต่างกันเพื่อเปลี่ยนประสบการณ์การรับรู้รสชาติอาหารของผู้ใช้ ผลงานเหล่านี้ส่วน lớnเป็นงานวิจัย ชิ้นงานศิลปะ หรือแนวคิดการออกแบบสำหรับการจัดแสดง ไม่ได้ระบุราคาจำหน่ายไว้อย่างชัดเจน ข้อมูลจากต้นทางมีจำกัดในเรื่องรายละเอียดการผลิตเชิงพาณิชย์",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/intimacy-cutlery-spoons-change-taste-food-designboom-700-500x400-22b08q85r113.jpg",
+   "published": "2026-12-31T18:50:21+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/",
+   "url": "https://www.dezeen.com/2026/12/31/top-architecture-design-videos-2026-review/",
+   "name": "Dezeen",
+   "badge": "Dezeen",
+   "group": "dezeen",
+   "headline": "10 วิดีโอยอดเยี่ยมด้านสถาปัตยกรรมและการออกแบบประจำปี 2026 จาก Dezeen",
+   "summary": "เว็บไซต์ Dezeen คัดเลือก 10 วิดีโอสถาปัตยกรรมและการออกแบบที่โดดเด่นที่สุดในปี 2026 ซึ่งรวมถึงนิทรรศการของ Es Devlin, พาวิลเลียน Serpentine โดย Lanza Atelier และผลงานจากสถาปนิกและนักออกแบบชื่อดังทั่วโลก วิดีโอเหล่านี้บันทึกภาพโครงการ นิทรรศการ และบทสัมภาษณ์เจาะลึกเบื้องหลังแนวคิดการออกแบบ โครงการเหล่านี้เป็นผลงานจริงที่จัดแสดงหรือสร้างขึ้นจริงในสถานที่ต่างๆ เช่น ลอนดอน ฮ่องกง และบราซิล บทความไม่ได้ระบุราคาหรือค่าใช้จ่ายในการเข้าชม เนื่องจากเป็นเนื้อหารวบรวมสรุปภาพรวมประจำปี",
+   "meta": "",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/dezeen_top_videos_2364_sq-1024x1024.png",
+   "published": "2026-12-31T17:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+   "url": "https://www.designboom.com/design/yuji-okitsu-bao-bao-issey-miyake-geometric-bags-optical-lens-installation-hong-kong/",
+   "name": "Designboom Design",
+   "badge": "Designboom Design",
+   "group": "designboom_design",
+   "headline": "การติดตั้งศิลปะเลนส์แสงของ Yuji Okitsu สำหรับกระเป๋า BAO BAO ISSEY MIYAKE",
+   "summary": "นักออกแบบ Yuji Okitsu สร้างสรรค์ผลงานติดตั้งทางสถาปัตยกรรมชื่อ The Motion of Light ให้กับแบรนด์ BAO BAO ISSEY MIYAKE ที่ฮ่องกง ผลงานนี้ประกอบด้วยพื้นที่ร้านค้าชั่วคราวใน K11 MUSEA และโครงสร้างกลางแจ้งริมอ่าว Victoria โดยใช้โมดูลเลนส์รูปทรงสามเหลี่ยมมาประกอบกัน เพื่อสะท้อนเรขาคณิตของกระเป๋าที่ปรับเปลี่ยนรูปร่างได้ งานนี้จัดแสดงขึ้นจริงระหว่างวันที่ 6 ถึง 30 พฤศจิกายน 2026 เพื่อเป็นพื้นที่จัดแสดงและร้านค้าชั่วคราว บทความไม่ได้ระบุราคาค่าใช้จ่ายในการเข้าชมหรือมูลค่าของโครงการ ข้อมูลจากต้นทางมีจำกัดในเรื่องงบประมาณการก่อสร้าง",
+   "meta": "",
+   "image": "https://www.designboom.com/wp-content/uploads/2026/12/yuji-okitsu-bao-bao-issey-miyake-geometric-bag-optical-lens-installation-hong-kong-designboom-700-500x400-22b08q85r134.jpg",
+   "published": "2026-12-31T14:45:07+07:00",
+   "translated": true
+  }
+ ]
+}

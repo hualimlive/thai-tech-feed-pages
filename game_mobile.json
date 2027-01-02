@@ -1,0 +1,191 @@
+{
+ "version": 1,
+ "source": "game_mobile",
+ "title": "ข่าวเกมมือถือ (Android) ภาษาไทย",
+ "description": "สรุปข่าวเกมมือถือ เน้น Android จาก Pocket Gamer, MobileGamer.biz และเว็บข่าว Android เป็นภาษาไทย",
+ "updated": "2027-01-02T13:39:30+07:00",
+ "groups": [
+  {
+   "id": "pocketgamer",
+   "label": "Pocket Gamer"
+  },
+  {
+   "id": "mobilegamer",
+   "label": "MobileGamer.biz"
+  },
+  {
+   "id": "androidpolice",
+   "label": "Android Police"
+  },
+  {
+   "id": "androidauthority",
+   "label": "Android Authority"
+  },
+  {
+   "id": "androidcentral",
+   "label": "Android Central"
+  },
+  {
+   "id": "pockettactics",
+   "label": "Pocket Tactics"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://www.pockettactics.com/travel-town/free",
+   "url": "https://www.pockettactics.com/travel-town/free",
+   "name": "Pocket Tactics",
+   "badge": "Pocket Tactics",
+   "group": "pockettactics",
+   "headline": "แจกฟรีลิงก์พลังงานเกม Travel Town เดือนธันวาคม 2026",
+   "summary": "บทความนี้รวบรวมลิงก์รับพลังงานฟรีประจำวันสำหรับเกม Travel Town แนว puzzle และผจญภัยผสมไอเทมพัฒนาโดย Magmatic Games บนมือถือ เกมนี้ผู้เล่นจะได้ช่วยฟื้นฟูเมืองที่เสียหายจากพายุและทำความรู้จักกับชาวบ้าน ลิงก์แจกพลังงานฟรีเหล่านี้ช่วยให้ผู้เล่นเล่นเกมต่อได้ทันทีเมื่อพลังงานหมด โดยกดคลิกผ่านอุปกรณ์ที่เล่นเกมได้ทันที ลิงก์แต่ละอันจะมีอายุใช้งานเพียง 3 วันเท่านั้นและใช้ได้ครั้งเดียวต่อหนึ่งแหล่งที่มา ผู้เล่นควรเข้ามาเช็คและกดรับสิทธิ์ทุกวันเพื่อไม่ให้พลาดของรางวัล",
+   "meta": "",
+   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2024/10/travel-town-free-1.jpg",
+   "published": "2027-01-02T01:25:17+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pockettactics.com/free-monopoly-go-dice",
+   "url": "https://www.pockettactics.com/free-monopoly-go-dice",
+   "name": "Pocket Tactics",
+   "badge": "Pocket Tactics",
+   "group": "pockettactics",
+   "headline": "แจกลิงก์รับลูกเต๋าฟรี Monopoly Go ประจำเดือนธันวาคม 2026",
+   "summary": "บทความนี้รวบรวมลิงก์แจกลิงก์รับลูกเต๋าฟรีสำหรับเกม Monopoly Go ของผู้พัฒนา Scopely ประจำเดือนธันวาคม 2026 ซึ่งผู้เล่นสามารถกดรับลูกเต๋าฟรี ชุดสติ๊กเกอร์ และโทเค็นรางวัลได้ทุกวัน ผู้เล่นจะต้องมีเลเวลเน็ตเวิร์ธถึงระดับ 15 จึงจะสามารถปลดล็อกฟีเจอร์การแลกรับลิงก์และอัลบั้มในเกมได้ ลิงก์แจกฟรีเหล่านี้จะมีอายุการใช้งานเพียงไม่กี่วันเท่านั้น ผู้เล่นจึงควรเข้ามาตรวจสอบและกดรับสิทธิ์อย่างสม่ำเสมอ นอกจากนี้ยังมีวิธีหาลูกเต๋าฟรีในเกมเพิ่มเติม เช่น การล็อกอินรับของรางวัลประจำวัน และการทำภารกิจด่วน Quick Wins ให้สำเร็จ",
+   "meta": "",
+   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2024/01/monopoly-go-free-dice-00.jpg",
+   "published": "2027-01-02T01:17:05+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pockettactics.com/bingo-blitz/free",
+   "url": "https://www.pockettactics.com/bingo-blitz/free",
+   "name": "Pocket Tactics",
+   "badge": "Pocket Tactics",
+   "group": "pockettactics",
+   "headline": "แจกเครดิตฟรี Bingo Blitz เดือนธันวาคม 2026",
+   "summary": "บทความนี้รวบรวมลิงก์แจกเครดิตฟรีและเหรียญรางวัลประจำวันสำหรับเกมมือถือ Bingo Blitz เพื่อให้ผู้เล่นรับไอเทมได้ต่อเนื่องเมื่อเครดิตหมด ผู้เล่นสามารถกดรับสิทธิ์ผ่านลิงก์รายวันโดยต้องติดตั้งเกมหรือเข้าสู่ระบบ Facebook ไว้ก่อน นอกจากนี้ยังมีวิธีหาเครดิตเพิ่มในเกม เช่น การร่วมกิจกรรมบนหน้า Facebook ของเกมและการทำความรู้จักเพื่อนใหม่เพื่อส่งของขวัญให้กัน เหมาะสำหรับผู้เล่นที่ต้องการเล่นเกมแนวโซเชียลนี้ได้ยาวๆ แบบไม่ต้องเสียเงิน",
+   "meta": "",
+   "image": "https://www.pockettactics.com/wp-content/sites/pockettactics/2023/01/bingo-blitz-free-1.jpg",
+   "published": "2027-01-02T01:14:27+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/arknights-endfield/version-2-0-release-date-announced/",
+   "url": "https://www.pocketgamer.com/arknights-endfield/version-2-0-release-date-announced/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "Arknights: Endfield ประกาศอัปเดตเวอร์ชัน 2.0 วันที่ 7 ม.ค. นี้",
+   "summary": "เกม Arknights: Endfield จากผู้พัฒนา Gryphline บนแพลตฟอร์มมือถือ ประกาศเตรียมปล่อยอัปเดตใหญ่เวอร์ชัน 2.0 ในชื่อ The Pallid's End วันที่ 7 มกราคมนี้ การอัปเดตนี้มีการพาตัวละครคุ้นเคยจากภาคเดิมกลับมา พร้อมเพิ่มตัวละครใหม่ พื้นที่สำรวจใหม่ ยานลำใหญ่ และศัตรูใหม่ให้ท้าทาย นอกจากนี้ยังมีระบบสร้างโรงงานรูปแบบใหม่และโหมด roguelike เพิ่มเข้ามาด้วย ถือเป็นการอัปเดตครั้งใหญ่ที่ผู้เล่นสายมือถือไม่ควรพลาด",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-33994-1798810586/arknights-endfield-version-2.0-release-keyart.jpg",
+   "published": "2027-01-01T20:23:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/monopoly-go/free-dice/",
+   "url": "https://www.pocketgamer.com/monopoly-go/free-dice/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "แจกลิงก์รับลูกเต๋าฟรีเกม Monopoly Go ประจำวัน",
+   "summary": "เกมกระดานมือถือยอดฮิต Monopoly Go มีการอัปเดตลิงก์แจกลิงก์รับลูกเต๋าฟรีทุกวันเพื่อช่วยให้ผู้เล่นหมุนกระดานและอัปเกรดเมืองได้เร็วขึ้น ลิงก์แจกฟรีเหล่านี้แจกโดย Scopely ผู้พัฒนาเกมและมีความปลอดภัยสูง ผู้เล่นต้องมีเลเวล Net Worth Gallery ถึงระดับ 15 ก่อนจึงจะสามารถกดรับลิงก์ลูกเต๋าฟรีได้ ลิงก์แจกฟรีเหล่านี้จะมีอายุการใช้งานจำกัดเพียงไม่กี่วัน ผู้เล่นจึงควรหมั่นกดรับและเชื่อมต่อบัญชี Facebook ไว้เพื่อป้องกันปัญหาลิงก์ใช้งานไม่ได้",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-35270-1681285191/monopoly-go-ios-android-launch-cover.jpg",
+   "published": "2027-01-01T14:55:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/bingo-blitz/free-credits/",
+   "url": "https://www.pocketgamer.com/bingo-blitz/free-credits/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "วิธีรับเครดิตฟรีเกม Bingo Blitz รายวันแบบปลอดภัย",
+   "summary": "เกมมือถือแนวบิงโกยอดนิยม Bingo Blitz มีการแจกเครดิตฟรีให้ผู้เล่นผ่านลิงก์รายวันเพื่อช่วยลดภาระการใช้เงินจริงในเกม ผู้พัฒนาแนะนำให้รับเครดิตฟรีผ่านช่องทางทางการ เช่น หน้าเฟซบุ๊กและเว็บไซต์หลักของเกมเท่านั้น เพื่อป้องกันมิจฉาชีพหลอกลวง นอกจากนี้ผู้เล่นยังสามารถหาเครดิตเพิ่มได้จากการส่งลิงก์ชวนเพื่อนหรือเล่นมินิเกมภายในแอป การเก็บสะสมเครดิตฟรีเหล่านี้ช่วยให้ผู้เล่นสนุกกับเกมได้ต่อเนื่องโดยไม่ต้องเสียเงินซื้อเพิ่ม",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/ra-96137-1701168380/bingoblitz-artwork.jpg",
+   "published": "2027-01-01T14:01:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/coin-master/free-spins/",
+   "url": "https://www.pocketgamer.com/coin-master/free-spins/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "แจกฟรีสปินและเหรียญ Coin Master ประจำเดือนธันวาคม 2026",
+   "summary": "Coin Master เป็นเกมมือถือยอดฮิตแนวสล็อตผสมผสานการเล่นร่วมกับเพื่อน พัฒนาโดย Moon Active ซึ่งมีการแจกลิงก์รับฟรีสปินและเหรียญฟรีผ่านหน้า Facebook และ X อย่างเป็นทางการทุกวันเพื่อช่วยให้ผู้เล่นก้าวหน้าได้เร็วขึ้น ลิงก์แจกของรางวัลเหล่านี้จะมีอายุใช้งานเพียง 3 วันเท่านั้น ผู้เล่นต้องผูกบัญชีเกมกับ Facebook จึงจะสามารถกดรับรางวัลได้ นอกจากนี้ผู้เล่นยังสามารถหาฟรีสปินเพิ่มได้จากการชวนเพื่อนมาเล่นหรือส่งคำขอรับสปินในเกม เหมาะสำหรับผู้เล่นที่ต้องการไอเทมเสริมโดยไม่ต้องเสียเงินจริง",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-31930-1611427130/coin%20master%20ios%20android%20free%20spins.jpg",
+   "published": "2027-01-01T13:30:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/",
+   "url": "https://www.pocketgamer.com/mobile-legends-bang-bang/redeem-codes/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "แจกโค้ดแลกของรางวัล Mobile Legends: Bang Bang เดือนมกราคม 2027",
+   "summary": "เกม Mobile Legends: Bang Bang บนมือถือ มีการปล่อยโค้ดแลกของรางวัลฟรีประจำเดือนมกราคม 2027 สำหรับผู้เล่นที่ต้องการไอเทมฟรีในเกมโดยไม่ต้องทำเงื่อนไขยาก ข่าวนี้ได้รวบรวมโค้ดล่าสุดที่ยังมีโอกาสใช้งานได้จริงมาให้ผู้เล่นได้นำไปกรอกรับไอเทม ผู้เล่นควรทราบว่าโค้ดบางตัวอาจมีจำกัดจำนวนครั้งในการใช้งานหรือมีอายุจำกัดเพียง 30 นาที การใช้งานต้องทำผ่านช่องทางนอกเหนือจากการพิมพ์ในเกมปกติ และยังมีคำแนะนำเรื่อง tier list สำหรับผู้เล่นที่ต้องการหาตัวละครเก่งๆ มาใช้งานด้วย",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-32225-1606569916/mobile%20legends%20bang%20bang%20ios%20android%20nana.JPG",
+   "published": "2027-01-01T09:55:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/podcast/pocket-gamer-podcast-year-end-special-2026/",
+   "url": "https://www.pocketgamer.com/podcast/pocket-gamer-podcast-year-end-special-2026/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "สรุปข่าวและเกมมือถือยอดเยี่ยมประจำปี 2026 จาก Pocket Gamer",
+   "summary": "พอดแคสต์ส่งท้ายปี 2026 ของ Pocket Gamer ได้สรุปเหตุการณ์สำคัญในวงการเกมมือถือตลอดปีที่ผ่านมา โดยมีการพูดถึงการแข่งขันอีสปอร์ต Mobile Legends: Bang Bang รายการ M8 World Championship Wildcard ที่กรุงเทพฯ และปัญหาของ Square Enix กับการรักษาเกมมือถือในสังกัด นอกจากนี้ผู้จัดรายการยังได้แชร์เกมยอดเยี่ยมประจำปีในดวงใจอย่าง Kingdom Rush และเกมแนวผ่อนคลายอย่าง Nekomancer พร้อมทั้งฉลองครบรอบ 20 ปีของสื่อและเปิดตัวหมวด Deals ใหม่สำหรับนักเล่นเกมมือถือ",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/na-8603-1798712525/pocket-gamer-podcast-year-end-special-2026.jpg",
+   "published": "2026-12-31T21:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/hardware-reviews/sivga-m500/",
+   "url": "https://www.pocketgamer.com/hardware-reviews/sivga-m500/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "รีวิวหูฟังมีสาย Sivga M500 คุณภาพเสียงระดับพรีเมียม",
+   "summary": "รีวิวหูฟังแบบมีสาย Sivga M500 รุ่นใหม่ล่าสุดในตลาดจากแบรนด์ Sivga ที่ขึ้นชื่อเรื่องหูฟังคลาสสิก ตัวหูฟังโดดเด่นด้วยสายถักภายนอกที่แข็งแรงทนทานและฮาร์ดแวร์โลหะที่ให้ความรู้สึกพรีเมียม หัวหูฟังทำจากโลหะพร้อมจุกยางสำรองที่ปรับเปลี่ยนขนาดให้เข้ากับหูได้อย่างง่ายดาย เหมาะสำหรับผู้เล่นเกมและผู้ฟังเพลงที่ต้องการคุณภาพเสียงระดับสูงและความทนทานจากการใช้งานทั่วไป",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/ra-108699-1798723894/sivga-m500-with-banner.jpg",
+   "published": "2026-12-31T20:11:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://www.pocketgamer.com/pocket-gamer-awards/2027-voting-closed-awards-show-announcement/",
+   "url": "https://www.pocketgamer.com/pocket-gamer-awards/2027-voting-closed-awards-show-announcement/",
+   "name": "Pocket Gamer",
+   "badge": "Pocket Gamer",
+   "group": "pocketgamer",
+   "headline": "ประกาศผลรางวัล Pocket Gamer Awards 2027 แบบออฟไลน์",
+   "summary": "งานประกาศรางวัล Pocket Gamer Awards 2027 สิ้นสุดการโหวตจากผู้เล่นหลายพันคนแล้ว โดยปีนี้มีความพิเศษคือจะจัดงานประกาศผลรางวัลแบบออฟไลน์เป็นครั้งแรกในวันที่ 19 มกราคม 2570 ณ โรงภาพยนตร์ Barbican Cinema 1 กรุงลอนดอน พร้อมกับการปิดฉากงาน Pocket Gamer Connects London งานนี้จัดขึ้นเพื่อเฉลิมฉลองความสำเร็จของอุตสาหกรรมเกมมือถือใน 22 สาขารางวัล และจะมีการประกาศผลผ่านเว็บไซต์สำหรับผู้ที่ไม่สามารถมาร่วมงานได้",
+   "meta": "",
+   "image": "https://media.pocketgamer.com/artwork/ra-108698-1798723426/pga2027-legacy-tile-700x350.jpg",
+   "published": "2026-12-31T20:00:00+07:00",
+   "translated": true
+  },
+  {
+   "id": "https://mobilegamer.biz/games-of-the-year-solipskier/",
+   "url": "https://mobilegamer.biz/games-of-the-year-solipskier/",
+   "name": "MobileGamer.biz",
+   "badge": "MobileGamer.biz",
+   "group": "mobilegamer",
+   "headline": "ย้อนรอยเกมมือถือสุดคลาสสิก Solipskier ในปี 2026",
+   "summary": "บทความบอกเล่าความประทับใจในเกมมือถือ Solipskier ที่เปิดให้บริการมานานถึง 16 ปีแต่ยังคงมีให้เล่นบน App Store ผู้เล่นต้องวาดเส้นทางเพื่อให้ตัวละครนักสกีเคลื่อนที่ด้วยความเร็ว หลบสิ่งกีดขวาง ทำคอมโบ และเก็บคะแนน เกมนี้มีความโดดเด่นด้านเกมเพลย์ที่เรียบง่ายแต่ดึงดูดใจ รายละเอียดเสียงเพลงประกอบที่เปลี่ยนไปตามสถานการณ์ และงานภาพโทนสีเทาตัดกับสีสันของคะแนนสูง ช่วยสะท้อนความทรงจำในยุคเริ่มต้นของเกมสมาร์ทโฟนได้อย่างยอดเยี่ยม",
+   "meta": "",
+   "image": "https://i0.wp.com/mobilegamer.biz/wp-content/uploads/2026/12/solipskier.jpg?fit=1200%2C542&ssl=1",
+   "published": "2026-12-31T17:07:27+07:00",
+   "translated": true
+  }
+ ]
+}
